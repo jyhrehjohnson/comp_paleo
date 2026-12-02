@@ -262,9 +262,15 @@ The export is the first step of the pipeline. The second script,
 (`homchar_final`): it creates the tables in `sql/schema.sql`, trims stray
 spaces, takes each character's skeletal element from the app's element
 links, builds citations from authors and year, translates the source codes
-(for example `CR` → Cranial) and copies any synonym links. The wrapper `scripts/build_db.sh` runs the export,
-checks it (`iconv` for valid UTF-8, `grep` for `????`), runs the load, and
-writes the reports in @sec-reports.
+(for example `CR` → Cranial) and copies any synonym links. The last step
+is rendering this report, which runs the analysis in Python and writes the
+CSV reports in @sec-reports. The whole pipeline is three commands:
+
+```bash
+bash scripts/export_db.sh hominindex     # 1. export the working database
+bash scripts/load_data.sh homchar_final  # 2. load the project database
+quarto render final_report.qmd           # 3. analyse and write the report
+```
 
 # Database design {#sec-design}
 

@@ -7,5 +7,3 @@ scipy>=1.13
 matplotlib>=3.8
 tabulate>=0.9          # DataFrame.to_markdown()
 jupyter                # Quarto's Python engine
-# Week 9 Flask app (optional)
-Flask==3.1.3

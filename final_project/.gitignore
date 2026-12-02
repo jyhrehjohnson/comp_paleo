@@ -1,4 +1,4 @@
-# Credentials — never commit
+# Credentials: never commit
 config.py
 .env
 
@@ -7,17 +7,18 @@ config.py
 __pycache__/
 *.pyc
 
-# Generated / local
-data/homchar_clean.csv
-logs/
-final_report_files/
-slides_files/
-.quarto/
+# Logs: keep only the export log, which the report shows
+logs/*
+!logs/export.log
 
-# OS / IDE
+# Generated / local
+final_report_files/
+.quarto/
+**/*.quarto_ipynb
+
+# Office lock files, OS and IDE
+~$*
 .DS_Store
 .idea/
 
 /.quarto/
-
-**/*.quarto_ipynb

@@ -1,7 +1,7 @@
 """
 homchar_analysis.py — reusable queries and checks for the Hominin Character
-State database. Imported by final_report.qmd and by python/reports.py, so the
-report and the CSV reports always come from the same code.
+State database. Imported by final_report.qmd, which also uses it to write
+the CSV reports, so the report and the reports always come from the same code.
 
 Every function takes a SQLAlchemy engine and returns a pandas DataFrame.
 """

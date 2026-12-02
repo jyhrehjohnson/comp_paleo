@@ -1,0 +1,23 @@
+# Credentials — never commit
+config.py
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated / local
+data/homchar_clean.csv
+logs/
+final_report_files/
+slides_files/
+.quarto/
+
+# OS / IDE
+.DS_Store
+.idea/
+
+/.quarto/
+
+**/*.quarto_ipynb

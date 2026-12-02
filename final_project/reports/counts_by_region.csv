@@ -1,0 +1,6 @@
+anatomical_region,n_characters,discrete,multistate,continuous,type_not_recorded,without_states
+Cranial,279,179,79,21,0,8
+Postcranial,239,0,0,0,239,8
+Dental,121,64,37,10,10,26
+Craniofacial,39,26,11,2,0,3
+Unassigned,1,0,0,0,1,1

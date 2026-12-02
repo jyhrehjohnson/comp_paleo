@@ -1,0 +1,9 @@
+# Minimal project file: freeze only works inside a Quarto project.
+project:
+  type: default
+  render:
+    - final_report.qmd
+    - slides.qmd
+
+execute:
+  freeze: auto

@@ -1,0 +1,76 @@
+score,character_a,character_b,skeletal_element,same_states,id_a,id_b
+0.82,Sulcus obliqus,Sulcus obliqus development,Dentition,True,68,282
+0.79,Occipital torus and supramastoid crest contact,Occipital torus to mastoid crest contact,Occipital,True,264,265
+0.73,Depression above external occipital protuberance.,External occipital protuberance,Occipital,True,256,257
+0.7,Tubercle above the supramastoid process,Tubercle on supramastoid crest,Temporal,True,212,213
+0.7,Shovel on maxillary I1,Double shovel on maxillary I1,Incisor,False,290,291
+0.69,External occipital crest,Occipitomastoid crest,Occipital,True,259,263
+0.66,Size of Longus capitis insertion,Longus capitis insertion size,Occipital,False,38,249
+0.66,Squamotympanic fissure,Squamotympanic fissure depth,Temporal,False,199,200
+0.65,Cusp number on mandibular M2,Root number on mandibular M2,Molar,False,342,343
+0.65,Depression beneath the upper temporal line,Depression between temporal lines,Parietal,True,232,234
+0.64,Occipital squama shape,Lower occipital squama shape,Occipital,False,242,248
+0.64,Depth of subarcuate fossa,Subarcuate fossa depth,Temporal,False,41,169
+0.62,Orientation of anterior wall of TMJ,Tubercle on anterior wall of TMJ,Temporal,False,173,174
+0.62,Position of genioglossus insertion,Position of geniohyoideus insertion,Mandible,False,363,364
+0.62,External occipital protuberance,External occipital crest,Occipital,True,257,259
+0.62,Position of genioglossus insertion,Position of digastric insertion,Mandible,False,363,365
+0.61,Fossa subcondylea depth,Fossa masseterica depth,Mandible,True,398,406
+0.61,Suprainiac fossa,Walls of suprainiac fossa,Occipital,False,260,261
+0.6,Mandibular fossa depth,Digastric fossa depth,Temporal,True,177,218
+0.6,Occipital torus to mastoid crest contact,Occipital torus to upper temporal line contact,Occipital,True,265,266
+0.6,Frontal eminence,Frontal sinus,Frontal,True,88,99
+0.6,Cusp number on mandibular M1,Root number on mandibular M1,Molar,False,333,336
+0.6,Position of geniohyoideus insertion,Position of digastric insertion,Mandible,False,364,365
+0.59,Occipital torus and supramastoid crest contact,Occipital torus to upper temporal line contact,Occipital,True,264,266
+0.59,Submandibular fossa depth,Pterygoid fossa depth,Mandible,True,367,408
+0.59,Postglenoid process size,Mastoid process size,Temporal,False,182,203
+0.58,Inion location,Inion/endinion location,Occipital,False,267,268
+0.58,Mylohyoid line orientation,Mylohyoid groove orientation,Mandible,False,402,404
+0.58,Upper Incisor Tuberculum Dentale,Upper Canine Tuberculum Dentale,Incisor / Canine,False,434,435
+0.58,Occipital supratoral sulcus,Lateral occipital depression on occipital sulcus,Occipital,True,253,254
+0.57,Sphenoid contribution to mandibular fossa,Contribution of tympanic plate to mandibular fossa,Temporal,False,171,172
+0.57,Occipital bun,Occipitomastoid crest,Occipital,True,255,263
+0.56,Mandibular fossa length,Digastric fossa length,Temporal,False,176,219
+0.56,Vaginal process size,Mastoid process size,Temporal,False,184,203
+0.56,Glabellar depression,Lateral postorbital depression,Frontal,True,89,95
+0.55,Transverse processes of 10th thoracic vertebra,Spinous process of 10th thoracic vertebra,Thoracic,False,490,657
+0.55,External auditory meatus size,Tubercle behind external auditory meatus,Temporal,False,35,194
+0.55,Maxillary sinus size,Maxillary sinus division,Maxilla,False,132,133
+0.55,Supramastoid sulcus closes anteriorly,Supramastoid sulcus width,Temporal,False,210,211
+0.55,Supraglabellar tubercle,Frontotemporale tubercle,Frontal,True,92,96
+0.55,Glabellar depression,Microdepression of glabella,Frontal,True,89,93
+0.55,Extensive mesial groove on upper canine,Extensive mesial groove on maxillary canine,Canine,False,40,295
+0.54,Supramastoid crest and zygomatic process contact,Supramastoid crest and lower temporal line continuity,Temporal,True,208,209
+0.54,Postglenoid process size,Vaginal process size,Temporal,False,182,184
+0.54,Limb joint proportion ???? ( ???◊??/???◊??????),Limb joint proportion ???? (???◊??/?????? ),Unassigned / Unassigned,False,514,516
+0.54,Limb joint proportion ????  (???◊??/?? ),Limb joint proportion ???? (???◊??/?????? ),Unassigned / Unassigned,False,515,516
+0.53,Depression above external occipital protuberance.,External occipital crest,Occipital,True,256,259
+0.53,Tympanic trough,Tegmen tympani,Temporal,True,188,191
+0.53,Lateral tubercle,Lateral condylar tubercle development,Mandible,False,360,397
+0.53,Mandibular fossa length,Mandibular fossa overhang,Temporal,False,176,178
+0.53,Articular tubercle anteroposterior curvature,Transverse concavity of articular tubercle,Temporal,True,162,163
+0.53,Fossa subcondylea depth,Pterygoid fossa depth,Mandible,False,398,408
+0.53,Occipital supratoral sulcus,Occipitomastoid crest,Occipital,True,253,263
+0.53,Occipital supratoral sulcus,Occipital bun,Occipital,True,253,255
+0.53,Mandibular symphysis robusticity,Mandibular symphysis orientation,Mandible,False,352,353
+0.52,Limb joint proportion ???? ( ???◊??/???◊??????),Limb joint proportion ????  (???◊??/?? ),Unassigned / Unassigned,False,514,515
+0.52,Greater trochanter,Orientation of greater trochanter,Femur,False,451,505
+0.52,Molar cingulum,Molar cingulum development,Molar,False,57,320
+0.52,Glabellar depression,Supratrigonal depression,Frontal,True,89,98
+0.52,Mastoid crest and upper temporal line contact,Occipital torus to upper temporal line contact,Temporal / Occipital,True,215,266
+0.52,Shape of mandibular canine,Basal keel on mandibular canine,Canine,False,301,303
+0.52,Articular eminence summit,Articular eminence form,Temporal,False,156,157
+0.52,Mastoid fissure,Squamotympanic fissure,Temporal,True,198,199
+0.51,Frontal trigone,Frontal sinus,Frontal,False,97,99
+0.51,Occipital torus development,Expansion of occipital torus,Occipital,False,250,251
+0.51,Frontal eminence,Frontal trigone,Frontal,False,88,97
+0.51,Sagittal crest,Sagittal keel,Parietal,False,78,79
+0.51,Bushman canine on maxillary canine,Shape of maxillary canine,Canine,False,297,300
+0.51,Basal keel of lower canine,Basal keel on mandibular canine,Canine,False,55,303
+0.51,Ectoglenoid crest,Tubercle on supramastoid crest,Temporal,True,165,213
+0.51,Lateral occipital depression on occipital sulcus,Depression above external occipital protuberance.,Occipital,True,254,256
+0.51,Tuberoacetabular sulcus width,Tuberoacetabular sulcus,Unassigned / Pelvis,True,576,636
+0.51,Calcaneus posterior talar facet angle,Talar posterior calcaneal facet angle,Calcaneus / Talus,False,649,650
+0.5,Mandibular fossa depth,Mandibular fossa overhang,Temporal,False,177,178
+0.5,Supramastoid crest and zygomatic process contact,Mastoid crest and upper temporal line contact,Temporal,True,208,215

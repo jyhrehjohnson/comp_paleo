@@ -1,0 +1,680 @@
+character_id,character_name,anatomical_region,skeletal_element,character_type,designation,is_diagnostic,n_states,n_publications,n_uses,synonym_of_name,publications,usage_status
+1,Projection of nasal bones above frontomaxillary suture,Cranial,Frontal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+2,Inferior orbital margin rounded laterally,Cranial,Orbit,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+3,Infraorbital foramen location,Cranial,Orbit,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+4,Anterior pillars,Craniofacial,Maxilla,discrete,,,2,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+5,Nasoalveolar clivus contour in coronal plane,Craniofacial,Maxilla,multistate,,,3,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+6,Nasal cavity entrance,Craniofacial,Nasal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+7,Anterior projection of zygomatic bone relative to piriform aperture (dishing),Craniofacial,Zygomatic,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+8,Masseteric position relative to sellion,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+9,Cranial capacity,Cranial,Brain,continuous,BOTH,True,5,4,4,,Berger et al. 2010 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+10,Cerebellar morphology,Cranial,Brain,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+11,O-M sinus present in high frequency,Craniofacial,Maxilla,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+12,Anteromedial incursion of the superior temporal lines,Cranial,Temporal,multistate,BOTH,True,3,4,4,,Berger et al. 2010 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+13,Asterionic notch,Cranial,Vault,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+14,Parietal overlap of occipital at asterion,Cranial,Parietal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+15,Postorbital constriction,Cranial,Parietal,continuous,BOTH,True,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+16,Pneumatization of temporal squama,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+17,Facial hafting,Craniofacial,Face,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+18,Supraglenoid gutter width,Cranial,Temporal,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+19,Petrous orientation,Cranial,Temporal,continuous,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+20,Origin of digastric muscle,Cranial,Unassigned,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+21,Mandibular cross-sectional area at M1,Dental,Mandible,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+22,Hollowing above and behind mental foramen,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+23,Mandibular deciduous canine shape,Dental,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+24,Incisal reduction,Dental,Incisor,multistate,BOTH,True,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+25,Premolar crown area,Dental,Premolar,discrete,,,0,2,2,,Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+26,Molar crown area,Dental,Molar,discrete,,,0,2,2,,Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+27,dM1 mesial crown profile,Dental,Molar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+28,Distal marginal ridge of dM2,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+29,Separation of molar and premolar cusp apices,Dental,Mandible,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+30,Frequency of well developed P3,Dental,Premolar,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+31,Mesiobuccal protrusion of P3 crown base,Dental,Premolar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+32,Orientation of mandibular premolar row (dental arcade shape),Dental,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+33,Parietal tuber,Cranial,Parietal,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+34,Parietomastoid angle,Dental,Parietal,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+35,External auditory meatus size,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+36,Separation of mandibular tooth rows,Dental,Mandible,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+37,Configuration of the superior orbital fissure,Cranial,Orbit,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+38,Size of Longus capitis insertion,Cranial,Occipital,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+39,Height of articular eminence above occlusal plane,Dental,Unassigned,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+40,Extensive mesial groove on upper canine,Dental,Canine,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+41,Depth of subarcuate fossa,Cranial,Temporal,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+42,Orientation and length of the post-incisive planum,Cranial,Mandible,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+43,Distinctiveness of angular process of mandible,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+44,Axis of ear bones,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+45,Area of inner ear,Cranial,Temporal,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+46,Presence/absence of frontal sinus,Cranial,Frontal,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+47,Position of infraorbital foramen relative to orbit,Cranial,Orbit,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+48,Glabellar prominence relative to sella,Cranial,Unassigned,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+49,Supraorbital expression,Cranial,Orbit,discrete,TAX,True,2,1,1,,Dart 1925 (USE),Single source
+50,Supraorbital contour,Craniofacial,Orbit,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+51,Position of zygomatic foramina,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+52,Patency of premaxillary suture in adults from frontal view,Craniofacial,Maxilla,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+53,Petrous apex ossified beyond spheno-occipital synchondrosis,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+54,I2 similar in shape to I1,Dental,Incisor,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+55,Basal keel of lower canine,Dental,Canine,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+56,Basal area of paracone of P3,Dental,Premolar,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+57,Molar cingulum,Dental,Molar,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+58,Metaconid of dp3,Dental,Premolar,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+59,Talonid basin of dp3,Dental,Premolar,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+60,Distal trigonid crest on dp4,Dental,Premolar,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+61,"Protocone of dp3, in occlusal view",Dental,Premolar,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+62,Crista obliqua of dp4,Dental,Premolar,discrete,,,0,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Not operationalized
+63,Condylar canal,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+64,Mandibular corpus depth along tooth row,Dental,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+65,Ethmo-sphenoid contact,Cranial,Basicranium,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+66,I1 lingual crenulations,Dental,Incisor,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+67,Canine sexual dimorphism,Dental,Canine,multistate,,,5,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+68,Sulcus obliqus,Dental,Dentition,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+69,Cranial vault thickness,Cranial,Vault,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+70,Calvarial height to breadth,Cranial,Vault,continuous,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+71,Cranial vault index,Cranial,Vault,continuous,BOTH,True,2,4,4,,Berger et al. 2010 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+72,Height of calvaria relative to orbits,Cranial,Vault,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+73,Maximum cranial breadth,Cranial,Vault,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+74,Cranial contour in norma occipitalis,Cranial,Vault,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+75,Anterior calvarial contour in profile,Cranial,Vault,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+76,Posterior calvarial contour,Cranial,Vault,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+77,Parietal wall verticality,Cranial,Parietal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+78,Sagittal crest,Cranial,Parietal,discrete,BOTH,True,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+79,Sagittal keel,Cranial,Parietal,discrete,BOTH,True,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+80,Upper facial breadth,Craniofacial,Face,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+81,Outline of superior facial mask,Craniofacial,Face,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+82,Lateral anterior facial contour,Craniofacial,Face,discrete,,,2,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+83,Facial prognathism,Craniofacial,Face,continuous,BOTH,True,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+84,Bregmatic protuberance,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+85,Precoronal depression,Cranial,Frontal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+86,Coronal reinforcement,Cranial,Frontal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+87,Frontal contour in norma verticalis,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+88,Frontal eminence,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+89,Glabellar depression,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+90,Glabellar development,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+91,Glabellar region forms as prominent block,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+92,Supraglabellar tubercle,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+93,Microdepression of glabella,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+94,Metopic keel,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+95,Lateral postorbital depression,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+96,Frontotemporale tubercle,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+97,Frontal trigone,Cranial,Frontal,discrete,,,2,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+98,Supratrigonal depression,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+99,Frontal sinus,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+100,Supraorbital sulcus,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+101,Supraorbital torus thickness,Cranial,Frontal,continuous,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+102,Supraorbital thickness gradient,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+103,Supraorbital torus development,Cranial,Frontal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+104,Superior orbital fissure shape,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+105,Supraorbital corner shape,Cranial,Frontal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+106,Lacrimal fossae location,Cranial,Orbit,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+107,Ethmolacrimal contact,Cranial,Orbit,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+108,Interorbital breadth,Cranial,Orbit,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+109,Orbital shape,Cranial,Orbit,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+110,Inferior orbital margin position relative to nasal margin,Cranial,Orbit,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+111,Nasal keel,Cranial,Nasal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+112,Eversion of superior nasal aperture margin,Cranial,Nasal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+113,Profile of nasal saddle and nasal roof,Cranial,Nasal,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+114,Inferior width of projecting nasal bone,Cranial,Nasal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+115,Anterior nasal spine relative to nasal aperture,Cranial,Nasal,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+116,Nasal margin crest/spine patterns,Cranial,Nasal,multistate,,,6,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+117,Nasal aperture margin sharpness,Cranial,Maxilla,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+118,Subnasal projection,Cranial,Maxilla,continuous,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+119,Subnasal length,Cranial,Maxilla,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+120,Alveolar clivus shape,Cranial,Maxilla,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+121,Protrusion of incisor alveoli beyond bicanine line in basal view,Cranial,Maxilla,discrete,,,2,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+122,External palate breadth,Cranial,Palate,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+123,Incisive canal development,Cranial,Palate,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+124,Palate thickness,Cranial,Palate,continuous,,,2,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+125,Incisive foramen position,Cranial,Palate,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+126,Anterior palate depth,Cranial,Palate,discrete,BOTH,,2,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+127,Palatine process orientation,Cranial,Palate,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+128,Canine jugum development,Cranial,Maxilla,multistate,,,3,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+129,Canine root orientation,Cranial,Maxilla,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+130,Canine fossa,Cranial,Maxilla,discrete,,,2,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+131,Maxillary trigone,Cranial,Maxilla,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+132,Maxillary sinus size,Cranial,Maxilla,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+133,Maxillary sinus division,Cranial,Maxilla,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+134,Infraorbital plate orientation,Cranial,Maxilla,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+135,Sulcus infraorbitalis,Cranial,Maxilla,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+136,Anterior zygomatic root position,Craniofacial,Maxilla,multistate,,,3,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+137,Zygomaticoalveolar crest,Craniofacial,Zygomatic,discrete,,,2,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+138,Malar diagonal length,Cranial,Zygomatic,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+139,Malar orientation,Cranial,Zygomatic,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+140,Zygomatic insertion height,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+141,Zygomatic bone orientation,Craniofacial,Zygomatic,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+142,Mediolateral thickness of zygomatic arch at root of frontal process,Craniofacial,Zygomatic,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+143,Expansion of medial edge of frontal process of zygomatic bone,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+144,Angular indentation of lateral orbital margin,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+145,Masseter origin height,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+146,Zygomatic temporal surface,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+147,Zygomatic prominence development,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+148,Zygomaticomaxillary steps to fossae present,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+149,Zygomatic arch relative to inferior orbital margin,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+150,Position of zygomatic angle,Craniofacial,Zygomatic,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+151,Lateral flaring of zygomatic arch development,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+152,Zygomatic arch alignment,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+153,Zygomatic process root,Craniofacial,Zygomatic,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+154,Temporal fossae size,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+155,Articular eminence position relative to occlusal plane,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+156,Articular eminence summit,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+157,Articular eminence form,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+158,Posterior slope of articular tubercle,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+159,Articular tubercle development,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+160,Articular tubercle projection,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+161,Articular tubercle and sub-temporal plane continuity,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+162,Articular tubercle anteroposterior curvature,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+163,Transverse concavity of articular tubercle,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+164,Integration of entoglenoid formation with articular tubercle,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+165,Ectoglenoid crest,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+166,Width between the tympanic plate and entoglenoid process,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+167,Entoglenoid process position relative to anterior zygomatic tubercle or ectoglenoid process,Craniofacial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+168,Entoglenoid process projection,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+169,Subarcuate fossa depth,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+170,Preglenoid plane extent,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+171,Sphenoid contribution to mandibular fossa,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+172,Contribution of tympanic plate to mandibular fossa,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+173,Orientation of anterior wall of TMJ,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+174,Tubercle on anterior wall of TMJ,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+175,Medial recess of mandibular fossa,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+176,Mandibular fossa length,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+177,Mandibular fossa depth,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+178,Mandibular fossa overhang,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+179,Convexity of posterior wall of mandibular fossa,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+180,Postglenoid process shape in norma frontalis,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+181,Postglenoid and tympanic fusion,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+182,Postglenoid process size,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+183,Postglenoid process extent relative to the tympanic,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+184,Vaginal process size,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+185,Styloid process fusion,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+186,Crista petrosa development,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+187,Tympanic shape,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+188,Tympanic trough,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+189,Tympanic plate thickness,Cranial,Temporal,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+190,Lateral tympanic extension,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+191,Tegmen tympani,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+192,Middle ear depth,Cranial,Temporal,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+193,Mediolateral position of external auditory meatus,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+194,Tubercle behind external auditory meatus,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+195,Orientation of the long axis of external auditory meatus,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+196,Suprameatal spine,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+197,Eustachian process of tympanic,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+198,Mastoid fissure,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+199,Squamotympanic fissure,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+200,Squamotympanic fissure depth,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+201,Maximum lateral projection of mastoid,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+202,Mastoid process lateral inflation,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+203,Mastoid process size,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+204,Mastoid process orientation,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+205,Mastoid tip position,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+206,Mastoid face,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+207,Supramastoid crest development,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+208,Supramastoid crest and zygomatic process contact,Craniofacial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+209,Supramastoid crest and lower temporal line continuity,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+210,Supramastoid sulcus closes anteriorly,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+211,Supramastoid sulcus width,Cranial,Temporal,continuous,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+212,Tubercle above the supramastoid process,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+213,Tubercle on supramastoid crest,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+214,Mastoid crest projection,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+215,Mastoid crest and upper temporal line contact,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+216,Mastoid crest and supramastoid crest orientation,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+217,Juxtamastoid eminence,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+218,Digastric fossa depth,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+219,Digastric fossa length,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+220,Digastric fossa width,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+221,Digastric fossa cross-section shape,Cranial,Temporal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+222,Digastric groove morphology,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+223,Angular torus,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+224,Temporal squama height,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+225,Temporal squama shape,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+226,Anterior contour of temporal squama,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+227,Superior contour of temporal squama,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+228,Posterior contour of temporal squama,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+229,Squamosal suture overlap extensive,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+230,Position of temporal emphasis,Cranial,Temporal,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+231,Temporal line projection,Cranial,Temporal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+232,Depression beneath the upper temporal line,Cranial,Parietal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+233,Position of temporal lines on parietal bones,Cranial,Vault,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+234,Depression between temporal lines,Cranial,Parietal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+235,Temporal band width in lateral view,Cranial,Vault,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+236,Temporal band projection,Cranial,Parietal,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+237,Temporal line position,Cranial,Parietal,discrete,BOTH,,2,4,4,,Berger et al. 2010 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+238,Parietomastoid angle development,Cranial,Parietal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+239,Prelambdoidal depression,Cranial,Parietal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+240,Projection on lambdoid suture (processus asteriacus),Cranial,Parietal,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+241,Upper occipital squama curvature,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+242,Occipital squama shape,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+243,Nuchal plane inclination,Cranial,Occipital,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+244,Relative height of nuchal area,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+245,Compound temporal nuchal crest in males,Cranial,Occipital,multistate,BOTH,True,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+246,Nuchal crest emphasis,Cranial,Occipital,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+247,Occipital angulation,Cranial,Occipital,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+248,Lower occipital squama shape,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+249,Longus capitis insertion size,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+250,Occipital torus development,Cranial,Occipital,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+251,Expansion of occipital torus,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+252,Occipital plane length,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+253,Occipital supratoral sulcus,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+254,Lateral occipital depression on occipital sulcus,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+255,Occipital bun,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+256,Depression above external occipital protuberance.,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+257,External occipital protuberance,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+258,Tuberculum linearum on occipital,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+259,External occipital crest,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+260,Suprainiac fossa,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+261,Walls of suprainiac fossa,Cranial,Occipital,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+262,Retromastoid process,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+263,Occipitomastoid crest,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+264,Occipital torus and supramastoid crest contact,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+265,Occipital torus to mastoid crest contact,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+266,Occipital torus to upper temporal line contact,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+267,Inion location,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+268,Inion/endinion location,Cranial,Occipital,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+269,Occipitomarginal sinus frequency,Cranial,Occipital,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+270,Foramen magnum shape,Cranial,Occipital,discrete,BOTH,True,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+271,Foramen magnum position,Cranial,Occipital,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+272,Foramen magnum inclination,Cranial,Occipital,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+273,Cranial base breadth,Cranial,Basicranium,continuous,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+274,Basioccipital length,Cranial,Basicranium,continuous,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+275,Cranial base flexion,Cranial,Basicranium,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+276,Posterior base shape,Cranial,Basicranium,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+277,Cerebellum position,Cranial,Brain,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+278,Anterior pole shape,Cranial,Brain,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+279,Enamel thickness,Dental,Dentition,multistate,BOTH,True,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+280,Dental development rate,Dental,Dentition,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+281,Cingulum expression,Dental,Dentition,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+282,Sulcus obliqus development,Dental,Dentition,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+283,Fovea posterior development,Dental,Dentition,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+284,Maxillary incisor heteromorphy,Dental,Incisor,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+285,Incisor procumbency,Dental,Incisor,discrete,,,2,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+286,Presence of Maxillary I2/C diastema,Dental,Incisor,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+287,Maxillary incisor-to postcanine ratio,Dental,Incisor,continuous,BOTH,True,3,4,4,,Berger et al. 2010 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+288,Lingual crenulations of maxillary I1,Dental,Incisor,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+289,Labial curvature of maxillary I1,Dental,Incisor,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+290,Shovel on maxillary I1,Dental,Incisor,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+291,Double shovel on maxillary I1,Dental,Incisor,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+292,Shovel shape in maxillary I2,Dental,Incisor,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+293,Canine robusticity,Dental,Canine,discrete,BOTH,True,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+294,Canine size reduction,Dental,Canine,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+295,Extensive mesial groove on maxillary canine,Dental,Canine,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+296,Lingual ridge development on maxillary canine,Dental,Canine,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+297,Bushman canine on maxillary canine,Dental,Canine,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+298,Distal accessory ridge development on maxillary canine,Dental,Canine,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+299,Lingual shape of maxillary canine,Dental,Canine,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+300,Shape of maxillary canine,Dental,Canine,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+301,Shape of mandibular canine,Dental,Canine,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+302,Lingual ridge development on mandibular canine,Dental,Canine,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+303,Basal keel on mandibular canine,Dental,Canine,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+304,Maxillary premolar molarization,Dental,Premolar,multistate,,,3,4,4,,Asfaw et al. 1999 (USE); Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+305,Buccal grooves on maxillary premolars,Dental,Premolar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+306,P3 position,Dental,Premolar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+307,Maxillary P3 cusp heteromorphy,Dental,Premolar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+308,Maxillary P3 root number,Dental,Premolar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+309,Maxillary P3 mesiobuccal line extent,Dental,Premolar,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+310,Mandibular P3 root number,Dental,Premolar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+311,Frequency of well developed metaconid on mandibular P3,Dental,Premolar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+312,Mandibular P3 shape,Dental,Premolar,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+313,Lingual cusp on mandibular P4,Dental,Premolar,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+314,Mandibular P4 root number,Dental,Premolar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+315,Mandibular P4 shape,Dental,Premolar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+316,Postcanine crown area,Dental,Molar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+317,Size of M1 relative to M2,Dental,Molar,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+318,Size of M1 relative to M3,Dental,Molar,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+319,Size of M2 relative to M3,Dental,Molar,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+320,Molar cingulum development,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+321,Molar dentine horn height,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+322,Maxillary molar morphology,Dental,Molar,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+323,Protocristid groove prominence of mandibular molars,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+324,Lingual marginal ridge development,Dental,Molar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+325,Positions of buccal and lingual cusps relative to crown margin,Dental,Molar,multistate,,,5,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+326,Protoconid/metaconid more mesial cusp on molars,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+327,Peak of enamel thickness between the roots of molars,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+328,Maxillary M1 shape,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+329,Cusp 5 on maxillary M1,Dental,Molar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+330,Enamel extension on maxillary M1,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+331,Carabelli's cusp on mandibular M1,Dental,Molar,multistate,,,5,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+332,Anterior fovea on mandibular M1,Dental,Molar,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+333,Cusp number on mandibular M1,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+334,Protostylid on mandibular M1,Dental,Molar,multistate,,,6,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+335,Cusp 7 on mandibular M1,Dental,Molar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+336,Root number on mandibular M1,Dental,Molar,discrete,,,1,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+337,Presence of mid-trigonid crest in mandibular M1 and/or M2,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+338,Absence of cusp 5 in mandibular M1 and/or M2,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+339,Maxillary M2 shape,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+340,Hypocone on maxillary M2,Dental,Molar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+341,Groove pattern on mandibular M2,Dental,Molar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+342,Cusp number on mandibular M2,Dental,Molar,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+343,Root number on mandibular M2,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+344,Maxillary M3 agenesis,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+345,Torsomolar angle on mandibular M3,Dental,Molar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+346,Protocone size relative to paracone of deciduous m1,Dental,Premolar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+347,Deciduous mandibular m1 shape,Dental,Molar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+348,Talonid basin of deciduous m1,Dental,Premolar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+349,Presence of metaconid of mandibular deciduous m1,Dental,Premolar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+350,Distal trigonid crest on mandibular deciduous m2,Dental,Premolar,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+351,Crista obliqua of maxillary deciduous m2,Dental,Premolar,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+352,Mandibular symphysis robusticity,Cranial,Mandible,continuous,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+353,Mandibular symphysis orientation,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+354,Projection of mental protruberance,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+355,Central keel,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+356,Mandibular incurvation,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+357,Incisura submentalis,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+358,Medial crest in digastric fossa,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+359,Digastric fossa direction,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+360,Lateral tubercle,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+361,Inferior transverse torus development,Cranial,Mandible,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+362,Post-incisive planum development,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+363,Position of genioglossus insertion,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+364,Position of geniohyoideus insertion,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+365,Position of digastric insertion,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+366,Fossae genioglossus definition,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+367,Submandibular fossa depth,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+368,Anterior marginal tubercle position,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+369,Mental foramen opening direction,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+370,Mental foramen position,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+371,Mental foramen height,Cranial,Mandible,continuous,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+372,Mental foramen number,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+373,Torus marginalis superius development,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+374,Torus marginalis inferius development,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+375,Horizontal distance between TMJ and M2 or M3,Cranial,Mandible,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+376,Mandibular extramolar sulcus width,Cranial,Mandible,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+377,Retromolar space,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+378,Retromolar area inclination,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+379,Orientation of mandibular premolar row,Cranial,Mandible,continuous,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+380,Inferior alveolar margin orientation,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+381,Sulcus intertoralis development,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+382,Prominentia lateralis relief,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+383,Prominentia lateralis position,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+384,Ramus length,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+385,Ramus root anterior position,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+386,Ramus root vertical position,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+387,Internal coronoid pillar orientation,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+388,Crista ectocondyloidea development on the lateral face of the ramus.,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+389,Crista endocondyloidea relief on the medial face of the ramus,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+390,Crista endocondyloidea orientation,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+391,Position of the junction between the mandibular notch and the condyle articular surface,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+392,Position of the deepest point of the mandibular notch,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+393,Crest of the mandibular notch,Cranial,Mandible,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+394,Planum triangulare size,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+395,Planum triangulare depth,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+396,Condyle height relative to the coronoid,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+397,Lateral condylar tubercle development,Cranial,Mandible,multistate,,,4,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+398,Fossa subcondylea depth,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+399,Fossa subcondylea development,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+400,Mandibular foramen shape,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+401,Lingula mandibulae,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+402,Mylohyoid line orientation,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+403,Mylohyoid line position,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+404,Mylohyoid groove orientation,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+405,Bony bridge in mylohyoid groove,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+406,Fossa masseterica depth,Cranial,Mandible,multistate,,,3,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+407,Gonial profile,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+408,Pterygoid fossa depth,Cranial,Mandible,discrete,,,2,3,3,,Dembo et al. 2015 (CHAR); Dembo et al. 2015 (DESC); Strait & Grine 2004 (CHAR); Strait et al. 1997 (CHAR),Shared
+409,Canine size increase,Dental,Canine,continuous,TAX,True,0,1,1,,White et al. 1994 (USE),Not operationalized
+410,"dM1 cusp size, shape, and location",Dental,Molar,continuous,TAX,True,0,1,1,,White et al. 1994 (USE),Not operationalized
+411,Temporomandibular joint,Cranial,Mandible,discrete,TAX,True,0,1,1,,White et al. 1994 (USE),Not operationalized
+412,P3 symmetry,Dental,Premolar,continuous,TAX,True,0,1,1,,White et al. 1994 (USE),Not operationalized
+413,Mandibular diastema,Cranial,Mandible,discrete,TAX,True,2,1,1,,Dart 1925 (USE),Single source
+414,Cranial vault orientation,Unassigned,Unassigned,Not recorded,,,0,0,0,,,Not operationalized
+415,Canine to postcanine ratio,Dental,Dentition,continuous,PHY,,3,1,1,,Asfaw et al. 1999 (USE),Single source
+416,Postcanine absolute size,Dental,Dentition,discrete,PHY,,0,1,1,,Asfaw et al. 1999 (USE),Not operationalized
+417,Upper P3 occlusal outline,Dental,Dentition,discrete,PHY,,0,1,1,,Asfaw et al. 1999 (USE),Not operationalized
+418,Postcanine PM/M cusp wear,Dental,Dentition,discrete,,,0,1,1,,Asfaw et al. 1999 (USE),Not operationalized
+419,Maxillary dental arcade shape,Dental,Maxilla,discrete,,,0,1,1,,Asfaw et al. 1999 (USE),Not operationalized
+420,Posterior dental arcade,Dental,Maxilla,discrete,,,0,1,1,,Asfaw et al. 1999 (USE),Not operationalized
+421,Inferolateral nasal aperture margin,Craniofacial,Nasal,discrete,,,0,1,1,,Asfaw et al. 1999 (USE),Not operationalized
+422,Upper I2 root lateral to nasal aperature,Dental,Incisor,discrete,PHY,,0,1,1,,Asfaw et al. 1999 (USE),Not operationalized
+423,Maxillary fossula,Craniofacial,Maxilla,discrete,PHY,,0,1,1,,Asfaw et al. 1999 (USE),Not operationalized
+424,Subnasal to instranasal contours,Craniofacial,Nasal,multistate,PHY,,3,1,1,,Asfaw et al. 1999 (USE),Single source
+425,Separation of vomeral/Anterior septal insertion,Craniofacial,Nasal,multistate,PHY,False,3,1,1,,Asfaw et al. 1999 (USE),Single source
+426,Facial dishing,Craniofacial,Nasal,discrete,PHY,False,2,1,1,,Asfaw et al. 1999 (USE),Single source
+427,Relative size of posterior temporalis,Cranial,Temporal,multistate,PHY,False,3,1,1,,Asfaw et al. 1999 (USE),Single source
+428,Lateral infraorbital margin blunt and protruding,Craniofacial,Face,discrete,PHY,False,2,1,1,,Berger et al. 2010 (USE),Single source
+429,Convexity/concavity of infraorbital region,Craniofacial,Orbit,discrete,PHY,False,2,1,1,,Berger et al. 2010 (USE),Single source
+430,Infraorbital foramen height,Craniofacial,Orbit,multistate,PHY,False,3,1,1,,Berger et al. 2010 (USE),Single source
+431,Upper Central Incisor winging,Dental,Incisor,Not recorded,,,4,1,1,,ASUDAS (USE),Single source
+432,Upper Incisor labial convexity,Dental,Incisor,Not recorded,,,5,1,1,,ASUDAS (USE),Single source
+433,Interruption Groove,Dental,Incisor,Not recorded,,,2,1,1,,ASUDAS (USE),Single source
+434,Upper Incisor Tuberculum Dentale,Dental,Incisor,Not recorded,,,6,1,1,,ASUDAS (USE),Single source
+435,Upper Canine Tuberculum Dentale,Dental,Canine,Not recorded,,,8,1,1,,ASUDAS (USE),Single source
+436,Upper Canine Mesial Ridge,Dental,Canine,Not recorded,,,4,0,0,,,No publication
+437,Distal Accessory ridge on mandibular canines,Dental,Canine,Not recorded,,,6,0,0,,,No publication
+438,Upper premolar mesial and distal accessory cusps,Dental,Premolar,Not recorded,,,2,0,0,,,No publication
+439,Tricusped Upper Premolars,Dental,Premolar,Not recorded,,,2,0,0,,,No publication
+440,Upper Molar metacone development,Dental,Molar,Not recorded,,,6,0,0,,,No publication
+441,Infraglenoid tubercle (scapular),Postcranial,Scapula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+442,Axillary border,Postcranial,Scapula,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+443,Spinous process root (scapular),Postcranial,Scapula,Not recorded,,,0,1,1,,Wood & Brummel 2023 (CHAR),Not operationalized
+444,Orientation of scapular spine,Postcranial,Scapula,Not recorded,,,0,1,1,,Wood & Brummel 2023 (CHAR),Not operationalized
+445,Bar-glenoid angle,Postcranial,Scapula,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+446,Sub-scapula fossa,Postcranial,Scapula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+447,Infra spinous fossa,Postcranial,Scapula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+448,Humerus anteroposterior shaft curvature,Postcranial,Humerus,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+449,Humeral torsion,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+450,Intertrochanteric crest,Postcranial,Femur,Not recorded,,,0,1,1,,Wood & Brummel 2023 (CHAR),Not operationalized
+451,Greater trochanter,Postcranial,Femur,Not recorded,,,0,1,1,,Wood & Brummel 2023 (CHAR),Not operationalized
+452,Femur shaft in cross-section,Postcranial,Femur,Not recorded,,,0,1,1,,Wood & Brummel 2023 (CHAR),Not operationalized
+453,Bicondylar angle,Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+454,Robusticity of fibula,Postcranial,Fibula,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+455,Robusticity of tibia,Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+456,Acetabulum notch,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+457,Iliac pillar,Postcranial,Pelvis,Not recorded,,,0,1,1,,Wood & Brummel 2023 (CHAR),Not operationalized
+458,Postcranial proportions,Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+459,Tibia torsion,Postcranial,Tibia,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+460,Tarsus: talar head torsion,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+461,Navicular tuberosity,Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+462,Femoral neck index (ratio of AP/SI),Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+463,Tibial cortical index,Postcranial,Tibia,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+464,Scaphoid trapexium-trapezoid facet,Postcranial,Unassigned,Not recorded,,,0,1,1,,Wood & Brummel 2023 (CHAR),Not operationalized
+465,Scaphoid-capitate facet,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+466,Trapezoid shape,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+467,Capitate-MC2 articulation,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+468,MC2-trapezium orientation,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+469,Capitate-trapezoid articulation,Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+470,Waisting of capitate,Postcranial,Capitate,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+471,Mc3 styloid process,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+472,Relative length of the thumb to fingers,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+473,Robusticity of MC1 a relative to medial MCs,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+474,Relative robusticity of MC1 head,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+475,Shape of trapezium-MC1 facet,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+476,Development of opponens pollicis (OP) and dorsal interossei (DI),Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+477,Development of adductors and short flexors,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+478,Palmar break on MC1 head,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+479,Proportionately large flexor pollicis longus,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+480,Apical tuft expansion (for all digits),Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+481,Ungual fossa,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+482,Ungual spine,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+483,Radially-oriented Mc3 head,Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+484,Asymmetric Mc2 and Mc4 heads,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+485,Degree of curvature in proximal phalanges,Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+486,Development of flexor sheaths,Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+487,Scaphoid tubercle,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+488,Projection of hamate hamulus,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+489,Spinous process of 4th thoracic vertebra,Postcranial,Thoracic,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+490,Transverse processes of 10th thoracic vertebra,Postcranial,Thoracic,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+491,Displacement of postzygapophyses beyond caudal margin of centrum on 11th thoracic vertebra,Postcranial,Thoracic,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+492,Spinous process of 2nd lumbar vertebra,Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+493,Transverse width of centrum of 2nd lumbar vertebrae,Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+494,Number of fused vertebrae in sacrum,Postcranial,Sacrum,Not recorded,,,0,1,1,,Wood & Brummel 2023 (CHAR),Not operationalized
+495,Maximum transverse (side-to-side) width of sacrum,Postcranial,Sacrum,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+496,Lateral supracondylar ridge of humerus,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+497,Shaft of radius,Postcranial,Radius,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+498,Proximal extension of olecranon process of unla,Postcranial,Ulna,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+499,Medial margin of capitate,Postcranial,Capitate,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+500,Arching of metacarpals,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+501,Orientation of wings of ilium,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+502,Shape of greater sciatic notch,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+503,Orientation of acetabulum,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+504,SI Diameter of femoral head,Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+505,Orientation of greater trochanter,Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+506,Height of tip of greater trochanter,Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+507,Middle part of distal margin of tibia in posterior view,Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+508,Transverse width of medial malleolus of tibia,Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+509,Lateral malleolus of fibula in lateral view,Postcranial,Fibula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+510,Distal process of talus,Postcranial,Talus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+511,Medial process of talus medial and plantar to tibial facet,Postcranial,Talus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+512,Arching of metatarsals,Postcranial,Metatarsal,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+513,Shape of proximal margin of proximal pedal phalanx I in lateral view,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+514,Limb joint proportion ???? ( ???◊??/???◊??????),Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+515,Limb joint proportion ????  (???◊??/?? ),Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+516,Limb joint proportion ???? (???◊??/?????? ),Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+517,Limb joint proportion  ???? ( ??/^4???◊??????◊??◊??),Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+518,Tibia vs. Humerus length,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+519,Shaft of unla,Postcranial,Ulna,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+520,Axis vertebral canal maximum dorsoventral diameter divided by maximum transverse diameter,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+521,Atlas anterior tubercle caudal projection,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+522,Atlas posterior arch,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+523,Axis morphology,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+524,C7 Vertebrae Spinous Process Length,Postcranial,Cervical,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+525,C6 Vertebrae Spinous Process Angle,Postcranial,Cervical,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+526,Lumbar lordosis,Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+527,Length of transverse processes on lumbar vertebrae,Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+528,Orientation of transverse process of L2 in cranial view,Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+529,Relative clavicle length,Postcranial,Clavicle,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+530,Clavicle robusticity,Postcranial,Clavicle,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+531,Shape of glenoid cavity of scapula,Postcranial,Scapula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+532,Humerus head,Postcranial,Humerus,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+533,Humeral deltoid tuberosity,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+534,Humeral medial pillar index,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+535,Humeral capitulum shape,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+536,Condylo-trochlear sulcus depth of humerus,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+537,Radius relative neck length,Postcranial,Radius,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+538,Radial tuberosity position,Postcranial,Radius,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+539,Olecranon size,Postcranial,Ulna,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+540,Trochlear notch orientation on ulna,Postcranial,Ulna,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+541,Radial notch of ulna,Postcranial,Ulna,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+542,Supinator crest of ulna,Postcranial,Ulna,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+543,Midshaft shape of Ulna,Postcranial,Ulna,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+544,Palmar projection of the trapezium tubercle,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+545,First proximal maunal phalanx index,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+546,Width of distal manual phalanges,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+547,Inlet index,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+548,Presence of acetabulospinous buttress,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+549,Orientation of AIIS relative to anterior iliac margin,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+550,Depth of iliopsoas groove,Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+551,Thickness of superior pubic ramus,Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+552,Length of superior pubic ramus,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+553,Fusion of the ventral face of the S1-S2 vertebral bodies of the sacrum,Postcranial,Sacrum,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+554,Hypotrochanteric fossa and crest on the femur,Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+555,Femoral neck-shaft angle,Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+556,Patella height-breadth index,Postcranial,Patella,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+557,Tibia retroversion angle,Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+558,Tibial condyles displacement,Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+559,Cross-sectional shape of tibia,Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+560,Malleolar facet shape,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+561,Talar head width index,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+562,Rectangular talar trochlea,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+563,Shape of calcaneus,Postcranial,Calcaneus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+564,Projection of sustentaculum tali on calcaneus,Postcranial,Calcaneus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+565,Breadth of proximal fourth metatarsal,Postcranial,Metatarsal,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+566,Width of the distal tuberosity of the distal hallucal phalanx,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+567,Iliac crest,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+568,Acetabulosacral buttress,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+569,Retroauricular area,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+570,Iliac tuberosity,Postcranial,Pelvis,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+571,Sacroiliac (auricular) joint surface,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+572,Iliopubic eminence,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+573,Pubic tubercle,Postcranial,Pelvis,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+574,Iliofemoral ligament attachment site,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+575,Pubic symphyseal face,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+576,Tuberoacetabular sulcus width,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+577,Obturator crest,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+578,Ischiopubic ramus,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+579,Sacrum,Postcranial,Sacrum,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+580,Dorsal alar tubercles,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+581,Auricular surface,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+582,Sacral alae index,Postcranial,Sacrum,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+583,Dorsal sacral intermediate fossa,Postcranial,Sacrum,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+584,Inferior margin of lateral sacral ridge,Postcranial,Sacrum,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+585,Intermediate dorsal crest/tubercles,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+586,Orientation of glenoid cavity,Postcranial,Scapula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+587,Scapula - L/W ratio of coracoid process,Postcranial,Scapula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+588,Glenocoracoid angle,Postcranial,Scapula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+589,Scapula - B/L ratio of spine,Postcranial,Scapula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+590,Claviculohumeral index,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+591,Clavicle - shape of conoid tubercle (Breadth/length),Postcranial,Clavicle,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+592,Humerus position of lateral epicondyle relative to lateral condyle,Postcranial,Humerus,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+593,Vertebral canal shape of lumbar vertebrate 1,Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+594,C2 spinous process index,Postcranial,Cervical,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+595,Wedging of first lumbar vertebrae,Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+596,Elevation of greater tronchanter,Postcranial,Femur,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+597,Tibial plateu index,Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+598,Talus neck angle,Postcranial,Talus,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+599,Flexor hallucis longus groove,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+600,Talus - medial tubercles,Postcranial,Talus,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+601,Mt1 torsion,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+602,Mt1 head size,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+603,Mt IV shaft torsion,Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+604,Limb proportions (humerus/femur ratio),Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+605,Lateral expansion of greater trochanter,Postcranial,Femur,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+606,Pilaster,Postcranial,Unassigned,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+607,Linea aspera,Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+608,Patella anteroposterior thickness relative to SI height,Postcranial,Patella,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+609,Tibia popliteal (soleal) line,Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+610,Proximal tibial shaft curvature,Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+611,Diaphyseal anterior border (tibia),Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+612,Distal tibial shaft curvature,Postcranial,Tibia,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+613,Brachial index,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+614,Relative humeral length,Postcranial,Humerus,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+615,Humeral to femoral diaphyseal strength,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+616,Upper to lower limb joint size propertions,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+617,Angle of acromial extremity to plane of shaft,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+618,Mid-lateral shaft cross-sectional shape of clavicle,Postcranial,Clavicle,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+619,Thickness of scapular spine relative to glenoid height,Postcranial,Scapula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+620,Axilloglenoid angle of scapula,Postcranial,Scapula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+621,Projection of medial epicondyle of humerus,Postcranial,Humerus,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+622,Brachioradialis crest of humerus,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+623,Septal aperture of humerus,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+624,Supracapitular fossa of humerus,Postcranial,Humerus,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+625,Olecranon fossa of humerus,Postcranial,Humerus,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+626,Capitular superoinferior breadth/humeral distal articular breadth of humerus,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+627,Trochlear/capitular keel of humerus,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+628,Radial head diameter/neck length,Postcranial,Radius,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+629,M. flexor carpi ulnaris tubercle on ulna,Postcranial,Ulna,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+630,Trochlear keel of ulna,Postcranial,Ulna,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+631,Radial notch index,Postcranial,Radius,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+632,M. flexor digitorum superficialis origin of ulna,Postcranial,Ulna,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+633,Cristal (iliac) tubercle,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+634,Anterior inferior iliac spine shape,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+635,Posterior iliac height,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+636,Tuberoacetabular sulcus,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+637,Relative auricular-acetabular distance,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+638,Minimum thickness of acetabulosacral buttress,Postcranial,Pelvis,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+639,Retroauricular height,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+640,Relative femoral neck length,Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+641,Femur neck cross-sectional long axis,Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+642,Tibia midshaft relative muscle attachment size,Postcranial,Tibia,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+643,Morphology of triangluar attachment area for inferior interosseous ligament on tibia,Postcranial,Tibia,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+644,Mediolateral breadth of fibular malleolus,Postcranial,Fibula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+645,Width of distal tibiofibular facet,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+646,Fibula talar articular surface orientation,Postcranial,Fibula,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+647,Talar trochlear medial and lateral radii of curvature,Postcranial,Talus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+648,Talar medial malleolar surface,Postcranial,Talus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+649,Calcaneus posterior talar facet angle,Postcranial,Calcaneus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+650,Talar posterior calcaneal facet angle,Postcranial,Talus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+651,Talar fibular facet/neck length index,Postcranial,Talus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+652,Talar head projection index,Postcranial,Talus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+653,Talar trochlear breadth/length index,Postcranial,Talus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+654,Talar trochlear breadth/fibular facet projection index,Postcranial,Talus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+655,Calcaneal fossa on inferomedial surface for cuboid projection,Postcranial,Calcaneus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+656,First metatarsal diaphysis,Postcranial,Metatarsal,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+657,Spinous process of 10th thoracic vertebra,Postcranial,Thoracic,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+658,Displacement of postzygapophyses beyond caudal margin of centrum on 12th thoracic vertebra,Postcranial,Thoracic,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+659,Spinous process of 3rd presacral vertebra (L3),Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+660,Transverse width of centrum of first presacral vertebra (L5),Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+661,Arching of manual phalanges,Postcranial,Phalanges,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+662,Arching of pedal phalanges other than distal phalanx,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+663,Shape of proximal margin of proximal manual phalanx III in lateral view,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+664,C6 vertebrae spinous process length,Postcranial,Cervical,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+665,C7 vertebrae spinous process angle,Postcranial,Cervical,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+666,Orientation of transverse process of L3 in cranial view,Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+667,Vertebral canal shape of first presacral vertebra,Postcranial,Lumbar,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+668,Obdurator internus groove,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+669,Lunate surface index,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+670,Pisiform index,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+671,Hyoid bulla,Postcranial,Hyoid,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+672,Articular surface extension of olecranon fossa on humerus,Postcranial,Humerus,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+673,Articulation of Mc4 with capitate,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+674,Presence of ligament pit on distolateral edge of hamate,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+675,Iliac isthmus length,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+676,Depth of patellar groove on femur,Postcranial,Femur,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source
+677,Elevation of lateral lip of patellar groove on femur,Postcranial,Femur,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+678,Orientation of Mt1 facet on entocuneiform,Postcranial,Unassigned,Not recorded,,,2,1,1,,Wood & Brummel 2023 (CHAR),Single source
+679,Size of navicular facet on calcaneus,Postcranial,Calcaneus,Not recorded,,,3,1,1,,Wood & Brummel 2023 (CHAR),Single source

@@ -1,0 +1,36 @@
+skeletal_element,states,n,characters
+Temporal,absent / present,15,Angular torus | Ectoglenoid crest | Juxtamastoid eminence | Mastoid fissure | Medial recess of mandibular fossa | Sphenoid contribution to mandibular fossa | Squamotympanic fissure | Supramastoid sulcus closes anteriorly | Suprameatal spine | Tegmen tympani | Tubercle above the supramastoid process | Tubercle behind external auditory meatus | Tubercle on anterior wall of TMJ | Tubercle on supramastoid crest | Tympanic trough
+Unassigned,absent / present,12,Arching of metacarpals | Arching of pedal phalanges other than distal phalanx | Articulation of Mc4 with capitate | Atlas anterior tubercle caudal projection | Intermediate dorsal crest/tubercles | Mc3 styloid process | Obdurator internus groove | Palmar break on MC1 head | Proportionately large flexor pollicis longus | Rectangular talar trochlea | Ungual fossa | Ungual spine
+Frontal,absent / present,10,Bregmatic protuberance | Frontal eminence | Frontal sinus | Frontotemporale tubercle | Glabellar depression | Lateral postorbital depression | Metopic keel | Microdepression of glabella | Supraglabellar tubercle | Supratrigonal depression
+Occipital,absent / present,10,Depression above external occipital protuberance. | External occipital crest | External occipital protuberance | Lateral occipital depression on occipital sulcus | Occipital bun | Occipital supratoral sulcus | Occipitomastoid crest | Retromastoid process | Suprainiac fossa | Tuberculum linearum on occipital
+Mandible,absent / present,9,Anterior marginal tubercle position | Bony bridge in mylohyoid groove | Central keel | Incisura submentalis | Lateral tubercle | Lingula mandibulae | Mandibular diastema | Medial crest in digastric fossa | Retromolar space
+Parietal,absent / present,5,Depression beneath the upper temporal line | Depression between temporal lines | Parietal overlap of occipital at asterion | Prelambdoidal depression | Projection on lambdoid suture (processus asteriacus)
+Temporal,shallow / deep,4,Digastric fossa depth | Mandibular fossa depth | Middle ear depth | Squamotympanic fissure depth
+Mandible,flat / shallow / deep,3,Fossa masseterica depth | Fossa subcondylea depth | Planum triangulare depth
+Maxilla,absent / present,3,Anterior pillars | Canine fossa | Maxillary trigone
+Molar,≥ 1 / <1,3,Size of M1 relative to M2 | Size of M1 relative to M3 | Size of M2 relative to M3
+Occipital,not continuous / continuous,3,Occipital torus and supramastoid crest contact | Occipital torus to mastoid crest contact | Occipital torus to upper temporal line contact
+Temporal,narrow / wide,3,Digastric fossa width | Mandibular fossa length | Supraglenoid gutter width
+Temporal,not continuous / continuous,3,Mastoid crest and upper temporal line contact | Supramastoid crest and lower temporal line continuity | Supramastoid crest and zygomatic process contact
+Cervical,short / long,2,C6 vertebrae spinous process length | C7 Vertebrae Spinous Process Length
+Dentition,weak to moderate / strong,2,Sulcus obliqus | Sulcus obliqus development
+Femur,low / high,2,Bicondylar angle | Femoral neck-shaft angle
+Frontal,present / absent,2,Frontal trigone | Supraorbital sulcus
+Incisor,absent / marginal / whole surface,2,I1 lingual crenulations | Lingual crenulations of maxillary I1
+Lumbar,dorsolateral / lateral,2,Orientation of transverse process of L2 in cranial view | Orientation of transverse process of L3 in cranial view
+Mandible,weak/absent / clearly defined,2,Crista ectocondyloidea development on the lateral face of the ramus. | Crista endocondyloidea relief on the medial face of the ramus
+Mandible,weak/absent / clearly visible,2,Torus marginalis inferius development | Torus marginalis superius development
+Mandible,weakly developed / intermediate / strongly developed,2,Fossa subcondylea development | Planum triangulare size
+Mandible,shallow / deep,2,Pterygoid fossa depth | Submandibular fossa depth
+Molar,absent / minimal,2,Maxillary M3 agenesis | Torsomolar angle on mandibular M3
+Parietal,present / absent,2,Parietal wall verticality | Sagittal crest
+Premolar,one / two,2,Mandibular P3 root number | Mandibular P4 root number
+Temporal,high / low,2,Maximum lateral projection of mastoid | Temporal squama height
+Temporal,absent / narrow / wide,2,Supramastoid sulcus width | Width between the tympanic plate and entoglenoid process
+Temporal,flat / large rounded profile / small rounded profile,2,Articular tubercle anteroposterior curvature | Transverse concavity of articular tubercle
+Temporal,rounded / rectilinear,2,Anterior contour of temporal squama | Superior contour of temporal squama
+Temporal,small / large,2,External auditory meatus size | Mastoid process size
+Thoracic,absent / present,2,Displacement of postzygapophyses beyond caudal margin of centrum on 11th thoracic vertebra | Displacement of postzygapophyses beyond caudal margin of centrum on 12th thoracic vertebra
+Unassigned,convex / concave,2,Shape of proximal margin of proximal manual phalanx III in lateral view | Shape of proximal margin of proximal pedal phalanx I in lateral view
+Unassigned,small / large,2,Dorsal alar tubercles | Mt1 head size
+Zygomatic,low / high,2,Masseter origin height | Zygomatic insertion height

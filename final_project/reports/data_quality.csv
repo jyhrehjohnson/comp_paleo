@@ -1,0 +1,400 @@
+character_id,character_name,issue,detail
+414.0,Cranial vault orientation,character type not recorded,Unassigned
+431.0,Upper Central Incisor winging,character type not recorded,Dental
+432.0,Upper Incisor labial convexity,character type not recorded,Dental
+433.0,Interruption Groove,character type not recorded,Dental
+434.0,Upper Incisor Tuberculum Dentale,character type not recorded,Dental
+435.0,Upper Canine Tuberculum Dentale,character type not recorded,Dental
+436.0,Upper Canine Mesial Ridge,character type not recorded,Dental
+437.0,Distal Accessory ridge on mandibular canines,character type not recorded,Dental
+438.0,Upper premolar mesial and distal accessory cusps,character type not recorded,Dental
+439.0,Tricusped Upper Premolars,character type not recorded,Dental
+440.0,Upper Molar metacone development,character type not recorded,Dental
+441.0,Infraglenoid tubercle (scapular),character type not recorded,Postcranial
+442.0,Axillary border,character type not recorded,Postcranial
+443.0,Spinous process root (scapular),character type not recorded,Postcranial
+444.0,Orientation of scapular spine,character type not recorded,Postcranial
+445.0,Bar-glenoid angle,character type not recorded,Postcranial
+446.0,Sub-scapula fossa,character type not recorded,Postcranial
+447.0,Infra spinous fossa,character type not recorded,Postcranial
+448.0,Humerus anteroposterior shaft curvature,character type not recorded,Postcranial
+449.0,Humeral torsion,character type not recorded,Postcranial
+450.0,Intertrochanteric crest,character type not recorded,Postcranial
+451.0,Greater trochanter,character type not recorded,Postcranial
+452.0,Femur shaft in cross-section,character type not recorded,Postcranial
+453.0,Bicondylar angle,character type not recorded,Postcranial
+454.0,Robusticity of fibula,character type not recorded,Postcranial
+455.0,Robusticity of tibia,character type not recorded,Postcranial
+456.0,Acetabulum notch,character type not recorded,Postcranial
+457.0,Iliac pillar,character type not recorded,Postcranial
+458.0,Postcranial proportions,character type not recorded,Postcranial
+459.0,Tibia torsion,character type not recorded,Postcranial
+460.0,Tarsus: talar head torsion,character type not recorded,Postcranial
+461.0,Navicular tuberosity,character type not recorded,Postcranial
+462.0,Femoral neck index (ratio of AP/SI),character type not recorded,Postcranial
+463.0,Tibial cortical index,character type not recorded,Postcranial
+464.0,Scaphoid trapexium-trapezoid facet,character type not recorded,Postcranial
+465.0,Scaphoid-capitate facet,character type not recorded,Postcranial
+466.0,Trapezoid shape,character type not recorded,Postcranial
+467.0,Capitate-MC2 articulation,character type not recorded,Postcranial
+468.0,MC2-trapezium orientation,character type not recorded,Postcranial
+469.0,Capitate-trapezoid articulation,character type not recorded,Postcranial
+470.0,Waisting of capitate,character type not recorded,Postcranial
+471.0,Mc3 styloid process,character type not recorded,Postcranial
+472.0,Relative length of the thumb to fingers,character type not recorded,Postcranial
+473.0,Robusticity of MC1 a relative to medial MCs,character type not recorded,Postcranial
+474.0,Relative robusticity of MC1 head,character type not recorded,Postcranial
+475.0,Shape of trapezium-MC1 facet,character type not recorded,Postcranial
+476.0,Development of opponens pollicis (OP) and dorsal interossei (DI),character type not recorded,Postcranial
+477.0,Development of adductors and short flexors,character type not recorded,Postcranial
+478.0,Palmar break on MC1 head,character type not recorded,Postcranial
+479.0,Proportionately large flexor pollicis longus,character type not recorded,Postcranial
+480.0,Apical tuft expansion (for all digits),character type not recorded,Postcranial
+481.0,Ungual fossa,character type not recorded,Postcranial
+482.0,Ungual spine,character type not recorded,Postcranial
+483.0,Radially-oriented Mc3 head,character type not recorded,Postcranial
+484.0,Asymmetric Mc2 and Mc4 heads,character type not recorded,Postcranial
+485.0,Degree of curvature in proximal phalanges,character type not recorded,Postcranial
+486.0,Development of flexor sheaths,character type not recorded,Postcranial
+487.0,Scaphoid tubercle,character type not recorded,Postcranial
+488.0,Projection of hamate hamulus,character type not recorded,Postcranial
+489.0,Spinous process of 4th thoracic vertebra,character type not recorded,Postcranial
+490.0,Transverse processes of 10th thoracic vertebra,character type not recorded,Postcranial
+491.0,Displacement of postzygapophyses beyond caudal margin of centrum on 11th thoracic vertebra,character type not recorded,Postcranial
+492.0,Spinous process of 2nd lumbar vertebra,character type not recorded,Postcranial
+493.0,Transverse width of centrum of 2nd lumbar vertebrae,character type not recorded,Postcranial
+494.0,Number of fused vertebrae in sacrum,character type not recorded,Postcranial
+495.0,Maximum transverse (side-to-side) width of sacrum,character type not recorded,Postcranial
+496.0,Lateral supracondylar ridge of humerus,character type not recorded,Postcranial
+497.0,Shaft of radius,character type not recorded,Postcranial
+498.0,Proximal extension of olecranon process of unla,character type not recorded,Postcranial
+499.0,Medial margin of capitate,character type not recorded,Postcranial
+500.0,Arching of metacarpals,character type not recorded,Postcranial
+501.0,Orientation of wings of ilium,character type not recorded,Postcranial
+502.0,Shape of greater sciatic notch,character type not recorded,Postcranial
+503.0,Orientation of acetabulum,character type not recorded,Postcranial
+504.0,SI Diameter of femoral head,character type not recorded,Postcranial
+505.0,Orientation of greater trochanter,character type not recorded,Postcranial
+506.0,Height of tip of greater trochanter,character type not recorded,Postcranial
+507.0,Middle part of distal margin of tibia in posterior view,character type not recorded,Postcranial
+508.0,Transverse width of medial malleolus of tibia,character type not recorded,Postcranial
+509.0,Lateral malleolus of fibula in lateral view,character type not recorded,Postcranial
+510.0,Distal process of talus,character type not recorded,Postcranial
+511.0,Medial process of talus medial and plantar to tibial facet,character type not recorded,Postcranial
+512.0,Arching of metatarsals,character type not recorded,Postcranial
+513.0,Shape of proximal margin of proximal pedal phalanx I in lateral view,character type not recorded,Postcranial
+514.0,Limb joint proportion ???? ( ???◊??/???◊??????),character type not recorded,Postcranial
+515.0,Limb joint proportion ????  (???◊??/?? ),character type not recorded,Postcranial
+516.0,Limb joint proportion ???? (???◊??/?????? ),character type not recorded,Postcranial
+517.0,Limb joint proportion  ???? ( ??/^4???◊??????◊??◊??),character type not recorded,Postcranial
+518.0,Tibia vs. Humerus length,character type not recorded,Postcranial
+519.0,Shaft of unla,character type not recorded,Postcranial
+520.0,Axis vertebral canal maximum dorsoventral diameter divided by maximum transverse diameter,character type not recorded,Postcranial
+521.0,Atlas anterior tubercle caudal projection,character type not recorded,Postcranial
+522.0,Atlas posterior arch,character type not recorded,Postcranial
+523.0,Axis morphology,character type not recorded,Postcranial
+524.0,C7 Vertebrae Spinous Process Length,character type not recorded,Postcranial
+525.0,C6 Vertebrae Spinous Process Angle,character type not recorded,Postcranial
+526.0,Lumbar lordosis,character type not recorded,Postcranial
+527.0,Length of transverse processes on lumbar vertebrae,character type not recorded,Postcranial
+528.0,Orientation of transverse process of L2 in cranial view,character type not recorded,Postcranial
+529.0,Relative clavicle length,character type not recorded,Postcranial
+530.0,Clavicle robusticity,character type not recorded,Postcranial
+531.0,Shape of glenoid cavity of scapula,character type not recorded,Postcranial
+532.0,Humerus head,character type not recorded,Postcranial
+533.0,Humeral deltoid tuberosity,character type not recorded,Postcranial
+534.0,Humeral medial pillar index,character type not recorded,Postcranial
+535.0,Humeral capitulum shape,character type not recorded,Postcranial
+536.0,Condylo-trochlear sulcus depth of humerus,character type not recorded,Postcranial
+537.0,Radius relative neck length,character type not recorded,Postcranial
+538.0,Radial tuberosity position,character type not recorded,Postcranial
+539.0,Olecranon size,character type not recorded,Postcranial
+540.0,Trochlear notch orientation on ulna,character type not recorded,Postcranial
+541.0,Radial notch of ulna,character type not recorded,Postcranial
+542.0,Supinator crest of ulna,character type not recorded,Postcranial
+543.0,Midshaft shape of Ulna,character type not recorded,Postcranial
+544.0,Palmar projection of the trapezium tubercle,character type not recorded,Postcranial
+545.0,First proximal maunal phalanx index,character type not recorded,Postcranial
+546.0,Width of distal manual phalanges,character type not recorded,Postcranial
+547.0,Inlet index,character type not recorded,Postcranial
+548.0,Presence of acetabulospinous buttress,character type not recorded,Postcranial
+549.0,Orientation of AIIS relative to anterior iliac margin,character type not recorded,Postcranial
+550.0,Depth of iliopsoas groove,character type not recorded,Postcranial
+551.0,Thickness of superior pubic ramus,character type not recorded,Postcranial
+552.0,Length of superior pubic ramus,character type not recorded,Postcranial
+553.0,Fusion of the ventral face of the S1-S2 vertebral bodies of the sacrum,character type not recorded,Postcranial
+554.0,Hypotrochanteric fossa and crest on the femur,character type not recorded,Postcranial
+555.0,Femoral neck-shaft angle,character type not recorded,Postcranial
+556.0,Patella height-breadth index,character type not recorded,Postcranial
+557.0,Tibia retroversion angle,character type not recorded,Postcranial
+558.0,Tibial condyles displacement,character type not recorded,Postcranial
+559.0,Cross-sectional shape of tibia,character type not recorded,Postcranial
+560.0,Malleolar facet shape,character type not recorded,Postcranial
+561.0,Talar head width index,character type not recorded,Postcranial
+562.0,Rectangular talar trochlea,character type not recorded,Postcranial
+563.0,Shape of calcaneus,character type not recorded,Postcranial
+564.0,Projection of sustentaculum tali on calcaneus,character type not recorded,Postcranial
+565.0,Breadth of proximal fourth metatarsal,character type not recorded,Postcranial
+566.0,Width of the distal tuberosity of the distal hallucal phalanx,character type not recorded,Postcranial
+567.0,Iliac crest,character type not recorded,Postcranial
+568.0,Acetabulosacral buttress,character type not recorded,Postcranial
+569.0,Retroauricular area,character type not recorded,Postcranial
+570.0,Iliac tuberosity,character type not recorded,Postcranial
+571.0,Sacroiliac (auricular) joint surface,character type not recorded,Postcranial
+572.0,Iliopubic eminence,character type not recorded,Postcranial
+573.0,Pubic tubercle,character type not recorded,Postcranial
+574.0,Iliofemoral ligament attachment site,character type not recorded,Postcranial
+575.0,Pubic symphyseal face,character type not recorded,Postcranial
+576.0,Tuberoacetabular sulcus width,character type not recorded,Postcranial
+577.0,Obturator crest,character type not recorded,Postcranial
+578.0,Ischiopubic ramus,character type not recorded,Postcranial
+579.0,Sacrum,character type not recorded,Postcranial
+580.0,Dorsal alar tubercles,character type not recorded,Postcranial
+581.0,Auricular surface,character type not recorded,Postcranial
+582.0,Sacral alae index,character type not recorded,Postcranial
+583.0,Dorsal sacral intermediate fossa,character type not recorded,Postcranial
+584.0,Inferior margin of lateral sacral ridge,character type not recorded,Postcranial
+585.0,Intermediate dorsal crest/tubercles,character type not recorded,Postcranial
+586.0,Orientation of glenoid cavity,character type not recorded,Postcranial
+587.0,Scapula - L/W ratio of coracoid process,character type not recorded,Postcranial
+588.0,Glenocoracoid angle,character type not recorded,Postcranial
+589.0,Scapula - B/L ratio of spine,character type not recorded,Postcranial
+590.0,Claviculohumeral index,character type not recorded,Postcranial
+591.0,Clavicle - shape of conoid tubercle (Breadth/length),character type not recorded,Postcranial
+592.0,Humerus position of lateral epicondyle relative to lateral condyle,character type not recorded,Postcranial
+593.0,Vertebral canal shape of lumbar vertebrate 1,character type not recorded,Postcranial
+594.0,C2 spinous process index,character type not recorded,Postcranial
+595.0,Wedging of first lumbar vertebrae,character type not recorded,Postcranial
+596.0,Elevation of greater tronchanter,character type not recorded,Postcranial
+597.0,Tibial plateu index,character type not recorded,Postcranial
+598.0,Talus neck angle,character type not recorded,Postcranial
+599.0,Flexor hallucis longus groove,character type not recorded,Postcranial
+600.0,Talus - medial tubercles,character type not recorded,Postcranial
+601.0,Mt1 torsion,character type not recorded,Postcranial
+602.0,Mt1 head size,character type not recorded,Postcranial
+603.0,Mt IV shaft torsion,character type not recorded,Postcranial
+604.0,Limb proportions (humerus/femur ratio),character type not recorded,Postcranial
+605.0,Lateral expansion of greater trochanter,character type not recorded,Postcranial
+606.0,Pilaster,character type not recorded,Postcranial
+607.0,Linea aspera,character type not recorded,Postcranial
+608.0,Patella anteroposterior thickness relative to SI height,character type not recorded,Postcranial
+609.0,Tibia popliteal (soleal) line,character type not recorded,Postcranial
+610.0,Proximal tibial shaft curvature,character type not recorded,Postcranial
+611.0,Diaphyseal anterior border (tibia),character type not recorded,Postcranial
+612.0,Distal tibial shaft curvature,character type not recorded,Postcranial
+613.0,Brachial index,character type not recorded,Postcranial
+614.0,Relative humeral length,character type not recorded,Postcranial
+615.0,Humeral to femoral diaphyseal strength,character type not recorded,Postcranial
+616.0,Upper to lower limb joint size propertions,character type not recorded,Postcranial
+617.0,Angle of acromial extremity to plane of shaft,character type not recorded,Postcranial
+618.0,Mid-lateral shaft cross-sectional shape of clavicle,character type not recorded,Postcranial
+619.0,Thickness of scapular spine relative to glenoid height,character type not recorded,Postcranial
+620.0,Axilloglenoid angle of scapula,character type not recorded,Postcranial
+621.0,Projection of medial epicondyle of humerus,character type not recorded,Postcranial
+622.0,Brachioradialis crest of humerus,character type not recorded,Postcranial
+623.0,Septal aperture of humerus,character type not recorded,Postcranial
+624.0,Supracapitular fossa of humerus,character type not recorded,Postcranial
+625.0,Olecranon fossa of humerus,character type not recorded,Postcranial
+626.0,Capitular superoinferior breadth/humeral distal articular breadth of humerus,character type not recorded,Postcranial
+627.0,Trochlear/capitular keel of humerus,character type not recorded,Postcranial
+628.0,Radial head diameter/neck length,character type not recorded,Postcranial
+629.0,M. flexor carpi ulnaris tubercle on ulna,character type not recorded,Postcranial
+630.0,Trochlear keel of ulna,character type not recorded,Postcranial
+631.0,Radial notch index,character type not recorded,Postcranial
+632.0,M. flexor digitorum superficialis origin of ulna,character type not recorded,Postcranial
+633.0,Cristal (iliac) tubercle,character type not recorded,Postcranial
+634.0,Anterior inferior iliac spine shape,character type not recorded,Postcranial
+635.0,Posterior iliac height,character type not recorded,Postcranial
+636.0,Tuberoacetabular sulcus,character type not recorded,Postcranial
+637.0,Relative auricular-acetabular distance,character type not recorded,Postcranial
+638.0,Minimum thickness of acetabulosacral buttress,character type not recorded,Postcranial
+639.0,Retroauricular height,character type not recorded,Postcranial
+640.0,Relative femoral neck length,character type not recorded,Postcranial
+641.0,Femur neck cross-sectional long axis,character type not recorded,Postcranial
+642.0,Tibia midshaft relative muscle attachment size,character type not recorded,Postcranial
+643.0,Morphology of triangluar attachment area for inferior interosseous ligament on tibia,character type not recorded,Postcranial
+644.0,Mediolateral breadth of fibular malleolus,character type not recorded,Postcranial
+645.0,Width of distal tibiofibular facet,character type not recorded,Postcranial
+646.0,Fibula talar articular surface orientation,character type not recorded,Postcranial
+647.0,Talar trochlear medial and lateral radii of curvature,character type not recorded,Postcranial
+648.0,Talar medial malleolar surface,character type not recorded,Postcranial
+649.0,Calcaneus posterior talar facet angle,character type not recorded,Postcranial
+650.0,Talar posterior calcaneal facet angle,character type not recorded,Postcranial
+651.0,Talar fibular facet/neck length index,character type not recorded,Postcranial
+652.0,Talar head projection index,character type not recorded,Postcranial
+653.0,Talar trochlear breadth/length index,character type not recorded,Postcranial
+654.0,Talar trochlear breadth/fibular facet projection index,character type not recorded,Postcranial
+655.0,Calcaneal fossa on inferomedial surface for cuboid projection,character type not recorded,Postcranial
+656.0,First metatarsal diaphysis,character type not recorded,Postcranial
+657.0,Spinous process of 10th thoracic vertebra,character type not recorded,Postcranial
+658.0,Displacement of postzygapophyses beyond caudal margin of centrum on 12th thoracic vertebra,character type not recorded,Postcranial
+659.0,Spinous process of 3rd presacral vertebra (L3),character type not recorded,Postcranial
+660.0,Transverse width of centrum of first presacral vertebra (L5),character type not recorded,Postcranial
+661.0,Arching of manual phalanges,character type not recorded,Postcranial
+662.0,Arching of pedal phalanges other than distal phalanx,character type not recorded,Postcranial
+663.0,Shape of proximal margin of proximal manual phalanx III in lateral view,character type not recorded,Postcranial
+664.0,C6 vertebrae spinous process length,character type not recorded,Postcranial
+665.0,C7 vertebrae spinous process angle,character type not recorded,Postcranial
+666.0,Orientation of transverse process of L3 in cranial view,character type not recorded,Postcranial
+667.0,Vertebral canal shape of first presacral vertebra,character type not recorded,Postcranial
+668.0,Obdurator internus groove,character type not recorded,Postcranial
+669.0,Lunate surface index,character type not recorded,Postcranial
+670.0,Pisiform index,character type not recorded,Postcranial
+671.0,Hyoid bulla,character type not recorded,Postcranial
+672.0,Articular surface extension of olecranon fossa on humerus,character type not recorded,Postcranial
+673.0,Articulation of Mc4 with capitate,character type not recorded,Postcranial
+674.0,Presence of ligament pit on distolateral edge of hamate,character type not recorded,Postcranial
+675.0,Iliac isthmus length,character type not recorded,Postcranial
+676.0,Depth of patellar groove on femur,character type not recorded,Postcranial
+677.0,Elevation of lateral lip of patellar groove on femur,character type not recorded,Postcranial
+678.0,Orientation of Mt1 facet on entocuneiform,character type not recorded,Postcranial
+679.0,Size of navicular facet on calcaneus,character type not recorded,Postcranial
+136.0,Anterior zygomatic root position,declared vs listed state count,"4 declared, 3 listed"
+434.0,Upper Incisor Tuberculum Dentale,declared vs listed state count,"2 declared, 6 listed"
+436.0,Upper Canine Mesial Ridge,declared vs listed state count,"2 declared, 4 listed"
+440.0,Upper Molar metacone development,declared vs listed state count,"2 declared, 6 listed"
+,Parietal,element used in several regions,"Cranial, Dental"
+,Temporal,element used in several regions,"Cranial, Craniofacial"
+,Maxilla,element used in several regions,"Cranial, Craniofacial, Dental"
+,Zygomatic,element used in several regions,"Cranial, Craniofacial"
+,Mandible,element used in several regions,"Cranial, Dental"
+,Orbit,element used in several regions,"Cranial, Craniofacial"
+,Nasal,element used in several regions,"Cranial, Craniofacial"
+11.0,O-M sinus present in high frequency,no character states,
+20.0,Origin of digastric muscle,no character states,
+25.0,Premolar crown area,no character states,
+26.0,Molar crown area,no character states,
+29.0,Separation of molar and premolar cusp apices,no character states,
+30.0,Frequency of well developed P3,no character states,
+33.0,Parietal tuber,no character states,
+34.0,Parietomastoid angle,no character states,
+36.0,Separation of mandibular tooth rows,no character states,
+38.0,Size of Longus capitis insertion,no character states,
+39.0,Height of articular eminence above occlusal plane,no character states,
+40.0,Extensive mesial groove on upper canine,no character states,
+41.0,Depth of subarcuate fossa,no character states,
+42.0,Orientation and length of the post-incisive planum,no character states,
+46.0,Presence/absence of frontal sinus,no character states,
+48.0,Glabellar prominence relative to sella,no character states,
+54.0,I2 similar in shape to I1,no character states,
+55.0,Basal keel of lower canine,no character states,
+56.0,Basal area of paracone of P3,no character states,
+57.0,Molar cingulum,no character states,
+58.0,Metaconid of dp3,no character states,
+59.0,Talonid basin of dp3,no character states,
+60.0,Distal trigonid crest on dp4,no character states,
+61.0,"Protocone of dp3, in occlusal view",no character states,
+62.0,Crista obliqua of dp4,no character states,
+409.0,Canine size increase,no character states,
+410.0,"dM1 cusp size, shape, and location",no character states,
+411.0,Temporomandibular joint,no character states,
+412.0,P3 symmetry,no character states,
+414.0,Cranial vault orientation,no character states,
+416.0,Postcanine absolute size,no character states,
+417.0,Upper P3 occlusal outline,no character states,
+418.0,Postcanine PM/M cusp wear,no character states,
+419.0,Maxillary dental arcade shape,no character states,
+420.0,Posterior dental arcade,no character states,
+421.0,Inferolateral nasal aperture margin,no character states,
+422.0,Upper I2 root lateral to nasal aperature,no character states,
+423.0,Maxillary fossula,no character states,
+443.0,Spinous process root (scapular),no character states,
+444.0,Orientation of scapular spine,no character states,
+450.0,Intertrochanteric crest,no character states,
+451.0,Greater trochanter,no character states,
+452.0,Femur shaft in cross-section,no character states,
+457.0,Iliac pillar,no character states,
+464.0,Scaphoid trapexium-trapezoid facet,no character states,
+494.0,Number of fused vertebrae in sacrum,no character states,
+20.0,Origin of digastric muscle,no skeletal element,Cranial
+39.0,Height of articular eminence above occlusal plane,no skeletal element,Dental
+48.0,Glabellar prominence relative to sella,no skeletal element,Cranial
+414.0,Cranial vault orientation,no skeletal element,Unassigned
+458.0,Postcranial proportions,no skeletal element,Postcranial
+460.0,Tarsus: talar head torsion,no skeletal element,Postcranial
+461.0,Navicular tuberosity,no skeletal element,Postcranial
+464.0,Scaphoid trapexium-trapezoid facet,no skeletal element,Postcranial
+465.0,Scaphoid-capitate facet,no skeletal element,Postcranial
+466.0,Trapezoid shape,no skeletal element,Postcranial
+467.0,Capitate-MC2 articulation,no skeletal element,Postcranial
+468.0,MC2-trapezium orientation,no skeletal element,Postcranial
+469.0,Capitate-trapezoid articulation,no skeletal element,Postcranial
+471.0,Mc3 styloid process,no skeletal element,Postcranial
+472.0,Relative length of the thumb to fingers,no skeletal element,Postcranial
+473.0,Robusticity of MC1 a relative to medial MCs,no skeletal element,Postcranial
+474.0,Relative robusticity of MC1 head,no skeletal element,Postcranial
+475.0,Shape of trapezium-MC1 facet,no skeletal element,Postcranial
+476.0,Development of opponens pollicis (OP) and dorsal interossei (DI),no skeletal element,Postcranial
+477.0,Development of adductors and short flexors,no skeletal element,Postcranial
+478.0,Palmar break on MC1 head,no skeletal element,Postcranial
+479.0,Proportionately large flexor pollicis longus,no skeletal element,Postcranial
+480.0,Apical tuft expansion (for all digits),no skeletal element,Postcranial
+481.0,Ungual fossa,no skeletal element,Postcranial
+482.0,Ungual spine,no skeletal element,Postcranial
+483.0,Radially-oriented Mc3 head,no skeletal element,Postcranial
+484.0,Asymmetric Mc2 and Mc4 heads,no skeletal element,Postcranial
+485.0,Degree of curvature in proximal phalanges,no skeletal element,Postcranial
+486.0,Development of flexor sheaths,no skeletal element,Postcranial
+487.0,Scaphoid tubercle,no skeletal element,Postcranial
+488.0,Projection of hamate hamulus,no skeletal element,Postcranial
+500.0,Arching of metacarpals,no skeletal element,Postcranial
+502.0,Shape of greater sciatic notch,no skeletal element,Postcranial
+513.0,Shape of proximal margin of proximal pedal phalanx I in lateral view,no skeletal element,Postcranial
+514.0,Limb joint proportion ???? ( ???◊??/???◊??????),no skeletal element,Postcranial
+515.0,Limb joint proportion ????  (???◊??/?? ),no skeletal element,Postcranial
+516.0,Limb joint proportion ???? (???◊??/?????? ),no skeletal element,Postcranial
+517.0,Limb joint proportion  ???? ( ??/^4???◊??????◊??◊??),no skeletal element,Postcranial
+518.0,Tibia vs. Humerus length,no skeletal element,Postcranial
+520.0,Axis vertebral canal maximum dorsoventral diameter divided by maximum transverse diameter,no skeletal element,Postcranial
+521.0,Atlas anterior tubercle caudal projection,no skeletal element,Postcranial
+522.0,Atlas posterior arch,no skeletal element,Postcranial
+523.0,Axis morphology,no skeletal element,Postcranial
+544.0,Palmar projection of the trapezium tubercle,no skeletal element,Postcranial
+545.0,First proximal maunal phalanx index,no skeletal element,Postcranial
+546.0,Width of distal manual phalanges,no skeletal element,Postcranial
+547.0,Inlet index,no skeletal element,Postcranial
+548.0,Presence of acetabulospinous buttress,no skeletal element,Postcranial
+549.0,Orientation of AIIS relative to anterior iliac margin,no skeletal element,Postcranial
+550.0,Depth of iliopsoas groove,no skeletal element,Postcranial
+551.0,Thickness of superior pubic ramus,no skeletal element,Postcranial
+552.0,Length of superior pubic ramus,no skeletal element,Postcranial
+560.0,Malleolar facet shape,no skeletal element,Postcranial
+561.0,Talar head width index,no skeletal element,Postcranial
+562.0,Rectangular talar trochlea,no skeletal element,Postcranial
+566.0,Width of the distal tuberosity of the distal hallucal phalanx,no skeletal element,Postcranial
+568.0,Acetabulosacral buttress,no skeletal element,Postcranial
+569.0,Retroauricular area,no skeletal element,Postcranial
+571.0,Sacroiliac (auricular) joint surface,no skeletal element,Postcranial
+572.0,Iliopubic eminence,no skeletal element,Postcranial
+574.0,Iliofemoral ligament attachment site,no skeletal element,Postcranial
+576.0,Tuberoacetabular sulcus width,no skeletal element,Postcranial
+577.0,Obturator crest,no skeletal element,Postcranial
+580.0,Dorsal alar tubercles,no skeletal element,Postcranial
+581.0,Auricular surface,no skeletal element,Postcranial
+585.0,Intermediate dorsal crest/tubercles,no skeletal element,Postcranial
+590.0,Claviculohumeral index,no skeletal element,Postcranial
+599.0,Flexor hallucis longus groove,no skeletal element,Postcranial
+601.0,Mt1 torsion,no skeletal element,Postcranial
+602.0,Mt1 head size,no skeletal element,Postcranial
+603.0,Mt IV shaft torsion,no skeletal element,Postcranial
+604.0,Limb proportions (humerus/femur ratio),no skeletal element,Postcranial
+606.0,Pilaster,no skeletal element,Postcranial
+613.0,Brachial index,no skeletal element,Postcranial
+616.0,Upper to lower limb joint size propertions,no skeletal element,Postcranial
+617.0,Angle of acromial extremity to plane of shaft,no skeletal element,Postcranial
+639.0,Retroauricular height,no skeletal element,Postcranial
+645.0,Width of distal tibiofibular facet,no skeletal element,Postcranial
+662.0,Arching of pedal phalanges other than distal phalanx,no skeletal element,Postcranial
+663.0,Shape of proximal margin of proximal manual phalanx III in lateral view,no skeletal element,Postcranial
+668.0,Obdurator internus groove,no skeletal element,Postcranial
+669.0,Lunate surface index,no skeletal element,Postcranial
+670.0,Pisiform index,no skeletal element,Postcranial
+673.0,Articulation of Mc4 with capitate,no skeletal element,Postcranial
+674.0,Presence of ligament pit on distolateral edge of hamate,no skeletal element,Postcranial
+675.0,Iliac isthmus length,no skeletal element,Postcranial
+678.0,Orientation of Mt1 facet on entocuneiform,no skeletal element,Postcranial
+435.0,Upper Canine Tuberculum Dentale,non-numeric state code,5-
+514.0,Limb joint proportion ???? ( ???◊??/???◊??????),text lost in export (????),
+515.0,Limb joint proportion ????  (???◊??/?? ),text lost in export (????),
+516.0,Limb joint proportion ???? (???◊??/?????? ),text lost in export (????),
+517.0,Limb joint proportion  ???? ( ??/^4???◊??????◊??◊??),text lost in export (????),

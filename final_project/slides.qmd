@@ -1,0 +1,208 @@
+---
+title: "HominIndex"
+subtitle: "A character database for hominin systematics"
+author: "Jyhreh Johnson"
+date: today
+format:
+  revealjs:
+    slide-number: true
+    embed-resources: true
+    code-line-numbers: false
+    theme: simple
+    width: 1280
+    height: 720
+execute:
+  echo: false
+  warning: false
+  freeze: auto
+---
+
+```{python}
+#| include: false
+import sys
+from pathlib import Path
+import matplotlib.pyplot as plt
+import pandas as pd
+from IPython.display import Markdown
+from scipy import stats
+
+# Find the project folder whether this runs from final_project/ (quarto render)
+# or from a parent folder (running cells in an editor such as Positron).
+here = Path.cwd()
+PROJECT = next(p for p in [here, here / "final_project", *here.parents]
+               if (p / "python" / "homchar_analysis.py").exists())
+sys.path.insert(0, str(PROJECT / "python"))
+import homchar_analysis as h
+
+engine = h.get_engine()
+summary = h.character_summary(engine)
+usage = h.character_usage(engine)
+n_chars = len(summary)
+n_states = int(summary.n_states.sum())
+n_elements = summary.query("skeletal_element != 'Unassigned'").skeletal_element.nunique()
+n_pubs = int(pd.read_sql("SELECT COUNT(*) AS n FROM publications", engine).n[0])
+status = usage.usage_status.value_counts()
+n_shared = int(status.get("Shared", 0))
+n_single = int(status.get("Single source", 0))
+n_not_op = int(status.get("Not operationalized", 0))
+
+known = usage[usage.anatomical_region != "Unassigned"]
+ct = pd.crosstab(known.anatomical_region, known.n_states > 0)
+chi2, p, dof, _ = stats.chi2_contingency(ct)
+uncoded = (100 * ct[False] / ct.sum(axis=1)).round().astype(int)
+worst = uncoded.idxmax()
+worst_pct = int(uncoded[worst])
+rest = round(100 * ct.drop(worst)[False].sum() / ct.drop(worst).values.sum())
+
+cand = h.synonym_candidates(engine)
+dup = h.duplicate_characters(engine)
+n_dup_def = int((dup.match_on == "same definition").sum())
+
+REGION_COLORS = {"Cranial": "#257de0", "Craniofacial": "#f47230", "Dental": "#00b894",
+                 "Postcranial": "#ee7fac", "Unassigned": "#9c9c9c"}
+plt.rcParams.update({"font.size": 14, "axes.spines.top": False, "axes.spines.right": False})
+```
+
+# 1 · Overview
+
+## The problem
+
+* Hominin phylogenetic analyses reuse the same morphological characters
+* The same feature is often **redefined under a new name**, with new states
+* **Question:** How are my characters distributed across the skeleton, which are actually used, and which are synonyms or duplicates?
+
+## The data: my *hominincharacters* database
+
+* Compiled from Strait et al. 1997, Strait & Grine 2004, Dembo et al. 2015, Asfaw et al. 1999, Berger et al. 2010 and a postcranial source
+* **`{python} n_chars` characters · `{python} n_states` states · `{python} n_elements` skeletal elements · `{python} n_pubs` publications**
+* Each character: element, region, type, ordered?, designation, diagnostic?, UBERON ID, definition, states, publications
+
+# 2 · Shell script
+
+## One shell script loads the whole database {.smaller}
+
+```{.bash code-line-numbers="false"}
+# bash scripts/load_data.sh homchar_final
+psql -d "$DATABASE" -f sql/schema.sql                     # create tables
+
+for FILE in data/export/*.csv; do                         # stage each CSV
+    TABLE=$(basename "$FILE" .csv)
+    COLUMNS=$(head -1 "$FILE" | sed 's/,/ text, /g')
+    psql -d "$DATABASE" -c "CREATE TABLE $TABLE ($COLUMNS text)"
+    psql -d "$DATABASE" -c "\copy $TABLE FROM '$FILE' CSV HEADER"
+done
+
+# translate codes and fill the 5 project tables
+psql -d "$DATABASE" -c "INSERT INTO characters ... SELECT ..."
+
+... | while read -r ID ELEMENT; do                        # log problems
+    echo "character $ID: unknown element" | tee -a "$LOG_FILE"
+done
+```
+
+* The database name is the only argument, so there are no credentials in the script
+* Each CSV's header line becomes a staging table; one psql transaction fills 5 tables
+
+# 3 · Database design
+
+## Five tables, one junction with a role {.smaller}
+
+```{mermaid}
+erDiagram
+    PUBLICATIONS ||--o{ CHARACTER_PUBLICATIONS : "CHAR / DESC / USE"
+    CHARACTERS ||--o{ CHARACTER_PUBLICATIONS : "appears in"
+    CHARACTERS ||--o{ CHARACTER_STATES : has
+    SKELETAL_ELEMENTS ||--o{ CHARACTERS : "located on"
+    CHARACTERS |o--o{ CHARACTERS : synonym_of
+    CHARACTERS { int character_id PK
+                 text character_name
+                 int element_id FK
+                 int synonym_of FK }
+    CHARACTER_PUBLICATIONS { int character_id FK
+                             int publication_id FK
+                             text role }
+```
+
+* Week 9: whole source cell = one "source" → **now one row per paper, with its role**
+* `synonym_of` = self-referencing foreign key
+
+# 4 · Python import
+
+## One query, credentials in `config.py`
+
+```{.python code-line-numbers="false"}
+from homchar_analysis import get_engine   # reads DSN from config.py
+engine = get_engine()
+
+query = """
+  SELECT c.character_name, e.element_name, c.anatomical_region, p.citation, x.role
+  FROM characters c
+  LEFT JOIN skeletal_elements e  ON e.element_id     = c.element_id
+  JOIN character_publications x  ON x.character_id   = c.character_id
+  JOIN publications p            ON p.publication_id = x.publication_id
+"""
+df = pd.read_sql(query, engine)
+```
+
+# 5 · Analysis
+
+## Temporal and mandible carry the most characters
+
+```{python}
+#| fig-width: 12
+#| fig-height: 5.4
+el = (h.counts_by_element(engine).groupby("skeletal_element", as_index=False)
+        .agg(n=("n_characters", "sum"),
+             region=("anatomical_region", lambda r: r.mode()[0]))
+        .sort_values("n", ascending=False).head(20).sort_values("n"))
+el.loc[el.skeletal_element == "Unassigned", "region"] = "Unassigned"
+fig, ax = plt.subplots(figsize=(12, 5.4))
+b = ax.barh(el.skeletal_element, el.n, color=[REGION_COLORS[r] for r in el.region])
+ax.bar_label(b, padding=3, fontsize=11)
+ax.set_xlabel("Number of characters (top 20 elements)")
+ax.tick_params(axis="y", labelsize=11)
+shown = [r for r in REGION_COLORS if r in el.region.values]
+ax.legend([plt.Rectangle((0, 0), 1, 1, color=REGION_COLORS[r]) for r in shown],
+          [r if r != "Unassigned" else "No element" for r in shown],
+          frameon=False, loc="lower right")
+plt.tight_layout(); plt.show()
+```
+
+## `{python} n_shared` of `{python} n_chars` characters are shared across publications {.smaller}
+
+```{python}
+cols = [c for c in ["Shared", "Single source", "Not operationalized", "No publication", "Synonym"]
+        if c in usage.usage_status.values]
+st = pd.crosstab(usage.anatomical_region, usage.usage_status).reindex(columns=cols, fill_value=0)
+st["Total"] = st.sum(axis=1); st.loc["Total"] = st.sum()
+st.index.name = "Region"; st.columns.name = None
+Markdown(st.reset_index().to_markdown(index=False))
+```
+
+* `{python} n_single` characters come from **one source only**
+* `{python} n_not_op` have **no states**, so they are named but cannot be coded
+
+## `{python} worst_pct`% of `{python} worst.lower()` characters have no states
+
+* Compared with **`{python} rest`%** in all other regions
+* Chi-square, region × states recorded: χ² = `{python} f"{chi2:.1f}"`, df = `{python} dof`, p `{python} "< 0.001" if p < 0.001 else f"= {p:.3f}"`
+* The coding gap is concentrated in the teeth, so that is where to enter data next
+
+## `{python} len(cand)` candidate synonyms; `{python} n_dup_def` definitions entered twice {.smaller}
+
+```{python}
+Markdown(cand.head(6)[["score", "character_a", "character_b"]]
+         .rename(columns={"score": "Score", "character_a": "Character A", "character_b": "Character B"})
+         .to_markdown(index=False))
+```
+
+* Serial variants (P3 vs P4, C6 vs C7) and different measures (depth vs width) are screened out
+* Candidates are a **review list**; confirmed pairs go into `data/synonyms.csv`
+
+# 6 · Conclusion
+
+## What I learned
+
+* **Data:** Characters are mostly cranial and postcranial and come from a few large matrices. The dentition is the least completely coded region, and duplication shows up as **near-synonyms and repeated definitions**.
+* **Methods:** The junction table with a role made the usage question answerable. Scripting the export made it repeatable and exposed lost symbols, a misspelled element and state-count mismatches.
+* **Next:** Publication vocabulary with DOIs, primary vs secondary sources, and confirming synonyms

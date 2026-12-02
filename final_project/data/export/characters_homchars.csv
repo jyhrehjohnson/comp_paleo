@@ -1,0 +1,689 @@
+id,character,skeletal_element,anatomical_region,character_type,multistate_type,character_designation,character_significance,uberon_ID,state_code,number_of_states,taxa_found,description,notes
+679,Size of navicular facet on calcaneus ,Calcaneus,POST,,,,,UBERON:0001450,Absent (0); Small (1); Large (2),3,,,
+678,Orientation of Mt1 facet on entocuneiform,,POST,,,,,,Distomedial (1); Distal (2),2,,,
+677,Elevation of lateral lip of patellar groove on femur ,Femur,POST,,,,,UBERON:0000981,Not elevated (1); Elevated (2),2,,,
+676,Depth of patellar groove on femur,Femur,POST,,,,,UBERON:0000981,Shallow (1); Moderate (2); Deep (3),3,,,
+675,Iliac isthmus length,,POST,,,,,,Superoinferiorly short (1); Superoinferiorly long (2),2,,,
+674,Presence of ligament pit on distolateral edge of hamate,,POST,,,,,,"Absent, surface uniteruptted (0); Present, surface interuptted by ligament pit (1)",2,,,
+673,Articulation of Mc4 with capitate,,POST,,,,,,Absent (0); Present (1),2,,,
+672,Articular surface extension of olecranon fossa on humerus,Humerus,POST,,,,,UBERON:0000976,Absent (0); Extends into fossa laterally (1),2,,,
+671,Hyoid bulla,Hyoid,POST,,,,,UBERON:0001685,Slight (1); Expanded (2),2,,,
+670,Pisiform index,,POST,,,,,,<1.5 (1); >1.5 (2),2,,,
+669,Lunate surface index ,,POST,,,,,,<2.8 (1); >2.8 (2),2,,,
+668,Obdurator internus groove ,,POST,,,,,,Absent (0); Present (1),2,,,
+667,Vertebral canal shape of first presacral vertebra,Lumbar,POST,,,,,,ML width > DV height (1); DV height > ML width (2),2,,,
+666,Orientation of transverse process of L3 in cranial view ,Lumbar,POST,,,,,,Dorsolateral (1); Lateral (2),2,,,
+665,C7 vertebrae spinous process angle ,Cervical,POST,,,,,,Upward angle (1); Downward angle (2),2,,,
+664,C6 vertebrae spinous process length,Cervical,POST,,,,,,Short (1); Long (2),2,,,
+663,Shape of proximal margin of proximal manual phalanx III in lateral view,,POST,,,,,,Convex (1); Concave (2),2,,,
+662,Arching of pedal phalanges other than distal phalanx,,POST,,,,,,Absent (0); Present (1),2,,,
+661,Arching of manual phalanges,Phalanges,POST,,,,,,Absent (0); Present (1),2,,,
+660,Transverse width of centrum of first presacral vertebra (L5),Lumbar,POST,,,,,,Up to 20% greater than dorsoventral width or SI width of centrum (1); More than 20% greater than dorsoventral width or SI width of centrum (2),2,,,
+659,Spinous process of 3rd presacral vertebra (L3),Lumbar,POST,,,,,,Angled toward tail; trapezoidal (1); Not angled toward tail; sqaure (2),2,,,
+658,Displacement of postzygapophyses beyond caudal margin of centrum on 12th thoracic vertebra,Thoracic,POST,,,,,,Absent (0); Present (1),2,,,
+657,Spinous process of 10th thoracic vertebra,Thoracic,POST,,,,,,Angled 20-49∫ inferiorly (1); angled 50-90∫ inferiorly (2),2,,,
+656,First metatarsal diaphysis,Metatarsal,POST,,,,,,Gracile (1); Robsut (2),2,,,
+655,Calcaneal fossa on inferomedial surface for cuboid projection,Calcaneus,POST,,,,,,Absent (0); Present (1),2,,,
+654,Talar trochlear breadth/fibular facet projection index,Talus,POST,,,,,,<270 (1); ?270 (2),2,,,
+653,Talar trochlear breadth/length index,Talus,POST,,,,,,<87 (1); ?87 (2),2,,,
+652,Talar head projection index,Talus,POST,,,,,,<50 (1); ?50 (2),2,,,
+651,Talar fibular facet/neck length index,Talus,POST,,,,,,?150 (1); <150 (2),2,,,
+650,Talar posterior calcaneal facet angle ,Talus,POST,,,,,,CALPA ?45 (1); CALPA >45 (2),2,,,
+649,Calcaneus posterior talar facet angle ,Calcaneus,POST,,,,,UBERON:0001450,TALPA ?40 (1); TALPA > 40 (2),2,,,
+648,Talar medial malleolar surface,Talus,POST,,,,,,Extension onto talar neck is absent (0); Extension onto talar neck is present (1),2,,,
+647,Talar trochlear medial and lateral radii of curvature ,Talus,POST,,,,,,Roughly equal (1); Elevated lateral margin (2),2,,,
+646,Fibula talar articular surface orientation ,Fibula,POST,,,,,,Laterally sloping (1); Vertical (2),2,,,
+645,Width of distal tibiofibular facet ,,POST,,,,,,Wider at top (1); Wider at bottom (2),2,,,
+644,Mediolateral breadth of fibular malleolus,Fibula,POST,,,,,UBERON:0001446,Broad (1); Narrow (2),2,,,
+643,Morphology of triangluar attachment area for inferior interosseous ligament on tibia ,Tibia,POST,,,,,UBERON:0000979,"Poorly marked, superoinferiorly short (1); Well-marked, elongate (2); Poorly-marked, elongate (3)",3,,,
+642,Tibia midshaft relative muscle attachment size ,Tibia,POST,,,,,UBERON:0000979,Flexor digitorum longus = tibialis posterior (1); Tibialis posterior > flexor digitorum longus (2); Flexor digitorum longus > tibialis posterior (3),3,,,
+641,Femur neck cross-sectional long axis,Femur,POST,,,,,UBERON:0000981,Superoinferiorly oriented (1); Anterosuperor to posteroinferiorly oriented (2),2,,,
+640,Relative femoral neck length ,Femur,POST,,,,,UBERON:0000981,?0.9 (1); >0.9 (2),2,,,
+639,Retroauricular height,,POST,,,,,,?40 (1); >40 (2),2,,,
+638,Minimum thickness of acetabulosacral buttress,Pelvis,POST,,,,,, ?17 mm (1); >17 mm (2),2,,,
+637,Relative auricular-acetabular distance ,Pelvis,POST,,,,,,Short (?1.5) (1); Long (>1.5) (2),2,,,
+636,Tuberoacetabular sulcus ,Pelvis,POST,,,,,,Narrow (1); Wide (2),2,,,
+635,Posterior iliac height ,Pelvis,POST,,,,,,?2.65 (1); >2.65 (2),2,,,
+634,Anterior inferior iliac spine shape ,Pelvis,POST,,,,,,Rectilinear (1); Sigmoid (2),2,,,
+633,Cristal (iliac) tubercle ,Pelvis,POST,,,,,,Weakly developed or absent (1); Strongly development (2),2,,,
+632,M. flexor digitorum superficialis origin of ulna ,Ulna,POST,,,,,UBERON:0001424,Crest (1); Tubercle (2),2,,,
+631,Radial notch index ,Radius,POST,,,,,,<0.6 (1); >0.6 (2),2,,,
+630,Trochlear keel of ulna ,Ulna,POST,,,,,UBERON:0001424,Moderate (1); Mild (2),2,,,
+629,M. flexor carpi ulnaris tubercle on ulna,Ulna,POST,,,,,UBERON:0001424,Weak-moderate (1); Pronounced (2),2,,,
+628,Radial head diameter/neck length,Radius,POST,,,,,,<0.4 (1); 0.4-0.5 (2); >0.5 (3),3,,,
+627,Trochlear/capitular keel of humerus ,Humerus,POST,,,,,UBERON:0000976,Moderate (1); Marked (2),2,,,
+626,Capitular superoinferior breadth/humeral distal articular breadth of humerus,Humerus,POST,,,,,UBERON:0000976,Moderately superoinferiorly elongated (?0.42) (1); Superoinferiorly elongated (>0.42) (2),2,,,
+625,Olecranon fossa of humerus,Humerus,POST,,,,,UBERON:0000976,"Wide, deep (1); Narrow, deep (2); Narrow, shallow (3)",3,,,
+624,Supracapitular fossa of humerus,Humerus,POST,,,,,UBERON:0000976,Shallow (1); Moderate (2); Deep (3),3,,,
+623,Septal aperture of humerus,Humerus,POST,,,,,UBERON:0000976,Absent (0); Present (1),2,,,
+622,Brachioradialis crest of humerus,Humerus,POST,,,,,UBERON:0000976,Present (1); Expanded (2),2,,,
+621,Projection of medial epicondyle of humerus,Humerus,POST,,,,,UBERON:0000976,Weak (<0.25) (1); Moderate (0.25-0.29) (2); Strong (>0.29) (3),3,,,
+620,Axilloglenoid angle of scapula,Scapula,POST,,,,,UBERON:0006849, ?120∞ (1); >120∞ (2),2,,,
+619,Thickness of scapular spine relative to glenoid height ,Scapula,POST,,,,,UBERON:0006849,Moderate (1); Thick (2),2,,,
+618,Mid-lateral shaft cross-sectional shape of clavicle ,Clavicle,POST,,,,,UBERON:0001105,Rounded (1); Elliptical (2),2,,,
+617,Angle of acromial extremity to plane of shaft,,POST,,,,,,Uninflected (1); Anterosuperiorly inflected (2),2,,,
+616,Upper to lower limb joint size propertions,,POST,,,,,,Small (?1) (1); Large (>1) (2),2,,,
+615,Humeral to femoral diaphyseal strength,Humerus,POST,,,,,,<0.5 (1); ?0.5 (2),2,,,
+614,Relative humeral length ,Humerus,POST,,,,,UBERON:0000976,Short (<8.00) (1); Intermediate (8.00-9.00) (2); Long (>9.00) (3),3,,,
+613,Brachial index,,POST,,,,,,<90 (1); ?90 (2),2,,,
+612,Distal tibial shaft curvature ,Tibia,POST,,,,,UBERON:0000979,"Absent (0); Slight, convex laterally (1)",2,,,
+611,Diaphyseal anterior border (tibia),Tibia,POST,,,,,UBERON:0000979,Rounded (1); Sharp (2),2,,,
+610,Proximal tibial shaft curvature,Tibia,POST,,,,,UBERON:0000979,"Absent (0); Shift, convex medially (1)",2,,,
+609,Tibia popliteal (soleal) line,Tibia,POST,,,,,,"Moderate, short (1); Prominent, long (2)",2,,,
+608,Patella anteroposterior thickness relative to SI height,Patella,POST,,,,,,Thin (ratio >2) (1); Thick (ratio ?2) (2),2,,,
+607,Linea aspera,Femur,POST,,,,,UBERON:0000981,Weak (1); Prominent (2),2,,,
+606,Pilaster,,POST,,,,,,Absent (0); Present (1); Pronounced (2),3,,,
+605,Lateral expansion of greater trochanter,Femur,POST,,,,,,Weak (1); Present (2); Strong (3),3,,,
+604,Limb proportions (humerus/femur ratio),,POST,,,,,,High (1); Middle (2); Low (3),3,,,
+603,Mt IV shaft torsion,,POST,,,,,,High (>25 degrees) (1); Medium (25-15 degrees) (2); Low (<15 degrees) (3),3,,,
+602,Mt1 head size ,,POST,,,,,,Small (1); Large (2),2,,,
+601,Mt1 torsion,,POST,,,,,,? 20 degrees (1); <20 degress (2),2,,,
+600,Talus - medial tubercles,Talus,POST,,,,,,Prominent lateral tubercle (1); Two prominent tubercles (2); Prominent medial tubercle (3),3,,,
+599,Flexor hallucis longus groove,,POST,,,,,,Deep (1); Shallow (2),2,,,
+598,Talus neck angle ,Talus,POST,,,,,,Wide (1); Middle (2); Narrow (3),3,,,
+597,Tibial plateu index,Tibia,POST,,,,,UBERON:0000979,<2.9 (1); >2.9 (2),2,,,
+596,Elevation of greater tronchanter ,Femur,POST,,,,,,High (1); Middle (2); Low (3),3,,,
+595,Wedging of first lumbar vertebrae,Lumbar ,POST,,,,,,>1 (1); <1 (2),2,,,
+594,C2 spinous process index ,Cervical,POST,,,,,,<2.6 (1); >2.6 (2),2,,,
+593,Vertebral canal shape of lumbar vertebrate 1,Lumbar,POST,,,,,,Dorsoventral (1); Transversal (2),2,,,
+592,Humerus position of lateral epicondyle relative to lateral condyle ,Humerus,POST,,,,,UBERON:0000976,High (1); Middle (2); Low (3),3,,,
+591,Clavicle - shape of conoid tubercle (Breadth/length),Clavicle,POST,,,,,UBERON:0001105,Small (<0.45) (1); Large (>0.45) (2),2,,,
+590,Claviculohumeral index ,,POST,,,,,,?43 (1); >43 (2),2,,,
+589,Scapula - B/L ratio of spine,Scapula,POST,,,,,UBERON:0006849,Low (1); High (2),2,,,
+588,Glenocoracoid angle ,Scapula,POST,,,,,UBERON:0006849,Narrow (1); Wide (2),2,,,
+587,Scapula - L/W ratio of coracoid process,Scapula,POST,,,,,UBERON:0006849,High (1); Low (2),2,,,
+586,Orientation of glenoid cavity,Scapula,POST,,,,,UBERON:0006849,Cranial (1); Lateral (2),2,,,
+585,Intermediate dorsal crest/tubercles,,POST,,,,,,Absent (0); Present (1),2,,,
+584,Inferior margin of lateral sacral ridge ,Sacrum,POST,,,,,UBERON:0003690,"Nonrugose, nonprominent (1); Rugose and prominent (2)",2,,,
+583,Dorsal sacral intermediate fossa,Sacrum,POST,,,,,UBERON:0003690,"Small, ill-defined (1); Large, well-defined (2)",2,,,
+582,Sacral alae index,Sacrum,POST,,,,,UBERON:0003690,>2.6 (1); <2.6 (2),2,,,
+581,Auricular surface ,,POST,,,,,,Ends at S2 (1); Extends to S3 (2),2,,,
+580,Dorsal alar tubercles ,,POST,,,,,,Small (1); Large (2),2,,,
+579,Sacrum,Sacrum,POST,,,,,UBERON:0003690,"Anteroposteriorly thin, relatively flat in sagittal plane (1); Anteroposteriorly thick, increased curvature in sagittal plane (2)",2,,,
+578,Ischiopubic ramus,Pelvis,POST,,,,,,Narrow (1); Thickened (2),2,,,
+577,Obturator crest,,POST,,,,,,"Weak (1); Prominent, well-defined (2)",2,,,
+576,Tuberoacetabular sulcus width,,POST,,,,,,Narrow (1); Wide (2),2,,,
+575,Pubic symphyseal face ,Pelvis,POST,,,,,,"Ovoid, superoinferiorly short (1); Rectangular or linear, superoinferiorly elongated (2)",2,,,
+574,Iliofemoral ligament attachment site ,,POST,,,,,,Smooth (1); Rugose (2),2,,,
+573,Pubic tubercle,Pelvis,POST,,,,,,"Medially positioned (1); Generally more laterally positioned, but variable (2); More laterally positioned (3)",3,,,
+572,Iliopubic eminence ,,POST,,,,,,Absent (0); Prominent (1),2,,,
+571,Sacroiliac (auricular) joint surface,,POST,,,,,,Small relative to body size (1); Large relative to body size (2),2,,,
+570,Iliac tuberosity,Pelvis,POST,,,,,,Small but usually prominent (1); Extremely large and distinct (2); Large but usually less distinct (3),3,,,
+569,Retroauricular area,,POST,,,,,,Small (1); Expanded (2),2,,,
+568,Acetabulosacral buttress,,POST,,,,,,Less pronounced (1); More pronounced (2),2,,,
+567,Iliac crest,Pelvis,POST,,,,,,Straight or slight sigmoid curvature; laterally positioned ASIS (1); Marked sigmoid curvature; medially reflected ASIS (2),2,,,
+566,Width of the distal tuberosity of the distal hallucal phalanx,,POST,,,,,,Broad (?60% of width of proximal end of distal hallucal phalanx) (1); Narrow (<60% of width of proximal end of distal hallucal phalanx) (2),2,,,
+565,Breadth of proximal fourth metatarsal,Metatarsal,POST,,,,,,Narrow (1); Broad (2),2,,,
+564,Projection of sustentaculum tali on calcaneus ,Calcaneus,POST,,,,,UBERON:0001450,Well projected (1); Less projected (2),2,,,
+563,Shape of calcaneus,Calcaneus,POST,,,,,UBERON:0001450,Broad (1); Narrow (2),2,,,
+562,Rectangular talar trochlea,,POST,,,,,,Absent (1); Present (2),2,,,
+561,Talar head width index,,POST,,,,,,<0.75 (1); >0.75 (2),2,,,
+560,Malleolar facet shape,,POST,,,,,,Broad (1); Narrow (2),2,,,
+559,Cross-sectional shape of tibia,Tibia,POST,,,,,UBERON:0000979,Amygdaloid (1); Variable or nonamygdaloid (2),2,,,
+558,Tibial condyles displacement,Tibia,POST,,,,,UBERON:0000979,More posterior (1); More anterior (2),2,,,
+557,Tibia retroversion angle,Tibia,POST,,,,,UBERON:0000979,High (1); Low (2),2,,,
+556,Patella height-breadth index,Patella,POST,,,,,,Taller than wide (1); Wider than tall (2),2,,,
+555,Femoral neck-shaft angle,Femur,POST,,,,,UBERON:0000981,Low (1); High (2),2,,,
+554,Hypotrochanteric fossa and crest on the femur,Femur,POST,,,,,,Always present (1); Variable or absent (2),2,,,
+553,Fusion of the ventral face of the S1-S2 vertebral bodies of the sacrum ,Sacrum,POST,,,,,,Incomplete (1); Variable or fused (2),2,,,
+552,Length of superior pubic ramus,,POST,,,,,,Long (1); Short (2),2,,,
+551,Thickness of superior pubic ramus,,POST,,,,,,Superoinferiorly thinned (1); Thick (2); Dorsolaterally thinned (3),3,,,
+550,Depth of iliopsoas groove,,POST,,,,,,"Absent (0); Shallow, not excavating the medial surface of the AIIS (1); Deep, excavating the medial surface of the AIIS (2)",3,,,
+549,Orientation of AIIS relative to anterior iliac margin,,POST,,,,,,Twisted (1); Straight (2),2,,,
+548,Presence of acetabulospinous buttress,,POST,,,,,,Absent to poorly defined (1); Well defined (2),2,,,
+547,Inlet index,,POST,,,,,,Elliptical wide (II>1) (1); Rounded or elliptical narrow (II?1) (2),2,,,
+546,Width of distal manual phalanges,,POST,,,,,,As wide as or wider than proximal width of distal phalanges (1); Narrower than the proximal width of distal phalanges (2),2,,,
+545,First proximal maunal phalanx index ,,POST,,,,,,>3 (1); <3 (2),2,,,
+544,Palmar projection of the trapezium tubercle,,POST,,,,,,Very projected (1); Projected (2),2,,,
+543,Midshaft shape of Ulna,Ulna,POST,,,,,UBERON:0001424,Rounded (1); Triangular (2),2,,,
+542,Supinator crest of ulna ,Ulna,POST,,,,,UBERON:0001424,Blunt (1); Sharp (2),2,,,
+541,Radial notch of ulna,Ulna,POST,,,,,UBERON:0001424,Vertically longer (1); Horizontally longer (2),2,,,
+540,Trochlear notch orientation on ulna,Ulna,POST,,,,,UBERON:0001424,Anterior (1); Antero-proximal (2),2,,,
+539,Olecranon size,Ulna,POST,,,,,UBERON:0001424,Large (>1.18) (1); Small (<1.18) (2),2,,,
+538,Radial tuberosity position,Radius,POST,,,,,UBERON:0001423,Medial (1); Anterior (2),2,,,
+537,Radius relative neck length,Radius,POST,,,,,UBERON:0001423,Long (1); Short (2),2,,,
+536,Condylo-trochlear sulcus depth of humerus ,Humerus,POST,,,,,UBERON:0000976,Deep (1); Shallow (2),2,,,
+535,Humeral capitulum shape,Humerus,POST,,,,,UBERON:0000976,Taller than wide (1); Wider than tall (2),2,,,
+534,Humeral medial pillar index ,Humerus,POST,,,,,UBERON:0000976,Thick (>0.19) (1); Thin (?0.19) (2),2,,,
+533,Humeral deltoid tuberosity,Humerus,POST,,,,,UBERON:0000976,Narrow with two crests (1); Wide with three crests (2),2,,,
+532,Humerus head,Humerus,POST,,,,,UBERON:0000976,Transversely oval (1); Vertically oval (2); Circular (3),3,,,
+531,Shape of glenoid cavity of scapula,Scapula,POST,,,,,UBERON:0006849,Relatively tall and narrow (ratio >0.8) (1); Relatively low and wide (ratio ?0.8) (2),2,,,
+530,Clavicle robusticity,Clavicle,POST,,,,,UBERON:0001105,Gracile (1); Robust (2),2,,,
+529,Relative clavicle length,Clavicle,POST,,,,,UBERON:0001105,Long (1); Short (2),2,,,
+528,Orientation of transverse process of L2 in cranial view,Lumbar,POST,,,,,,Dorsolateral (1); Lateral (2),2,,,
+527,Length of transverse processes on lumbar vertebrae,Lumbar,POST,,,,,,Long (1); Short (2),2,,,
+526,Lumbar lordosis,Lumbar,POST,,,,,,Hypolordotic (1); Normal (2),2,,,
+525,C6 Vertebrae Spinous Process Angle,Cervical,POST,,,,,,Less horizontal (1); More horizontal (2); Very horizontal (3),3,,,
+524,C7 Vertebrae Spinous Process Length,Cervical,POST,,,,,,Short (1); Long (2),2,,,
+523,Axis morphology,,POST,,,,,,Low and wide (1); High and narrow (2),2,,,
+522,Atlas posterior arch,,POST,,,,,,Robust (1); Slender (2),2,,,
+521,Atlas anterior tubercle caudal projection ,,POST,,,,,,Absent (0); Present (1),2,,,
+520,Axis vertebral canal maximum dorsoventral diameter divided by maximum transverse diameter,,POST,,,,,,?1.1 (1); >1.1 (2),2,,,
+519,Shaft of unla,Ulna,POST,,,,,UBERON:0001424,Strongly bowed (1); Straight (2),2,,,
+518,Tibia vs. Humerus length,,POST,,,,,,Tibia longer than humerus (1); Tibia shorter than humerus (2),2,,,
+517,Limb joint proportion  ???? ( ??/^4???◊??????◊??◊??),,POST,,,,,,? -0.369 (1); > -0.369 (2),2,,,
+516,Limb joint proportion ???? (???◊??/?????? ),,POST,,,,,,? 0.124 (1);  > 0.124 (2),2,,,
+515,Limb joint proportion ????  (???◊??/?? ),,POST,,,,,,? 0.5 (1);  > 0.5 (2),2,,,
+514,Limb joint proportion ???? ( ???◊??/???◊??????),,POST,,,,,,? 0.06 (1); > 0.06 (2),2,,,
+513,Shape of proximal margin of proximal pedal phalanx I in lateral view,,POST,,,,,,Convex (1); Concave (2),2,,,
+512,Arching of metatarsals,Metatarsals,POST,,,,,,Absent (0); Present (1),2,,,
+511,Medial process of talus medial and plantar to tibial facet,Talus,POST,,,,,UBERON:0000979,Absent (0); Present (1),2,,,
+510,Distal process of talus,Talus,POST,,,,,,Angled medially (1); Extends straight distally (2),2,,,
+509,Lateral malleolus of fibula in lateral view ,Fibula,POST,,,,,UBERON:0001446,Rectangular (1); Diamond-shaped (2),2,,,
+508,Transverse width of medial malleolus of tibia,Tibia,POST,,,,,UBERON:0000979,Greater than 1/3 transverse width of entire distal end of tibia (1); Less than 1/4 transverse width of entire distal end of tibia (2),2,,,
+507,Middle part of distal margin of tibia in posterior view,Tibia,POST,,,,,UBERON:0000979,Slanted (1); Perpendicular to shaft (2),2,,,
+506,Height of tip of greater trochanter,Femur,POST,,,,,UBERON:0000981,Level with femoral head when femoral shaft is vertical (1); Does not extend as far proximally as femoral head when femoral shaft is vertical (2),2,,,
+505,Orientation of greater trochanter,Femur,POST,,,,,UBERON:0000981,Extends straight proximally (1); Tip is curved medially (2),2,,,
+504,SI Diameter of femoral head ,Femur,POST,,,,,UBERON:0000981,? diameter of femoral shaft in anterior view (1);  > diameter of femoral shaft in anterior view (2),2,,,
+503,Orientation of acetabulum,Pelvis,POST,,,,,,Acetabulum faces straight out laterally (1); Acetabulum faces somewhat laterally and somewhat anteriorly (2),2,,,
+502,Shape of greater sciatic notch,,POST,,,,,,"Broad, shallow curve (1) Narrow, tight curve (2)",2,,,
+501,Orientation of wings of ilium,Pelvis,POST,,,,,,Wings stick straight out to the sides (1); Wings curve around toward the belly (2),2,,,
+500,Arching of metacarpals,,POST,,,,,,Absent (0); Present (1),2,,,
+499,Medial margin of capitate,Capitate,POST,,,,,,Concave (1); Straight (2),2,,,
+498,Proximal extension of olecranon process of unla,Ulna,POST,,,,,UBERON:0001424,Absent (0); Present (1) ,2,,,
+497,Shaft of radius,Radius,POST,,,,,UBERON:0001423,Strongly bowed (1); Straight (2),2,,,
+496,Lateral supracondylar ridge of humerus,Humerus,POST,,,,,UBERON:0000976,Prominent (1); Weak (2),2,,,
+495,Maximum transverse (side-to-side) width of sacrum ,Sacrum,POST,,,,,UBERON:0003690,<70% the SI length of the sacrum (1);  ?70% the SI length of sacrum (2),2,,,
+494,Number of fused vertebrae in sacrum,Sacrum,POST,,,,,UBERON:0003690,,2,,,
+493,Transverse width of centrum of 2nd lumbar vertebrae,Lumbar,POST,,,,,,Up to 20%  greater than dorsoventral width or SI width of centrum (1); More than 20% greater than dorsoventral width or SI width of centrum (2),2,,,
+492,Spinous process of 2nd lumbar vertebra,Lumbar,POST,,,,,,Angled toward tail; trapezoidal (1); Not angled toward tail; square (2),2,,,
+491,Displacement of postzygapophyses beyond caudal margin of centrum on 11th thoracic vertebra,Thoracic,POST,,,,,,Absent (0); Present (1),2,,,
+490,Transverse processes of 10th thoracic vertebra,Thoracic,POST,,,,,,Angled dorsally less than 50∫ (1); Angled dorsally 50∫ or more (2),2,,,
+489,Spinous process of 4th thoracic vertebra,Thoracic,POST,,,,,,Angled <50∫ inferiorly (1); Angled ?50∫ inferiorly (2),2,,,
+488,Projection of hamate hamulus,,POST,,,,,,Distal and palmar (1); Palmar (2),2,,,
+487,Scaphoid tubercle,,POST,,,,,,Large (1); Small (2),2,,,
+486,Development of flexor sheaths,,POST,,,,,,Strong (1); Variable (2); Minimal (3),3,,,
+485,Degree of curvature in proximal phalanges,,POST,,,,,,Strong (1); Minimal curvature (2); Intermediate (3),3,,,
+484,Asymmetric Mc2 and Mc4 heads,,POST,,,,,,Absent (0); Asymmetric (1),2,,,
+483,Radially-oriented Mc3 head,,POST,,,,,UBERON:0003647,Absent (0); Present (1); Radically oriented (2),3,,,
+482,Ungual spine,,POST,,,,,,Absent (0); Present (1),2,,,
+481,Ungual fossa,,POST,,,,,,Absent (0); Present (1),2,,,
+480,Apical tuft expansion (for all digits),,POST,,,,,,Narrow (1); Broad (2),2,,,
+479,Proportionately large flexor pollicis longus,,POST,,,,,,Absent (0); Present (1),2,,,
+478,Palmar break on MC1 head,,POST,,,,,,Absent (0); Present (1),2,,,
+477,Development of adductors and short flexors,,POST,,,,,,Poor (1); Enhanced (2),2,,,
+476,Development of opponens pollicis (OP) and dorsal interossei (DI),,POST,,,,,,"Poor (1); OP enhanced, DI distally extended but not robust (2); Both enhanced DI distally extended (3)",3,,,
+475,Shape of trapezium-MC1 facet,,POST,,,,,,Curved (1); Broad and flat (2),2,,,
+474,Relative robusticity of MC1 head,,POST,,,,,,Gracile (1); Robust (2),2,,,
+473,Robusticity of MC1 a relative to medial MCs,,POST,,,,,,Gracile (1); Robsut (2),2,,,
+472,Relative length of the thumb to fingers,,POST,,,,,,Short (1); Long (2),2,,,
+471,Mc3 styloid process,,POST,,,,,UBERON:0003647,Absent (0); Present (1),2,,,
+470,Waisting of capitate,Capitate,POST,,,,,UBERON:0001435,Strong (1); Intermediate (2); Low or absent (3),3,,,
+469,Capitate-trapezoid articulation,,POST,,,,,UBERON:0001435,"Small and dorsal (1); Dual dorsal and palmar facets (2); Enlarged and palmar, but also retains dorsal facet (3)",3,,,
+468,MC2-trapezium orientation,,POST,,,,,,Laterally oriented (1); Proximo-laterally oriented (2),2,,,
+467,Capitate-MC2 articulation,,POST,,,,,,"Double facet, laterally orientated (1); Single, concave facet, disto-laterally oriented (2)",2,,,
+466,Trapezoid shape,,POST,,,,,UBERON:0001435,"Narrow, wedge-shaped (1); Derived expanded, rectangular shape (2)",2,,,
+465,Scaphoid-capitate facet,,POST,,,,,,"Closed, full distal border (1); Open, reduced distal border (2)",2,,,
+464,Scaphoid trapexium-trapezoid facet,,POST,,,,,UBERON:0001435,,2,,,
+463,Tibial cortical index,Tibia,POST,,,,,UBERON:0000979,Thin (1); Intermediate: thick and thin (2); Thick (3),3,,,
+462,Femoral neck index (ratio of AP/SI),Femur,POST,,,,,UBERON:0000981,High index >/=70 (1); Low index <70 (2),2,,,
+461,Navicular tuberosity,,POST,,,,,,Large (tuberosities project beyond facet for entocuneiform) (1); Medium projection of tuberosities (2); Reduced (tuberosities do not reach facet for entocuneiform) (3),3,,,
+460,Tarsus: talar head torsion,,POST,,,,,,Low torsion <30 degrees (1); High torsion >/=30 degrees (2),2,,,
+459,Tibia torsion,Tibia,POST,,,,,UBERON:0000979,Negative (medial) (1); +/- 1 degree of zero (2); Postive (lateral) (3),3,,,
+458,Postcranial proportions,,POST,,,,,,Humerofemoral index high (>80) (1); Humerofemoral index medium (61-80) (2); Humerofemoral index low (<60) (3),3,,,
+457,Iliac pillar,Pelvis,POST,,,,,UBERON:0001272,,2,,,
+456,Acetabulum notch,Pelvis,POST,,,,,UBERON:0001272,Broad (1); Narrow (2),2,,,
+455,Robusticity of tibia,Tibia,POST,,,,,UBERON:0000979,High (1); Lower (2),2,,,
+454,Robusticity of fibula,Fibula,POST,,,,,UBERON:0001446,High (1); Medium (2); Low (3),3,,,
+453,Bicondylar angle,Femur,POST,,,,,UBERON:0000981,Low (1); High (2),2,,,
+452,Femur shaft in cross-section,Femur,POST,,,,,UBERON:0000981,,2,,,
+451,Greater trochanter,Femur,POST,,,,,UBERON:0000981,,2,,,
+450,Intertrochanteric crest,Femur,POST,,,,,UBERON:0000981,,2,,,
+449,Humeral torsion,Humerus,POST,,,,,UBERON:0000976,Low (<120 degrees) (1); High (>120 degrees) (2),2,,,
+448,Humerus anteroposterior shaft curvature,Humerus,POST,,,,,UBERON:0000976,Retroflexed (1); Intermediate: retroflexed and straight (2); Straight (3),3,,,
+447,Infra spinous fossa,Scapula,POST,,,,,UBERON:0006849,Convex with gentle curve to axillary border (1); Flat or mild concavity with abrupt step to axillary border (2),2,,,
+446,Sub-scapula fossa,Scapula,POST,,,,,UBERON:0006849,Flat to convex (1); Flat to concave (2),2,,,
+445,Bar-glenoid angle ,Scapula,POST,,,,,UBERON:0006849,<135 ∫ (superiorly directed glenoid fossa) (1); 136 ∫-150 ∫ (2);  >150 ∫ (3),3,,,
+444,Orientation of scapular spine,Scapula,POST,,,,,UBERON:0006849,,2,,,
+443,Spinous process root (scapular),Scapula,POST,,,,,UBERON:0006849,,2,,,
+442,Axillary border,Scapula,POST,,,,,UBERON:0007173,Pronounced and rounded (1); Flattened (2); Sharp ridge (3),3,,,
+441,Infraglenoid tubercle (scapular),Scapula,POST,,,,,UBERON:0006849,Broad (1); Narrow (2),2,,,
+440,Upper Molar metacone development,Molar,,,,,,,"Metacone is absent (0); An attached ridge is present at the metacone site, but there is no free apex (1); A faint cuspule with a free apex is present (2); Weak cusp is present (3); An intermediate-sized cusp is present (not shown on plaque, interpolation necessary) (3.5); Metacone is large (4); Metacone is very large (equal in size to a large M1 hypocone) (5)",2,,The distobuccal cusp or cusp 3,
+439,Tricusped Upper Premolars,Premolar,,,,,,,Extra distal cusp (hypcone present) is absent (0); Hypocone is present. Its size equals that of the normal lingual cusp (1),2,,An upper premolar with three cusp,
+438,Upper premolar mesial and distal accessory cusps,Premolar,,,,,,,No accessory cusps occue (0); Mesial and/or distal accessory cusps are present (1),2,,Cusps are defined by a strong separation from BOTH the buccal and lingual cusps,
+437,Distal Accessory ridge on mandibular canines,Canine,,,,,,,Absent (0); Faint (1); Weak (2); Moderate (3); Strong (4); Pronounced (5),2,,The development of the distal accessory ridge on mandibular canine.,
+436,Upper Canine Mesial Ridge,Canine,,,,,,,"Mesial and distal lingual ridges are the same size (0); Mesiolingual ridge is larger than the distolingual and is weakly attached to the tuberculum dentale (1); Mesiolingual ridge is larger than the distolingual, and is moderately attached to the tuberculum dentale (2); Morris's type form (3)",2,,,
+435,Upper Canine Tuberculum Dentale,Canine,DEN,,,,,,No expression (0); Faint ridging (1); Trace ridging (2); Strong ridging (3); Pronounced ridging (4); Weakly developed cuspule (5-); Weakly developed cuspule with a free apex (5); Strong cusp with a free apex (6),2,,Occurs in the cingular region of the lingual surface,ASUDAS
+434,Upper Incisor Tuberculum Dentale,Incisor,DEN,,,,,,No expression (0); Faint ridging (1); Trace ridging (2); Strong ridging (3); Pronounced ridging (4); Weakly developed cuspule (5-); Weakly developed cuspule with a free apex (5); Strong cusp with a free apex (6),2,,Occurs in the cingular region of the lingual surface,ASUDAS
+433,Interruption Groove,Incisor,DEN,,,,,,None (0); An interruption groove occurs,2,,"Grooves which cross the cingulum, and often continue down the root, are occasionally seen on the upper incisors",ASUDAS
+432,Upper Incisor labial convexity,Incisor,DEN,,,,,,Flat (0); Trace (1); Weak (2); Moderate (3); Pronounced (4),2,,"The labial surface of the upper incisors, when viewed from the occlusal aspect can range from being essentiall flat to showing a marked degree of convexity",ASUDAS
+431,Upper Central Incisor winging,Incisor,DEN,,,,,,Bilateral (1); Unilateral (2); Straight (3); Counter (4),2,,Rotation of the upper central incisors,ASUDAS
+430,Infraorbital foramen height,Orbit,CF,D,UM,PHY,ND,UBERON:0001697,Low (0); Variable (1); High (2),3,,,Berger et al. 2010
+429,Convexity/concavity of infraorbital region,Orbit,CF,D,UM,PHY,ND,UBERON:0001697,Convex (0); Concave (1),2,,,Berger et al. 2010
+428,Lateral infraorbital margin blunt and protruding,Face,CF,D,UM,PHY,ND,UBERON:0001456,No (0); Yes (1),2,,,Berger et al. 2010
+427,Relative size of posterior temporalis,Temporal,CR,D,UM,PHY,ND,UBERON:0001678,Small (); Intermediate (); Large (),3,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+426,Facial dishing,Nasal,CF,D,UM,PHY,ND,UBERON:0001681,Absent (); Dished (),2,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+425,Separation of vomeral/Anterior septal insertion,Nasal,CF,D,UM,PHY,ND,UBERON:0001681,Weak (); Usually Strong (); Strong (),3,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+424,Subnasal to instranasal contours,Nasal,CF,D,UM,PHY,,UBERON:0001681,D (); Variable (); Continuous (),3,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+423,Maxillary fossula,Maxilla,CF,D,UM,PHY,,UBERON:0002397,,2,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+422,Upper I2 root lateral to nasal aperature,Incisor,DEN,D,UM,PHY,,UBERON:0001098,,2,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+421,Inferolateral nasal aperture margin,Nasal,CF,D,UM,,,UBERON:0001681,,2,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+420,Posterior dental arcade,Maxilla,DEN,D,UM,,,UBERON:0002397,,2,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+419,Maxillary dental arcade shape,Maxilla,DEN,D,UM,,,UBERON:0002397,,2,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+418,Postcanine PM/M cusp wear,Dentition,DEN,D,UM,,,UBERON:0003672,,2,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+417,Upper P3 occlusal outline,Dentition,DEN,D,UM,PHY,,UBERON:0003672,,2,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+416,Postcanine absolute size,Dentition,DEN,D,UM,PHY,,UBERON:0003672,,2,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+415,Canine to postcanine ratio,Dentition,DEN,C,OM,PHY,,UBERON:0003672,Small (0); Moderate (1); Large (2),3,,,"Asfaw et al. 1999 *table 1 states ""Listed are characters widely used in consideration of hominid PHY*"
+414,Cranial vault orientation,,,,,,,,,2,,Transversely expanded with vertically oriented parietal walls ,
+413,Mandibular diastema,Mandible,CR,D,UM,TAX,D,UBERON:0001684,Absent (0); Present (1),2,,Presence or absence of lower diastema betwee C/P1,Dart 1925
+412,P3 symmetry ,Premolar,DEN,C,,TAX,D,UBERON:0007120,,2,,"BOTH upper and lower third premolars are more strongly asymmetrical, featuring a dominant, tall buccal cusp (distinction from other hominins) ",White et al. 1994 
+411,Temporomandibular joint ,Mandible,CR,D,,TAX,D,UBERON:0001684,,2,,lacks a definable articular eminence (distinction from other hominins) ,White et al. 1994 
+410,"dM1 cusp size, shape, and location",Molar,DEN,C,,TAX,D,UBERON:0003655,,2,,"narrow and obliquely elongated, with a large protoconid and small, distally place metaconid (distinction from other hominins)",White et al. 1994
+409,Canine size increase,Canine,DEN,C,,TAX,D,,,2,,upper and lower canines are larger relative to postcanine teeth (distinction from other hominins),White et al. 1994
+408,Pterygoid fossa depth,Mandible,CR,D,UM,,,UBERON:0001684,Shallow (0); Deep (1),2,,The depth of pterygoid fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+407,Gonial profile,Mandible,CR,D,UM,,,UBERON:0001684,Not truncated (0); Truncated (1),2,,The profile of the posteroinferior corner of the mandible in norma lateralis.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+406,Fossa masseterica depth,Mandible,CR,D,OM,,,UBERON:0001684,Flat (0); Shallow (1); Deep (2),3,,The depth of masseteric fossa on the lateral surface of the gonial angle.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+405,Bony bridge in mylohyoid groove,Mandible,CR,D,UM,,,UBERON:0001684,Absent (0); Present (1),2,,The presence of a body bridge in mylohyoid groove.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+404,Mylohyoid groove orientation,Mandible,CR,D,UM,,,UBERON:0001684,Inclined (0); Diagonal (1),2,,The orientation of the mylohyoid groove on the medial surface of the ramus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+403,Mylohyoid line position,Mandible,CR,D,OM,,,UBERON:0001684,Low (0); Intermediate (1); High (2),3,,The position of mylohyoid line at M3,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+402,Mylohyoid line orientation,Mandible,CR,D,UM,,,UBERON:0001684,Parallel (0); Inclined (1); Diagonal (2),3,,The orientation of the mylohyoid line that crosses the medial corpus surface.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+401,Lingula mandibulae,Mandible,CR,D,UM,,,UBERON:0001684,Absent (0); Present (1),2,,"The presence of lingula mandibulae, a projection of the edge of the mandibular foramen.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+400,Mandibular foramen shape,Mandible,CR,D,UM,,,UBERON:0001684,Oval (0); Circular (1),2,,The shape of the mandibular canal opening.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+399,Fossa subcondylea development,Mandible,CR,D,OM,,,UBERON:0001684,Weakly developed (0); Intermediate (1); Strongly developed (2),3,,The development of subcondylar fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+398,Fossa subcondylea depth,Mandible,CR,D,OM,,,UBERON:0001684,Flat (0); Shallow (1); Deep (2),3,,The depth of subcondylar fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+397,Lateral condylar tubercle development,Mandible,CR,D,OM,,,UBERON:0001684,No tubercle (0); Swelling under lateral lip (1); Laterally projected tubercle (2); Strongly projected tubercle (3),4,,The development of lateral condylar tubercle.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+396,Condyle height relative to the coronoid,Mandible,CR,D,OM,,,UBERON:0001684,Lower (0); Equal (1); Higher (2),3,,The height of mandibular condyle relative to the coronoid.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+395,Planum triangulare depth,Mandible,CR,D,OM,,,UBERON:0001684,Flat (0); Shallow (1); Deep (2),3,,The depth of planum triangulare.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+394,Planum triangulare size,Mandible,CR,D,OM,,,UBERON:0001684,Weakly developed (0); Intermediate (1); Strongly developed (2),3,,The development of planum triangulare defined by the internal coronoid pillar and the crista endocondyloidea,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+393,Crest of the mandibular notch,Mandible,CR,D,OM,,,UBERON:0001684,Lateral edge of condyle (0); Less lateral (1); Less than a third of distance from medial end (2); Medial end (3),4,,The position of the crest on the mandibular notch,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+392,Position of the deepest point of the mandibular notch,Mandible,CR,D,UM,,,UBERON:0001684,Centered (0); Condylar (1),2,,The position of the deepest point of the mandibular notch.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+391,Position of the junction between the mandibular notch and the condyle articular surface,Mandible,CR,D,UM,,,UBERON:0001684,Lateral (0); Medial (1),2,,The position of the condyle articular surface relative to the mandibular notch.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+390,Crista endocondyloidea orientation,Mandible,CR,D,UM,,,UBERON:0001684,Oblique (0); Diagonal (1),2,,The orientation of crista endocondyloidea on the medial face of the ramus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+389,Crista endocondyloidea relief on the medial face of the ramus,Mandible,CR,D,UM,,,UBERON:0001684,Weak/absent (0); Clearly defined (1),2,,"The development of crista endocondyloidea, a ridge that extends inferiorly from the condyle tip on the medial face of the ramus.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+388,Crista ectocondyloidea development on the lateral face of the ramus.,Mandible,CR,D,UM,,,UBERON:0001684,Weak/absent (0); Clearly defined (1),2,,"The development of crista ectocondyloidea, a ridge that extends inferiorly from the condyle tip on the lateral face of the ramus.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+387,Internal coronoid pillar orientation,Mandible,CR,D,UM,,,UBERON:0001684,Vertical (0); Concave (1); Oblique (2),3,,The orientation of the ridge that extends inferiorly from the coronoid tip.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+386,Ramus root vertical position,Mandible,CR,D,OM,,,UBERON:0001684,High (0); Intermediate (1); Low (2),3,,The position of the origin of the ascending ramus relative to the mandibular corpus height.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+385,Ramus root anterior position,Mandible,CR,D,OM,,,UBERON:0001684,Posterior (0); Intermediate (1); Anterior (2),3,,The position of the origin of the ascending ramus relative to the anteroposterior axis of the mandibular corpus. Anterior origin is where the ramus rises at the M1 level.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+384,Ramus length,Mandible,CR,D,UM,,,UBERON:0001684,Narrow (0); Large (1),2,,The length of mandibular ramus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+383,Prominentia lateralis position,Mandible,CR,D,OM,,,UBERON:0001684,M1-M2 (0); M2-M3 (1); M3 (2),3,,The position of lateral prominence along tooth row.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+382,Prominentia lateralis relief,Mandible,CR,D,OM,,,UBERON:0001684,Flatsurface (0); Weak (1); Strong (2),3,,The development of lateral prominence.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+381,Sulcus intertoralis development,Mandible,CR,D,OM,,,UBERON:0001684,Flatsurface (0); Weak (1); Well defined (2),3,,The development of intertoral sulcus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+380,Inferior alveolar margin orientation,Mandible,CR,D,UM,,,UBERON:0001684,Steep (0); Slowly inclined (1); Parallel (2),3,,The orientation of the inferior alveolar margin.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+379,Orientation of mandibular premolar row,Mandible,CR,C,UM,,,UBERON:0001684,U shaped (0); Parabolic (1),2,,The orientation of the dental arcade measured as the ratio between the internal bialveolar margin distances at mandibular canine and M2 positions.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+378,Retromolar area inclination,Mandible,CR,D,OM,,,UBERON:0001684,Horizontal (0); Inclined (1); Vertical (2),3,,The orientation of the retromolar area.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+377,Retromolar space,Mandible,CR,D,UM,,,UBERON:0001684,Absent (0); Present (1),2,,The presence of retromolar space.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+376,Mandibular extramolar sulcus width,Mandible,CR,C,UM,,,UBERON:0001684,Broad (0); Narrow (1),2,,The width of the extramolar sulcus. (Narrow<6.5mm; Broad>6.5mm).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+375,Horizontal distance between TMJ and M2 or M3,Mandible,CR,C,UM,,,UBERON:0001684,Long (0); Short (1),1,,The ratio of the distance between the TMJ and M2/M3 relative to bi-foramen ovale breadth. (Short<58; Long>58),"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+374,Torus marginalis inferius development,Mandible,CR,D,UM,,,UBERON:0001684,Weak/absent (0); Clearly visible (1),2,,The development of the inferior marginal torus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+373,Torus marginalis superius development,Mandible,CR,D,UM,,,UBERON:0001684,Weak/absent (0); Clearly visible (1),2,,The development of the superior marginal torus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+372,Mental foramen number,Mandible,CR,D,UM,,,UBERON:0001684,Single (0); Multiple (1),2,,The number of mental foramen.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+371,Mental foramen height,Mandible,CR,C,OM,,,UBERON:0001684,Very low (0); Low (1); Intermediate (2); High (3),4,,The index of the height of mental foramen position relative to the height of the mandibular corpus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+370,Mental foramen position,Mandible,CR,D,OM,,,UBERON:0001684,P3-P4 (0); P4-M1 (1); M1 (2),3,,The position of the mental foramen along tooth row.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+369,Mental foramen opening direction,Mandible,CR,D,OM,,,UBERON:0001684,Anterior (0); Lateral (1); Posterior (2),3,,The direction of the mental foramen opening.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+368,Anterior marginal tubercle position,Mandible,CR,D,UM,,,UBERON:0001684,Absent (0); Present (1),2,,The position of the marginal tubercle.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+367,Submandibular fossa depth,Mandible,CR,D,UM,,,UBERON:0001684,Shallow (0); Deep (1),2,,The depth of submandibular fossa located beneath the alveolar region.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+366,Fossae genioglossus definition,Mandible,CR,D,OM,,,UBERON:0001684,"Not defined, flat surface (0); Weak (1); Well defined (2)",3,,The development of the excavated area delineated by the transverse tori.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+365,Position of digastric insertion,Mandible,CR,D,UM,,,UBERON:0001684,Posterior to inferior transverse torus (0); Inferior transverse torus (1); Not on symphysis (2),3,,The location of the digastric muscle insertion relative to the inferior transverse torus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+364,Position of geniohyoideus insertion,Mandible,CR,D,OM,,,UBERON:0001684,Basally on inferior transverse torus (0); Higher on inferior transverse torus (1); Above inferior transverse torus (2),3,,The location of the geniohyoideus insertion relative to the inferior transverse torus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+363,Position of genioglossus insertion,Mandible,CR,D,UM,,,UBERON:0001684,Above inferior transverse torus (0); On inferior transverse torus (1),2,,The location of the insertion of genioglossal muscle relative to the inferior transverse torus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+362,Post-incisive planum development,Mandible,CR,D,UM,,,UBERON:0001684,Prominent (0); Weak (1),2,,The development of post-incisive planum.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+361,Inferior transverse torus development,Mandible,CR,D,UM,,,UBERON:0001684,Inferior torus stronger than superior torus (0); BOTH tori of similar development (1); Superior torus stronger than inferior torus (2); BOTH tori undeveloped (3),4,,The development of superior and inferior transverse tori.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+360,Lateral tubercle,Mandible,CR,D,UM,,,UBERON:0001684,Absent (0); Present (1),2,,The presence of a lateral tubercle.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+359,Digastric fossa direction,Mandible,CR,D,OM,,,UBERON:0001684,Downward (0); Downward-backward (1); Backward (2),3,,The orientation of digastric fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+358,Medial crest in digastric fossa,Mandible,CR,D,UM,,,UBERON:0001684,Absent (0); Present (1),2,,The presence of a medial crest in digastric fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+357,Incisura submentalis,Mandible,CR,D,UM,,,UBERON:0001684,Absent (0); Present (1),2,,The presence of semilunar space beneath the inferior rim of the symphysis,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+356,Mandibular incurvation,Mandible,CR,D,OM,,,UBERON:0001684,Absent (0); Weakly developed (1); Strongly developed (2),3,,The development of a depression on the anterosuperior symphyseal region in norma lateralis,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+355,Central keel,Mandible,CR,D,UM,,,UBERON:0001684,Absent (0); Present (1),2,,The presence of a central keel.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+354,Projection of mental protruberance,Mandible,CR,D,OM,,,UBERON:0001684,Absent (0); Weakly projecting (1); Strongly projecting (2),3,,The degree of mental protuberance projection.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+353,Mandibular symphysis orientation,Mandible,CR,D,UM,,,UBERON:0001684,Receding (0); Vertical (1),2,,The orientation of the mandibular symphysis.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+352,Mandibular symphysis robusticity,Mandible,CR,C,OM,,,UBERON:0001684,Gracile (0); Intermediate (1); Robust (2); Extremely robust (3),4,,The index of mandibular symphysis breadth divided by mandibular height.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+351,Crista obliqua of maxillary deciduous m2,Premolar,DEN,D,OM,,,UBERON:0007120,Weak (0); Moderate (1); Strong (2),3,,The development of the post-protocrista on maxillary deciduous m2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+350,Distal trigonid crest on mandibular deciduous m2,Premolar,DEN,D,UM,,,UBERON:0007120,Does not reach protoconid apex (0); Reaches protoconid apex (1),2,,The length of crista obliqua relative to protoconid apex.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+349,Presence of metaconid of mandibular deciduous m1,Premolar,DEN,D,UM,,,UBERON:0007120,Absent or poorly defined (0); Well defined (1),2,,The presence of the metaconid on mandibular deciduous m1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+348,Talonid basin of deciduous m1,Premolar,DEN,D,UM,,,UBERON:0007120,Open distally (0); Closed distally (1),2,,The distal opening of the talonid basin on mandibular deciduous m1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+347,Deciduous mandibular m1 shape,Molar,DEN,D,UM,,,UBERON:0003655,Buccolingually narrow (0); Buccolingually broad (1); Molarized (2),3,,The shape of deciduous mandibular m1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+346,Protocone size relative to paracone of deciduous m1,Premolar,DEN,D,UM,,,UBERON:0007120,Larger than paracone (0); Smaller than paracone (1),2,,The protocone size of maxillary deciduous m1 in crown view.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+345,Torsomolar angle on mandibular M3,Molar,DEN,D,UM,,,UBERON:0003655,Absent (0); Minimal (1),2,,The torsomolar angle on mandibular M3.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+344,Maxillary M3 agenesis,Molar,DEN,D,UM,,,UBERON:0003655,Absent (0); Minimal (1),2,,The degree of maxillary M3 agenesis.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+343,Root number on mandibular M2,Molar,DEN,D,UM,,,UBERON:0003655,Less than 2 (0); Two (1),2,,The number of roots on mandibular M2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+342,Cusp number on mandibular M2,Molar,DEN,D,OM,,,UBERON:0003655,Four (0); Five (1); Six (2); Greater than 6 (3),4,,The number of cusps on mandibular M2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+341,Groove pattern on mandibular M2,Molar,DEN,D,UM,,,UBERON:0003655,Y (0); Some X (1); X (2),3,,The groove pattern of mandibular M2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+340,Hypocone on maxillary M2,Molar,DEN,D,OM,,,UBERON:0003655,Small cusp (0); Large cusp (1); Very large cusp (2),3,,The development of hypocone on maxillary M2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+339,Maxillary M2 shape,Molar,DEN,D,UM,,,UBERON:0003655,Broader than Long (0); Square (1),3,,The shape of the maxillary M2 measured by the length divided by breadth of the molar crown.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+338,Absence of cusp 5 in mandibular M1 and/or M2,Molar,DEN,D,UM,,,UBERON:0003655,Present (0); Absent (1),2,,The presence of cusp 5 on mandibular M1 and M2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+337,Presence of mid-trigonid crest in mandibular M1 and/or M2,Molar,DEN,D,UM,,,UBERON:0003655,Absent (0); Present (1),2,,The presence of mid trigonid crest on mandibular M1 and M2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+336,Root number on mandibular M1,Molar,DEN,D,UM,,,UBERON:0003655,Two (0),1,,The number of roots on mandibular M2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+335,Cusp 7 on mandibular M1,Molar,DEN,D,OM,,,UBERON:0003655,Absent (0); Faint (1); Small (2),3,,The development of cusp 7 on mandibular M1,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+334,Protostylid on mandibular M1,Molar,DEN,D,UM,,,UBERON:0003655,Absent (0); Absent-pit (1); Curved buccal groove (2); Curved mesial and distal grooves (3); Trace cusp (4); Small cusp (5),6,,The development of protostylid of mandibular M1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+333,Cusp number on mandibular M1,Molar,DEN,D,UM,,,UBERON:0003655,Five (0); Six (1),2,,The number of cusps on mandibular M1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+332,Anterior fovea on mandibular M1,Molar,DEN,D,OM,,,UBERON:0003655,Faint (0); Weak (1); Moderate (2); Large (3),4,,The development of anterior fovea of mandibular M1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+331,Carabelli's cusp on mandibular M1,Molar,DEN,D,UM,,,UBERON:0003655,"Lingual cingulum (0); Absent (1); Groove, small cusp (2); Pit, small cusp (3); Large depression, cusp (4)",5,,The development of Carabelli's cusp of maxillary M1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+330,Enamel extension on maxillary M1,Molar,DEN,D,UM,,,UBERON:0003655,Absent (0); Faint (1),2,,The extension of enamel on maxillary M1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+329,Cusp 5 on maxillary M1,Molar,DEN,D,UM,,,UBERON:0003655,Faint cuspule (0); Trace cuspule (1); Small cuspule (2),3,,The development of cusp 5 on maxillary M1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+328,Maxillary M1 shape,Molar,DEN,D,UM,,,UBERON:0003655,Squared (0); Rhomboidal (1),2,,The shape of maxillary M1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+327,Peak of enamel thickness between the roots of molars,Molar,DEN,D,UM,,,UBERON:0003655,Thin (0); Thicker (1),2,,The thickness of enamel between the roots of molars.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+326,Protoconid/metaconid more mesial cusp on molars,Molar,DEN,D,UM,,,UBERON:0003655,Equal (0); Protoconid (1),2,,The most mesial cusp on mandibular molars.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+325,Positions of buccal and lingual cusps relative to crown margin,Molar,DEN,D,UM,,,UBERON:0003655,"BC and LC at margin (0); LC margin, BC slightly lingual (1); LC margin, BC moderately lingual (2); LC slightly buccal, BC moderately lingual (3); LC moderately buccal, BC strongly lingual (4)",5,,The positions of the buccal and lingual cusp tips relative to the crown base.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+324,Lingual marginal ridge development,Molar,DEN,D,OM,,,UBERON:0003655,Hardly appreciable (0); More prominent (1); Very prominent (2),3,,The development of the lingual marginal ridges of molars.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+323,Protocristid groove prominence of mandibular molars,Molar,DEN,D,UM,,,UBERON:0003655,Prominent (0); Barely visible (1),2,,The development of protocristic groove on molars.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+322,Maxillary molar morphology,Molar,DEN,D,UM,,,UBERON:0003655,"Well developed cusps and cristae (0); Inflated cusps, limited cristae (1); Low cusps with enamel wrinkling (2); Flat, bunodont morphology (3)",4,,The development of cusps and enamel on the maxillary molar.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+321,Molar dentine horn height,Molar,DEN,D,UM,,,UBERON:0003655,High (0); Low (1),2,,The height of the molar dentine horns.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+320,Molar cingulum development,Molar,DEN,D,UM,,,UBERON:0003655,"Reduced, incomplete (0); Fragmented or absent (1)",2,,The development of molar cingulum on maxillary molars.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+319,Size of M2 relative to M3,Molar,DEN,C,UM,,,UBERON:0003655,≥ 1 (0); <1 (1),2,,The ratio of crown area of M2 relative to M3.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+318,Size of M1 relative to M3,Molar,DEN,C,UM,,,UBERON:0003655,≥ 1 (0); <1 (1),2,,The ratio of crown area of M1 relative to M3.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+317,Size of M1 relative to M2,Molar,DEN,C,UM,,,UBERON:0003655,≥ 1 (0); <1 (1),2,,The ratio of crown area of M1 relative to M2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+316,Postcanine crown area,Molar,DEN,D,OM,,,UBERON:0003655,Small (0); Moderate (1); Large (2),3,,The summed area of postcanine teeth.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+315,Mandibular P4 shape,Premolar,DEN,D,OM,,,UBERON:0007120,"Asymmetrical, wide polygon (0); Asymmetrical, reduced polygon (1); Symmetrical (2)",3,,The symmetry of mandibular P4.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+314,Mandibular P4 root number,Premolar,DEN,D,UM,,,UBERON:0007120,One (0); Two (1),2,,The number of roots on mandibular P4.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+313,Lingual cusp on mandibular P4,Premolar,DEN,D,UM,,,UBERON:0007120,"Two, mesial cusp much larger (0); Two, mesial cusp larger (1); Two, cusps equal size (2); Two, distal cusp larger (3)",4,,The number of cusps on mandibular P4.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+312,Mandibular P3 shape,Premolar,DEN,D,OM,,,UBERON:0007120,"Asymmetrical (0); Less asymmetrical, talonid reduced (1); Much less asymmetrical, talonid absent (2); Circular (3)",4,,The shape and symmetry of mandibular P3.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+311,Frequency of well developed metaconid on mandibular P3,Premolar,DEN,D,OM,,,UBERON:0007120,Absent (0); Infrequent (1); Frequent (2),3,,The frequency of a well-developed P3 metacnoid within each species sample.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+310,Mandibular P3 root number,Premolar,DEN,D,UM,,,UBERON:0007120,One (0); Two (1),2,,The number of roots on mandibular P3.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+309,Maxillary P3 mesiobuccal line extent,Premolar,DEN,D,OM,,,UBERON:0007120,Always (0); Frequent (1); Rare (2); Absent (3),4,,The extent of mesiobuccal line on maxillary P3.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+308,Maxillary P3 root number,Premolar,DEN,D,UM,,,UBERON:0007120,Two (0); >Two (1),2,,The number of roots on maxillary P3.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+307,Maxillary P3 cusp heteromorphy,Premolar,DEN,D,OM,,,UBERON:0007120,Paracone much larger than protocone (0); Paracone larger than protocone (1); Paracone equals protocone (2),3,,The size of paracone of upper premolars relative to the protocone.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+306,P3 position,Premolar,DEN,D,UM,,,UBERON:0007120,Posterior (0); Posterolateral (1),2,,The position of P3 relative to canine.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+305,Buccal grooves on maxillary premolars,Premolar,DEN,D,UM,,,UBERON:0007120,Marked (0); Weak (1),2,,The development of buccal grooves on maxillary premolars.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+304,Maxillary premolar molarization,Premolar,DEN,D,OM,,,UBERON:0007120,None (0); Minor (1); Marked (2),3,,The degree of molarization on maxillary premolars.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+303,Basal keel on mandibular canine,Canine,DEN,D,OM,,,UBERON:0018583,Present (0); Reduced (1); Absent (2),3,,The presence of the basal keel of mandibular canine.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+302,Lingual ridge development on mandibular canine,Canine,DEN,D,UM,,,UBERON:0018583,Prominent (0); Weak (1),2,,The prominence of medial lingual ridge of mandibular canine.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+301,Shape of mandibular canine,Canine,DEN,D,UM,,,UBERON:0018583,Asymmetrical (0); Symmetrical (1),2,,The shape of mandibular canine.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+300,Shape of maxillary canine,Canine,DEN,D,UM,,,UBERON:0018583,"Sharp, flared (0); Rounded, no cuspule (1)",2,,The shape and the sharpness of maxillary canine.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+299,Lingual shape of maxillary canine,Canine,DEN,D,OM,,,UBERON:0018583,Asymmetric (0); More symmetric (1); Symmetric (2),3,,"The symmetry of the maxillary canine in lingual views, assessed by the position of the mesial and distal crown shoulder positions relative to the crown apex.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+298,Distal accessory ridge development on maxillary canine,Canine,DEN,D,OM,,,UBERON:0018583,Absent (0); Faint (1); Weak (2),3,,The development of the distal accessory ridge on maxillary canine.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+297,Bushman canine on maxillary canine,Canine,DEN,D,UM,,,UBERON:0018583,Absent (0); Present (1),2,,The presence of Bushman canine.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+296,Lingual ridge development on maxillary canine,Canine,DEN,D,UM,,,UBERON:0018583,Marked (0); Weak (1),2,,The development of the lingual ridges on maxillary C.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+295,Extensive mesial groove on maxillary canine,Canine,DEN,D,UM,,,UBERON:0018583,Yes (0); No (1),2,,The presence of a mesial groove on the upper canine that extends to the crown apex.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+294,Canine size reduction,Canine,DEN,D,OM,,,UBERON:0018583,No (0); Somewhat (1); Very (2),3,,The degree of canine reduction calibrated relative to Pan and Gorilla. Canine size and canine root dimentions compared to canines of extant African apes.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+293,Canine robusticity,Canine,DEN,D,UM,BOTH,D,UBERON:0018583,Slender (0); More robust (1),2,,The robusticity of the canines.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+292,Shovel shape in maxillary I2,Incisor,DEN,D,UM,,,UBERON:0001098,Classic (0); Triangular (1); Absent (2),3,,The shape of maxillary I2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+291,Double shovel on maxillary I1,Incisor,DEN,D,UM,,,UBERON:0001098,Absent (0); Fraint (1),2,,The presence of double shovel-shaped maxillary I1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+290,Shovel on maxillary I1,Incisor,DEN,D,UM,,,UBERON:0001098,Absent (0); Faint (1); Trace (2),3,,The development of shovel-shaped maxillary I1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+289,Labial curvature of maxillary I1,Incisor,DEN,D,OM,,,UBERON:0001098,Trace (0); Weak (1); Moderate (2); Pronounced (3),4,,The development of labial curvature of maxillary I1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+288,Lingual crenulations of maxillary I1,Incisor,DEN,D,UM,,,UBERON:0001098,Absent (0); Marginal (1); Whole surface (2),3,,The extent of enamel crenulations on the lingual surface of maxillary I1.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+287,Maxillary incisor-to postcanine ratio,Incisor,DEN,C,OM,BOTH,D,UBERON:0001098,Small (0); Moderate (1); Large (2),3,,The ratio of maxillary incisor-to-postcanine teeth.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Berger et al. 2010"
+286,Presence of Maxillary I2/C diastema,Incisor,DEN,D,UM,,,UBERON:0001098,Present (0); Absent (1),2,,The presence of maxillary diastema.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+285,Incisor procumbency,Incisor,DEN,D,UM,,,UBERON:0001098,Procumbent (0); Vertical (1),2,,The orientation of incisors.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+284,Maxillary incisor heteromorphy,Incisor,DEN,C,UM,,,UBERON:0001098,Dissimilar (0); Similar (1),2,,The index of I1 area divided by I2 area.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+283,Fovea posterior development,Dentition,DEN,D,UM,,,UBERON:0003672,Absent or weak (0); Well developed (1),2,,The development of fovea posterior.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+282,Sulcus obliqus development,Dentition,DEN,D,UM,,,UBERON:0003672,Weak to moderate (0); Strong (1),3,,The development of oblique sulcus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+281,Cingulum expression,Dentition,DEN,D,UM,,,UBERON:0003672,Present (0); Absent (1),2,,The presence of labial cingulum in lower canines and premolars.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+280,Dental development rate,Dentition,DEN,D,OM,,,UBERON:0003672,Delayed (0); Intermediate (1); Accelerated (2),3,,The differences in the calcification and eruption patterns of the permanent teeth in extant hominoids and fossil hominids.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+279,Enamel thickness,Dentition,DEN,D,OM,BOTH,D,UBERON:0003672,Thin (0); Thick (1); Hyperthick (2),3,,The relative thickness of enamel.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+278,Anterior pole shape,Brain,CR,D,UM,,,UBERON:0000955,Rounded (0); Beaked (1),2,,"The shape of the anterior poles of the frontal lobe as seen in the endocast. Strongly anteriorly tapered lobes are considered ""beaked"".","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+277,Cerebellum position,Brain,CR,D,UM,,,UBERON:0000955,Not tucked (0); Tucked (1),2,,The position of the cerebellum relative to the cerebrum.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+276,Posterior base shape,Basicranium,CR,D,UM,,,UBERON:0002517,Moderate (0); Squat (1); Elongate (2),3,,The horizonal disatnce between the coronal plane of the mastoid crests and the most posterior part of the cranial base between the supramastoid crests.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+275,Cranial base flexion,Basicranium,CR,D,OM,,,UBERON:0002517,Flat (0); Moderate (1); Flexed (2),3,,The angle between Frankfurt Horizontal and the basion-hormion chord (the inclination of the basioccipital and basisphenoid measured externally).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+274,Basioccipital length,Basicranium,CR,C,OM,,,UBERON:0002517,Long (0); Intermediate (1); Short (2),3,,The index of basion-sphenobasion length divided by cranial base geometric mean.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+273,Cranial base breadth,Basicranium,CR,C,OM,,,UBERON:0002517,Narrow (0); Intermediate (1); Broad (2),3,,The index of bi-porion chord divided by orbital height chord.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+272,Foramen magnum inclination,Occipital,CR,D,OM,,,UBERON:0001676,Posteriorly (0); Horizontal (1); Anteriorly (2),3,,The angle between the basion-opisthion chord and Frankfurt Horizontal.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+271,Foramen magnum position,Occipital,CR,D,OM,,,UBERON:0001676,Posterior (0); At line (1); Anterior (2),3,,The position of foramen magnum relative to bi-tympanic line.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+270,Foramen magnum shape,Occipital,CR,D,UM,BOTH,D,UBERON:0001676,Oval (0); Heart (1),2,,The shape of foramen magnum.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; D for P. boisei"
+269,Occipitomarginal sinus frequency,Occipital,CR,D,UM,,,UBERON:0001676,Low (0); Intermediate (1); High (2),3,,The frequency of the presence of occipitomarginal sinus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+268,Inion/endinion location,Occipital,CR,D,UM,,,UBERON:0001676,Separate (0); Coincide (1),2,,The location of inion on the external cranial surface and endinion on the endocranial surface.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+267,Inion location,Occipital,CR,D,UM,,,UBERON:0001676,Below opisthocranion (0); At opisthocranion (1),2,,The location of inion relative to the opisthocranion.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+266,Occipital torus to upper temporal line contact,Occipital,CR,D,UM,,,UBERON:0001676,Not continuous (0); Continuous (1),2,,The continuity of the occipital torus with the upper temporal line.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+265,Occipital torus to mastoid crest contact,Occipital,CR,D,UM,,,UBERON:0001676,Not continuous (0); Continuous (1),2,,The continuity of the occipital torus with the mastoid crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+264,Occipital torus and supramastoid crest contact,Occipital,CR,D,UM,,,UBERON:0001676,Not continuous (0); Continuous (1),2,,The continuity of the occipital torus with the supramastoid crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+263,Occipitomastoid crest,Occipital,CR,D,UM,,,UBERON:0001676,Absent (0); Present (1),2,,The presence of an occipitomastoid crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+262,Retromastoid process,Occipital,CR,D,UM,,,UBERON:0001676,Absent (0); Present (1),2,,"The presence of a retromastoid process at the junction of the superior nuchal line and the secondary branch of the inferior nuchal line, between the inion and mastoid process.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+261,Walls of suprainiac fossa,Occipital,CR,D,OM,,,UBERON:0001676,Convergent (0); Parallel (1); Divergent (2),3,,The orientation of the lateral walls of the suprainiac fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+260,Suprainiac fossa,Occipital,CR,D,UM,,,UBERON:0001676,Absent (0); Present (1),2,,The presence of a suprainiac fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+259,External occipital crest,Occipital,CR,D,UM,,,UBERON:0001676,Absent (0); Present (1),2,,The presence of the external occpital crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+258,Tuberculum linearum on occipital,Occipital,CR,D,UM,,,UBERON:0001676,Absent (0); Present (1),2,,The presence of tuberculum linearum formed by the superior nuchal lines.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+257,External occipital protuberance,Occipital,CR,D,UM,,,UBERON:0001676,Absent (0); Present (1),2,,The presence of external occipital protuberance formed by supreme nuchal lines.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+256,Depression above external occipital protuberance.,Occipital,CR,D,UM,,,UBERON:0001676,Absent (0); Present (1),2,,The depression above external occipital protuberance.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+255,Occipital bun,Occipital,CR,D,UM,,,UBERON:0001676,Absent (0); Present (1),2,,The presence of an occipital bun.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+254,Lateral occipital depression on occipital sulcus,Occipital,CR,D,UM,,,UBERON:0001676,Absent (0); Present (1),2,,The presence of lateral depressions on occipital sulcus,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+253,Occipital supratoral sulcus,Occipital,CR,D,UM,,,UBERON:0001676,Absent (0); Present (1),2,,The presence of occipital supratoral sulcus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+252,Occipital plane length,Occipital,CR,D,UM,,,UBERON:0001676,Lengthened (0); Shortened (1),2,,The length of occipital plane relative to the nuchal plane.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+251,Expansion of occipital torus,Occipital,CR,D,UM,,,UBERON:0001676,Median (0); Transversal (1),2,,The lateral extent of occipital torus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+250,Occipital torus development,Occipital,CR,D,OM,,,UBERON:0001676,Absent (0); Weak (1); Strong (2),3,,The development of the occipital torus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+249,Longus capitis insertion size,Occipital,CR,D,UM,,,UBERON:0001676,Large (0); Small (1),2,,The sizeand orientation of the depression of longus capitis where visible and the degree of development of muscle markings.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+248,Lower occipital squama shape,Occipital,CR,D,UM,,,UBERON:0001676,Convex (0); Flat or slightly concave (1),2,,The curvature of the lower occipital squama.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+247,Occipital angulation,Occipital,CR,D,OM,,,UBERON:0001676,<100 (0); 100 to 110 (1); >110 (2),3,,The angle formed between the lambda-inion chord and the inion-opisthion chord.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+246,Nuchal crest emphasis,Occipital,CR,D,OM,,,UBERON:0001676,Lateral (0); Medial (1); Absent (2),3,,The location of the most projecting part of the nuchal crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+245,Compound temporal nuchal crest in males,Occipital,CR,D,OM,BOTH,D,UBERON:0001676,Extensive (0); Partial (1); Absent (2),3,,The presence of compound temporal nuchal crest in males.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+244,Relative height of nuchal area,Occipital,CR,D,UM,,,UBERON:0001676,High (0); Low (1),2,,The anteroposterior height of the nuchal area of the cranial base relative to the bisupramastoid width.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+243,Nuchal plane inclination,Occipital,CR,D,OM,,,UBERON:0001676,Steep (0); Intermediate (1); Weak (2),3,,The angle between the inion-opisthion chord and Frankfurt Horizontal.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+242,Occipital squama shape,Occipital,CR,D,UM,,,UBERON:0001676,Pentagonal (0); Triangular (1),2,,The shape of the upper part of the occipital squama in norma occipitalis.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+241,Upper occipital squama curvature,Occipital,CR,D,UM,,,UBERON:0001676,Flat or slightly concave (0); Convex (1),2,,The curvature of the upper occipital squama above the inion where superior nuchal lines merge in the medial sagittal plane.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+240,Projection on lambdoid suture (processus asteriacus),Parietal,CR,D,UM,,,UBERON:0000210,Absent (0); Present (1),2,,"The presence of an asteriacus process, which is an elevation limited to the inferior segment of the upper temporal line of the parietal.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+239,Prelambdoidal depression,Parietal,CR,D,UM,,,UBERON:0000210,Absent (0); Present (1),2,,The presence of a prelambdoidal depression.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+238,Parietomastoid angle development,Parietal,CR,D,UM,,,UBERON:0000210,Strong (0); Weak (1),2,,The angle at parietomastoid.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+237,Temporal line position,Parietal,CR,D,UM,BOTH,,UBERON:0000210,High (0); Low (1),2,,The position of temporal lines on the parietal.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Berger et al. 2010 *has different states; crest, variable, wide*"
+236,Temporal band projection,Parietal,CR,D,OM,,,UBERON:0000210,Lines absent or weak (0); Lines visible but not protruding (1); Lines protruding (2),3,,"The width of the temporal band on the parietal bone. The position, relief and the existence of a stephanion disconection of the space between temporal lines.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+235,Temporal band width in lateral view,Vault,CR,D,UM,,,UBERON:0004339,Narrow (0); Wide (1),2,,The width between the temporal lines on in lateral view.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+234,Depression between temporal lines,Parietal,CR,D,UM,,,UBERON:0000210,Absent (0); Present (1),2,,The presence of a depression between the temporal lines in the posterior half of the parietal.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+233,Position of temporal lines on parietal bones,Vault,CR,D,UM,,,UBERON:0004339,Crest (0); Wide (1),2,,The width between the temporal lines in superior view.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+232,Depression beneath the upper temporal line,Parietal,CR,D,UM,,,UBERON:0000210,Absent (0); Present (1),2,,The presence of a depression on the superior temporal line in the posterior half of the parietal.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+231,Temporal line projection,Temporal,CR,D,UM,,,UBERON:0001678,Slight (0); Marked projection (1),2,,The development of the temporal band.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+230,Position of temporal emphasis,Temporal,CR,D,OM,,,UBERON:0001678,Posterior (0); Intermediate 1 (1); Intermediate 2 (2); Anterior (3),3,,The location of the most strongly expressed part of the temporal lines.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+229,Squamosal suture overlap extensive,Temporal,CR,D,UM,,,UBERON:0001678,Not extensive (0); Extensive (1),2,,The superior and posterosuperior aspects of the squamosal suture.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+228,Posterior contour of temporal squama,Temporal,CR,D,UM,,,UBERON:0001678,Flattened (0); Vertical (1),2,,The contour of the posterior temporal squama of the facies temporalis in the asterionic region.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+227,Superior contour of temporal squama,Temporal,CR,D,UM,,,UBERON:0001678,Rounded (0); Rectilinear (1),2,,The curvature of the superior edge of the temporal squama.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+226,Anterior contour of temporal squama,Temporal,CR,D,UM,,,UBERON:0001678,Rounded (0); Rectilinear (1),2,,The curvature of the anterior edge of the temporal squama.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+225,Temporal squama shape,Temporal,CR,D,UM,,,UBERON:0001678,Polygonal (0); Triangular (1),2,,The shape of the temporal squama on the vault.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+224,Temporal squama height,Temporal,CR,D,UM,,,UBERON:0001678,High (0); Low (1),2,,The height of the temporal squama on the vault.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+223,Angular torus,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of an angular torus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+222,Digastric groove morphology,Temporal,CR,D,UM,,,UBERON:0001678,Bridged (0); Not bridged (1),2,,The morphology of digastric groove located medially and posterior to the mastoid process.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+221,Digastric fossa cross-section shape,Temporal,CR,D,UM,,,UBERON:0001678,Round (0); U-shaped (1); V-shaped (2),3,,The transverse cross-sectional shape of digastric fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+220,Digastric fossa width,Temporal,CR,D,UM,,,UBERON:0001678,Narrow (0); Wide (1),2,,The width of digastric fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+219,Digastric fossa length,Temporal,CR,D,UM,,,UBERON:0001678,Short (0); Long (1),2,,The length of digastric fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+218,Digastric fossa depth,Temporal,CR,D,UM,,,UBERON:0001678,Shallow (0); Deep (1),2,,The depth of digastric fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+217,Juxtamastoid eminence,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of a juxtamastoid crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+216,Mastoid crest and supramastoid crest orientation,Temporal,CR,D,UM,,,UBERON:0001678,Divergent anteriorly (0); Parallel (1),2,,The orientation of the anterior portion of the mastoid and supramastoid crests.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+215,Mastoid crest and upper temporal line contact,Temporal,CR,D,UM,,,UBERON:0001678,Not continuous (0); Continuous (1),2,,The continuity of mastoid crest with upper temporal line.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+214,Mastoid crest projection,Temporal,CR,D,UM,,,UBERON:0001678,Weak (0); Strong (1),2,,The projection of mastoid crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+213,Tubercle on supramastoid crest,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of a tubercle on the posterior portion of the supramastoid crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+212,Tubercle above the supramastoid process,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of a tubercle anterior to supramastoid crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+211,Supramastoid sulcus width,Temporal,CR,C,OM,,,UBERON:0001678,Absent (0); Narrow (1); Wide (2),3,,The width between mastoid crest and supramastoid crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+210,Supramastoid sulcus closes anteriorly,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The continuity of supramastoid crest and mastoid crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+209,Supramastoid crest and lower temporal line continuity,Temporal,CR,D,UM,,,UBERON:0001678,Not continuous (0); Continuous (1),2,,The continuity of supramastoid crest with the lower temporal line.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+208,Supramastoid crest and zygomatic process contact,Temporal,CF,D,UM,,,UBERON:0001678,Not continuous (0); Continuous (1),2,,The continuity of supramastoid crest with the zygomatic process.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+207,Supramastoid crest development,Temporal,CR,D,UM,,,UBERON:0001678,Weak (0); Marked (1),2,,The development of supramastoid crest at porion.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+206,Mastoid face,Temporal,CR,D,UM,,,UBERON:0001678,Single posterolateral (0); D posterior and lateral (1); Single lateral (2),3,,"The contact between mastoid process and the peripheral bony structures. A deep and posteriorly extended digastric groove ""cleaves"" the posterior face fo the mastoid process, confining it to the lateral part of the temporal bone's basal aspect. With a very weak posterior indentation by the digastric fossa, the mastoid process is firmly connected to the pars mastoidea with a continuous posterolateral face. A posterior extension of the digastric fossal all the way to the rear margin of the temporal bone completely isolates the mastoid process.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+205,Mastoid tip position,Temporal,CR,D,UM,,,UBERON:0001678,Anterior (0); Posterior (1),2,,"The position of the tip of the mastoid process relative to porion measured as the mastoid tip position index, which is a percentage of the horizontal distance between the tip of mastoid to porion and asterion and porion. The cut-off for a ""posterior"" position seems to be aorund 40% index.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+204,Mastoid process orientation,Temporal,CR,D,UM,,,UBERON:0001678,Not medial (0); Medial (1),2,,The orientation of the mastoid process in coronal plane.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+203,Mastoid process size,Temporal,CR,D,UM,,,UBERON:0001678,Small (0); Large (1),2,,The size of mastoid process.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+202,Mastoid process lateral inflation,Temporal,CR,D,UM,,,UBERON:0001678,Not inflated (0); Inflated (1),2,,"The inflation of mastoid process.(""Not inflated"" means that it extends up to but not beyond the supramastoid crest; ""Inflated"" when the mastoid is inflated lateral to the supramastoid crest).","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+201,Maximum lateral projection of mastoid,Temporal,CR,D,UM,,,UBERON:0001678,High (0); Low (1),2,,The position of the lateral-most point of the mastoid process on the temporal viewed posteriorly.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+200,Squamotympanic fissure depth,Temporal,CR,D,UM,,,UBERON:0001678,Shallow (0); Deep (1),2,,The depth of squamotympanic fissure.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+199,Squamotympanic fissure,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of squamotympanic fissure.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+198,Mastoid fissure,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,"The presence of a mastoid fissure, which occurs when the tympanic is not fused to the anterior face of the mastoid process.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+197,Eustachian process of tympanic,Temporal,CR,D,UM,,,UBERON:0001678,Present and prominent (0); Absent or slight (1),2,,The development of the eustacian process of tympanic.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+196,Suprameatal spine,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of a suprameatal spine/crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+195,Orientation of the long axis of external auditory meatus,Temporal,CR,D,UM,,,UBERON:0001678,Oblique (0); Vertical (1),2,,The orientation of the axis of the external auditory meatus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+194,Tubercle behind external auditory meatus,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of a tubercle below the external auditory meatus where the mastoid crest branches downwards.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+193,Mediolateral position of external auditory meatus,Temporal,CR,D,UM,,,UBERON:0001678,Medial (0); Lateral (1),2,,The mediolateral position of the inferolateral tip of the tympanic relative to porion.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+192,Middle ear depth,Temporal,CR,C,UM,,,UBERON:0001678,Shallow (0); Deep (1),2,,The depth of middle ear. (Deep>8.5mm; Shallow<8.5mm).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+191,Tegmen tympani,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of tegmen tympani on the roof of the tympanic cavity.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+190,Lateral tympanic extension,Temporal,CR,D,,,,UBERON:0001678,Medial to saddle (0); Lateral to saddle (1),2,,The degree of tympanic extension laterally relative to the location of the porion saddle.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+189,Tympanic plate thickness,Temporal,CR,C,UM,,,UBERON:0001678,Thin (0); Thick (1),2,,The thickness of the tympanic plate around the external auditory meatus. (Thick>2mm; Thin<2mm).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+188,Tympanic trough,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of a tympanic trough.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+187,Tympanic shape,Temporal,CR,D,UM,,,UBERON:0001678,Tubular (0); Platelike (1),2,,The shape of the tympanic canal and the orientation of the anterior tympanic plate.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+186,Crista petrosa development,Temporal,CR,D,UM,,,UBERON:0001678,Absent or weak (0); Moderate to strong (1),2,,"The development of crista petrosa, a sharp lower margin of the tympanic plate that bounds a single anteriorly directed face.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+185,Styloid process fusion,Temporal,CR,D,UM,,,UBERON:0001678,Unfused (0); Fused (1),2,,The presence of styloid process.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+184,Vaginal process size,Temporal,CR,D,UM,,,UBERON:0001678,Small or absent (0); Moderate to large (1),2,,The size of the vaginal process of tympanic.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+183,Postglenoid process extent relative to the tympanic,Temporal,CR,D,UM,,,UBERON:0001678,No overlap (0); Overlaps (1); Rudimentary or no postglenoid process,3,,The extent of the postglenoid process relative to the tympanic.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+182,Postglenoid process size,Temporal,CR,D,OM,,,UBERON:0001678,Large (0); Medium (1); Small (2),3,,The size of postglenoid process.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+181,Postglenoid and tympanic fusion,Temporal,CR,D,UM,,,UBERON:0001678,Fused (0); Unfused (1),2,,The fusion of the tympanic element and the postgelnoid process in coronal plane.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+180,Postglenoid process shape in norma frontalis,Temporal,CR,D,UM,,,UBERON:0001678,Rectangular (0); Round (1); Flat (2),3,,The shape of the postglenoid process in norma frontalis.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+179,Convexity of posterior wall of mandibular fossa,Temporal,CR,D,UM,,,UBERON:0001678,Flat or concave (0); Convex (1),2,,The curvature on the posterior wall of the mandibular fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+178,Mandibular fossa overhang,Temporal,CR,D,UM,,,UBERON:0001678,<50% (0); ≥50% (1),2,,The proportion of the mandibular fossa that overhangs the external cranial vault.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+177,Mandibular fossa depth,Temporal,CR,D,,,,UBERON:0001678,Shallow (0); Deep (1),2,,"The index of mandibular fossa depth perpendicular to Frankfurt Horizontal (depth from the base of the articular eminence to the apex of the fossa, divided by the breadth of the eminence from the articlar tubercle to the entoglenoid","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+176,Mandibular fossa length,Temporal,CR,D,UM,,,UBERON:0001678,Narrow (0); Wide (1),2,,The anteroposterior length of mandibular fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+175,Medial recess of mandibular fossa,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of a recess in the medial wall of the mandibular fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+174,Tubercle on anterior wall of TMJ,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of a tubercle on the anterior wall of the mandibular fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+173,Orientation of anterior wall of TMJ,Temporal,CR,D,OM,,,UBERON:0001678,Horizontal (0); Oblique (1); Vertical (2),3,,The orientation of the anterior wall of mandibular fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+172,Contribution of tympanic plate to mandibular fossa,Temporal,CR,D,UM,,,UBERON:0001678,None (0); Exclusive (1),2,,The contribution of the tympanic plate to the mandibular fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+171,Sphenoid contribution to mandibular fossa,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The contribution of sphenoid to mandibular fossa.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+170,Preglenoid plane extent,Temporal,CR,D,UM,,,UBERON:0001678,Not stretched (0); Stretched (1),2,,The extent of the preglenoid planum.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+169,Subarcuate fossa depth,Temporal,CR,D,OM,,,UBERON:0001678,Deep (0); Moderately deep to shallow (1); Very shallow to absent (2),3,,"The depth of subarcuate fossa, which is a small triangular fossa or shallow area inferior to the arcuate eminence on temporal bone.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+168,Entoglenoid process projection,Temporal,CR,D,UM,,,UBERON:0001678,Projecting (0); Not projecting (1),2,,The projection of the entoglenoid process or spine.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+167,Entoglenoid process position relative to anterior zygomatic tubercle or ectoglenoid process,Temporal,CF,D,OM,,,UBERON:0001678,Same level (0); Posterior (1); Farther back (2),3,,The position of the entoglenoid process or spine in sagittal plane relative to the ectoglenoid process.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+166,Width between the tympanic plate and entoglenoid process,Temporal,CR,D,OM,,,UBERON:0001678,Absent (0); Narrow (1); Wide (2),3,,The width between tympanic plate and entoglenoid process.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+165,Ectoglenoid crest,Temporal,CR,D,UM,,,UBERON:0001678,Absent (0); Present (1),2,,The presence of ectoglenoid crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+164,Integration of entoglenoid formation with articular tubercle,Temporal,CR,D,UM,,,UBERON:0001678,Not integrated (0); Integrated (1),2,,The integration of the entoglenoid process or spine with articular tubercle.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+163,Transverse concavity of articular tubercle,Temporal,CR,D,UM,,,UBERON:0001678,Flat (0); Large rounded profile (1); Small rounded profile (2),3,,The concavity of the articular tubercle in norma frontalis.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+162,Articular tubercle anteroposterior curvature,Temporal,CR,D,UM,,,UBERON:0001678,Flat (0); Large rounded profile (1); Small rounded profile (2),3,,The anteroposterior curvature of the articular tubercle in norma lateralis.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+161,Articular tubercle and sub-temporal plane continuity,Temporal,CR,D,UM,,,UBERON:0001678,Continuous (0); Not continuous (1),2,,The continuity of the articular tubercle with the subtemporal plane.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+160,Articular tubercle projection,Temporal,CR,D,UM,,,UBERON:0001678,Not or slightly projecting (0); Projecting (1),2,,The projection of the articular tubercle.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+159,Articular tubercle development,Temporal,CR,D,UM,,,UBERON:0001678,Not developed (0); Developed (1),2,,The development of the articular tubercle on the zygomatic.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+158,Posterior slope of articular tubercle,Temporal,CR,D,OM,,,UBERON:0001678,Short (0); More pronounced (1); Steep (2),3,,The degree and the length of posterior portion of the articular tubercle on the zygomatic.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+157,Articular eminence form,Temporal,CR,D,UM,,,UBERON:0001678,Single plane (0); Mediolateral twisted (1),2,,The angulation of the long axis of the articular eminence in basal view.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+156,Articular eminence summit,Temporal,CR,D,UM,,,UBERON:0001678,Posterior (0); Anterior (1),2,,The position of the maximum convexity of articular eminence relative to the plane of the posterior edge of temporal foramen.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+155,Articular eminence position relative to occlusal plane,Temporal,CR,D,UM,,,UBERON:0001678,High above plane (0); Near plane (1),2,,"The perpendicular distance between the articular eminence and the occlusal plane, divided by the geometric mean (bi-entoglenoid breadth, bi-carotid breadth, FM length, basioccipital length).","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+154,Temporal fossae size,Temporal,CR,D,OM,,,UBERON:0001678,Large (0); Intermediate (1); Small (2),3,,The index of temporal fossa size divided by orbital area.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+153,Zygomatic process root,Zygomatic,CF,D,UM,,,UBERON:0001683,Undivided (0); Divided (1),2,,The number of planes at the root of the zygomatic process. The surface of the zygomatic process root lateral to the articular tubercle is divided into two surfaces by a very strong ridge that extends from the lateral edge of the articular tubercle.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+152,Zygomatic arch alignment,Zygomatic,CF,D,UM,,,UBERON:0001683,Sagittal (0); Deviant (1),2,,The outline of the zygomatic arch from the superior view. This character refers to the orientation of the zygomatic arch at midpoint; whether it is parallel to the sagittal plane or not.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+151,Lateral flaring of zygomatic arch development,Zygomatic,CF,D,UM,,,UBERON:0001683,Marked (0); Slight (1),2,,The development of the lateral flaring of zygomatic arches.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+150,Position of zygomatic angle,Zygomatic,CF,D,OM,,,UBERON:0001683,Below orbit (0); At orbit (1); Above orbit (2),3,,The position of the angle formed between the frontal and temporal processes of the zygomatic relative to the inferior orbital margin.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+149,Zygomatic arch relative to inferior orbital margin,Zygomatic,CF,D,UM,,,UBERON:0001683,Above (0); Level (1),2,,The position of the zygomatic arch relative to the inferior orbital margin.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+148,Zygomaticomaxillary steps to fossae present,Zygomatic,CF,D,UM,,,UBERON:0001683,Absent (0); Present (1),2,,The presence of zygomaticomaxillary steps to fossae.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+147,Zygomatic prominence development,Zygomatic,CF,D,UM,,,UBERON:0001683,Prominent (0); Slight (1),2,,The development of the zygomatic prominence.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+146,Zygomatic temporal surface,Zygomatic,CF,D,UM,,,UBERON:0001683,Flat (0); Deeply excavated (1),2,,"The thickness of the body of the zygomatic bone. ""Deeply excavated"" surface is thinner in the centre of the body.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+145,Masseter origin height,Zygomatic,CF,D,UM,,,UBERON:0001683,Low (0); High (1),2,,The index of zygomaticoalveolar height relative to orbitoalveolar height.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+144,Angular indentation of lateral orbital margin,Zygomatic,CF,D,UM,,,UBERON:0001683,Indented (0); Curved (1),2,,The curvature of the lateral orbital margin.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+143,Expansion of medial edge of frontal process of zygomatic bone,Zygomatic,CF,D,UM,,,UBERON:0001683,Vertical (0); Laterally divergent (1),2,,The presence of a lateral flair of the frontal process of the zygomatic.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+142,Mediolateral thickness of zygomatic arch at root of frontal process,Zygomatic,CF,C,UM,,,UBERON:0001683,Thin (0); Thick (1),2,,The thickness of the zygomatic arch. (Thick>8mm; Thin<8 mm),"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+141,Zygomatic bone orientation,Zygomatic,CF,D,OM,,,UBERON:0001683,Frontal (0); Frontolateral (1); Lateral (2),3,,The orientation of the zygomatic bone relative to the frontal.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+140,Zygomatic insertion height,Zygomatic,CF,D,UM,,,UBERON:0001683,Low (0); High (1),2,,The insertion of the zygomaticoalveolar crest onto the alveolar border.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+139,Malar orientation,Zygomatic,CR,D,OM,,,UBERON:0001683,Posteriorly inclined (0); Vertical (1); Anteriorly inclined (2),3,,The orientation of the anterior malar surface relative to Frankfurt Horizontal,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+138,Malar diagonal length,Zygomatic,CR,D,OM,,,UBERON:0001683,Long (0); Intermediate (1); Short (2),3,,The index of orbitale-zygomaxillare divided by orbital height.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+137,Zygomaticoalveolar crest,Zygomatic,CF,D,UM,,,UBERON:0001683,Straight (0); Curved (1),2,,The curvature of the zygomaticoalveolar crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+136,Anterior zygomatic root position,Maxilla,CF,D,OM,,,UBERON:0002397,P3-P4 (0); P4-M1 (1); M1 (2); M1-M2 (3),4,,The position of the anterior zygomatic root along tooth row.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+135,Sulcus infraorbitalis,Maxilla,CR,D,UM,,,UBERON:0002397,Absent (0); Narrow (1); Wide (2),3,,The width of a infraorbital sulcus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+134,Infraorbital plate orientation,Maxilla,CR,D,UM,,,UBERON:0002397,Sloped (0); Vertical (1); Lateral (2),3,,"The orientation of the infraorbital plate, measured by the position of the inferior margin of the infraorbital region, which is demarcated by the zygomaticoalveolar crest relative to the coronal plane of the orbit.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+133,Maxillary sinus division,Maxilla,CR,D,UM,,,UBERON:0002397,Posterior (0); Anterior (1),2,,The position of the main division of the maxillary sinus floor.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+132,Maxillary sinus size,Maxilla,CR,D,UM,,,UBERON:0002397,Intermediate (0); Large (1),2,,The size of maxillary sinus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+131,Maxillary trigone,Maxilla,CR,D,UM,,,UBERON:0002397,Absent (0); Present (1),2,,"The presence of maxillary trigon, a gutter-like triangular depression in the infraorbital region.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+130,Canine fossa,Maxilla,CR,D,UM,,,UBERON:0002397,Absent (0); Present (1),2,,"The presence of a canine fossa, canine groove or canine fossula.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+129,Canine root orientation,Maxilla,CR,D,UM,,,UBERON:0002397,Inclined (0); Parallel (1),2,,The orientation of the canine root relative to parasagittal plane.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+128,Canine jugum development,Maxilla,CR,D,OM,,,UBERON:0002397,Weak (0); Moderate (1); Marked (2),3,,The development of canine jugum.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+127,Palatine process orientation,Palate,CR,D,UM,,,UBERON:0012071,Nearly horizontal (0); Steep posterior angle (1),2,,The orientation of the posterosuperior slope of the palatal plane distal to the canine.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+126,Anterior palate depth,Palate,CR,D,UM,BOTH,,UBERON:0012071,Shallow (0); Deep (1),2,,The depth of anterior palate.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+125,Incisive foramen position,Palate,CR,D,OM,,,UBERON:0012071,Canine (0); P3 (1); P4 (2),3,,The position of incisive foramen along tooth row.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+124,Palate thickness,Palate,CR,C,UM,,,UBERON:0012071,Thin (0); Thick (1),2,,The thickness of the palate posterior to the incisive fossa. (Thick>7 mm; Thin<7 mm),"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+123,Incisive canal development,Palate,CR,D,OM,,,UBERON:0012071,Slight canal (0); Intermediate (1); Extensive canal (2),3,,The development of incisive canal.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+122,External palate breadth,Palate,CR,D,OM,,,UBERON:0012071,Broad (0); Intermediate (1); Narrow (2),3,,The index of external palate breadth at M2 divdied by orbital height.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+121,Protrusion of incisor alveoli beyond bicanine line in basal view,Maxilla,CR,D,UM,,,UBERON:0002397,Beyond bicanine line (0); Within bicanine line (1),2,,The position of the incisors relative to the canines in the coronal plane.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+120,Alveolar clivus shape,Maxilla,CR,D,OM,,,UBERON:0002397,Convex (0); Flat (1); Concave (2),3,,The shape of alveolar clivus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+119,Subnasal length,Maxilla,CR,D,OM,,,UBERON:0002397,Short (0); Intermediate (1); Long (2),3,,The chord distance from nasospinale to prosthion.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+118,Subnasal projection,Maxilla,CR,C,OM,,,UBERON:0002397,Low (0); Intermediate (1); High (2),3,,The inclination of the nasoalveolar clivus measured relative to the occlusal plane. (Weak<100; Moderate=100-150; Marked>15).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+117,Nasal aperture margin sharpness,Maxilla,CR,D,UM,,,UBERON:0002397,Sharp (0); Dull (1),2,,The sharpness of the nasal aperture margin.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+116,Nasal margin crest/spine patterns,Nasal,CR,D,UM,,,UBERON:0001681,Lateral crest (0); Lateral turbinal and spinal crests (1); Fused spinal and turbinal crests and lateral crest (2); Fused lateral and spinal crests and turbinial crest (3); Fused lateral and spinal crests and partial fusion of spinal and turbinal (4); No crests (5),6,,The development of nasal margin crest or spine.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+115,Anterior nasal spine relative to nasal aperture,Nasal,CR,D,OM,,,UBERON:0001681,Absent (0); Anterior (1); Enlarged (2); Posterior (3),4,,The development of anterior nasal spine relative to nasal aperture.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+114,Inferior width of projecting nasal bone,Nasal,CR,D,UM,,,UBERON:0001681,Narrow (0); Wide (1); Not projecting (2),3,,The inferior width of projecting nasal bone.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+113,Profile of nasal saddle and nasal roof,Nasal,CR,D,UM,,,UBERON:0001681,Flat (0); Small curve (1); Well defined curve (2); Deep angled (3),4,,The contour of nasal saddle and nasal roof.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+112,Eversion of superior nasal aperture margin,Nasal,CR,D,UM,,,UBERON:0001681,None (0); Slight (1),2,,The degree of superior nasal aperture margin eversion.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+111,Nasal keel,Nasal,CR,D,UM,,,UBERON:0001681,Present (0); Absent (1),2,,"The presence of a distinct vertical ""pinching"" of the nasal bones along its midline.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+110,Inferior orbital margin position relative to nasal margin,Orbit,CR,D,OM,,,UBERON:0001697,Well above superior nasal margin (0); Close to superior nasal margin (1); Well below superior nasal margin (2),3,,The horizontal position of the inferior orbital margins against the superior nasal aperture margin viewed anteriorly.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+109,Orbital shape,Orbit,CR,D,UM,,,UBERON:0001697,Oval (0); Circular (1); Rectangular (2),3,,The shape of the orbits evaluated by height vs breadth measurements.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+108,Interorbital breadth,Orbit,CR,D,UM,,,UBERON:0001697,Narrow (0); Broad (1),2,,"The distance bewteen the orbits, calculated as an index relative to the orbit's breadth.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+107,Ethmolacrimal contact,Orbit,CR,D,UM,,,UBERON:0001697,100 (0); Variable (1),2,,The length of ethmoid-lacrymal contact.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+106,Lacrimal fossae location,Orbit,CR,D,UM,,,UBERON:0001697,Within orbit (0); Within infraorbital region (1),2,,The location of lacrimal fossa relative to the inferior orbital margin.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+105,Supraorbital corner shape,Frontal,CR,D,UM,,,UBERON:0000209,Angled (0); Rounded (1),2,,The angularity of the superolateral corner of the orbit.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+104,Superior orbital fissure shape,Frontal,CR,D,UM,,,UBERON:0000209,Foramen (0); Comma shaped (1),2,,The shape of superior orbital fissure.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+103,Supraorbital torus development,Frontal,CR,D,OM,,,UBERON:0000209,Torus (0); Intermediate (1); Weak (2),3,,The development of supraortibal torus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+102,Supraorbital thickness gradient,Frontal,CR,D,UM,,,UBERON:0000209,Medial to lateral (0); Lateral to medial (1),2,,The thickness gradient of the orbital arch comparing medial and lateral thicknesses.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+101,Supraorbital torus thickness,Frontal,CR,C,OM,,,UBERON:0000209,Thick (0); Intermediate (1); Reduced (2),3,,The index to calculate the thickness of the torus at its midpoint. The thickness at midpoint is divided by orbital height. (Thin<0.15; Intermediate=0.15-0.29; Thick>0.29).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+100,Supraorbital sulcus,Frontal,CR,D,UM,,,UBERON:0000209,Present (0); Absent (1),2,,The presence of a supraorbital sulcus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+99,Frontal sinus,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Present (1),2,,The presence of frontal sinus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+98,Supratrigonal depression,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Present (1),2,,The presence of very small depressions on the medial edges of the posterior part of temporal lines.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+97,Frontal trigone,Frontal,CR,D,UM,,,UBERON:0000209,Present (0); Absent (1),2,,The presence of a frontal trigone.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+96,Frontotemporale tubercle,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Present (1),2,,The presence of a tubercle at the fronto-temporal junction.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+95,Lateral postorbital depression,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Present (1),2,,The presence of postorbital depression.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+94,Metopic keel,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Present (1),2,,The presence of a metopic keel.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+93,Microdepression of glabella,Frontal,CR,D,UM,,,UBERON:0000209,"Absent (0);
+Present (1)",2,,"The presence of a small glabellary depression, associated with large glabellar projection.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+92,Supraglabellar tubercle,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Present (1),2,,The presence of a supraglabellar tubercle at the junction of postorbital sulcus and the frontal squama.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+91,Glabellar region forms as prominent block,Frontal,CR,D,UM,,,UBERON:0000209,Not a block (0); Block (1),2,,Does the glabellar region form a prominent block.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+90,Glabellar development,Frontal,CR,D,UM,,,UBERON:0000209,Weak (0); Prominent (1),2,,The development of the glabella.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+89,Glabellar depression,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Present (1),2,,The presence of a depression at the glabella.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+88,Frontal eminence,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Present (1),2,,The presence of a frontal eminence.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+87,Frontal contour in norma verticalis,Frontal,CR,D,UM,,,UBERON:0000209,Linear (0); Convex (1),2,,The contour of the frontal bone in superior view.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+86,Coronal reinforcement,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Present at upper part of squama (1); Present and continues laterally (2),3,,The thickness of the frontal at and along the coronal suture.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+85,Precoronal depression,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Precoronal plane present (1); Precoronal depression present (2),3,,The presence of a precoronal depression.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+84,Bregmatic protuberance,Frontal,CR,D,UM,,,UBERON:0000209,Absent (0); Present (1),2,,The presence of a brebmatic protuberance.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+83,Facial prognathism,Face,CF,C,OM,BOTH,D,UBERON:0001456,Prognathic (0); Mesognathic (1); Orthognathic (2),3,,"The proportion of the palate anterior to sellion. (Index > 57= prognathic, 30<Index<57 = mesognathic, Index <30 = orthognathic).","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+82,Lateral anterior facial contour,Face,CF,D,UM,,,UBERON:0001456,Bipartite (0); Straight (1),2,,The facial contour in lateral view.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+81,Outline of superior facial mask,Face,CF,D,UM,,,UBERON:0001456,Tapered (0); Squared (1),2,,The bi-maxillary tubercle width relative to bi-frontomalare-temporale width.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+80,Upper facial breadth,Face,CF,D,OM,,,UBERON:0001456,Narrow (0); Intermediate (1); Broad (2); Extremely broad (3),4,,The index of bi-frontomalare temporale divided by orbital height.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+79,Sagittal keel,Parietal,CR,D,UM,BOTH,D,UBERON:0000210,Absent (0); Present (1),2,,The presence of a sagittal keel.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+78,Sagittal crest,Parietal,CR,D,UM,BOTH,D,UBERON:0000210,Present (0); Absent (1),2,,The presence of a sagittal crest.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+77,Parietal wall verticality,Parietal,CR,D,UM,,,UBERON:0000210,Present (0); Absent (1),2,,The superior convergence of lateral parietal walls in posterior view.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+76,Posterior calvarial contour,Vault,CR,D,UM,,,UBERON:0004339,Aligned with circle (0); Deviates from circle (1),2,,The curvature of the posterior portion of the cranial vault along the midsagittal cross-section.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+75,Anterior calvarial contour in profile,Vault,CR,D,UM,,,UBERON:0004339,Deviates from circle (0); Aligned with circle (1),2,,Anterior calvarial contour in profile,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+74,Cranial contour in norma occipitalis,Vault,CR,D,UM,,,UBERON:0004339,Low and broad (0); en bombe (1); en maison (2),3,,The cranial contour in norma occipitalis.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+73,Maximum cranial breadth,Vault,CR,D,OM,,,UBERON:0004339,Close to cranial base (0); Cranial base biparietal similar (1); At biparietal (2),3,,The location where maximum cranial breadth is measured.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+72,Height of calvaria relative to orbits,Vault,CR,D,OM,,,UBERON:0004339,Low (0); Moderate (1); High (2),3,,The portion of the calvarial height above the orbit expressed as a percentage of the total calvarial height.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+71,Cranial vault index,Vault,CR,C,UM,BOTH,D,UBERON:0004339,Long low cranium (0); Short high cranium (1),2,,The index calculated as the cranial height divided by cranial length. (Low and Long<0.62. Short and high>0.62).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Berger 2010"
+70,Calvarial height to breadth,Vault,CR,C,OM,,,UBERON:0004339,Low (0); Very low (1); High (2),3,,"The ratio of the calvarial height on the coronal plane of porion to the minimum breadth of cranial base, or the distance between the porial saddles.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+69,Cranial vault thickness,Vault,CR,D,OM,,,UBERON:0004339,Thin (0); Intermediate (1); Thick (2),3,,The thickness of the cranial vault measured at parietal eminence.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+68,Sulcus obliqus,Dentition,DEN,D,Unordered,,,UBERON:0003672,"Weak to
+moderate (0);
+Strong (1)",3,,"The development of oblique
+sulcus.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+67,Canine sexual dimorphism,Canine,DEN,D,UM,,,UBERON:0018583,Hyper dimorphic (0); Strongly dimorphic (1); Moderately dimorphic (2); Monomorphic; small canines (3); Monomorphic; large canines (4),4,,Sexual dimorphism in canine size.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+66,I1 lingual crenulations,Incisor,DEN,D,Unordered,,,UBERON:0001098,"Absent (0);
+Marginal (1);
+Whole surface
+(2)",3,,"The extent of enamel
+crenulations on the lingual
+surface of maxillary I1.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+65,Ethmo-sphenoid contact,Basicranium,CR,D,OM,,,UBERON:0002517,Usually absent (0); Variable (1); Usually present (2); Present (3),4,,The frequency of contact between ethmoid and sphenoid bones.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+64,Mandibular corpus depth along tooth row,Mandible,DEN,D,OM,,,UBERON:0001684,Shallow mesially (0); Constant (1); Deepens mesially (2),3,,The height of mandibular corpus along tooth row.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+63,Condylar canal,Occipital,CR,D,UM,,,UBERON:0001676,Absent or infrequent (0); Frequently present (1),2,,The presence of condylar canal on the skull base.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+62,Crista obliqua of dp4,Premolar,DEN,D,UM,,,UBERON:0007120,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+61,"Protocone of dp3, in occlusal view",Premolar,DEN,D,UM,,,UBERON:0007120,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+60,Distal trigonid crest on dp4,Premolar,DEN,D,UM,,,UBERON:0007120,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+59,Talonid basin of dp3,Premolar,DEN,D,UM,,,UBERON:0007120,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+58,Metaconid of dp3,Premolar,DEN,D,OM,,,UBERON:0007120,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+57,Molar cingulum,Molar,DEN,D,Unordered,,,UBERON:0003655,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+56,Basal area of paracone of P3,Premolar,DEN,D,,,,UBERON:0007120,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+55,Basal keel of lower canine,Canine,DEN,D,OM,,,UBERON:0018583,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+54,I2 similar in shape to I1,Incisor,DEN,D,UM,,,UBERON:0001098,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+53,Petrous apex ossified beyond spheno-occipital synchondrosis,Occipital,CR,D,UM,,,UBERON:0001676,Not ossified (0); Ossified with projection (1),2,,The degree of ossification of the petrous apex.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+52,Patency of premaxillary suture in adults from frontal view,Maxilla,CF,D,UM,,,UBERON:0002397,Patent (0); Obliterated (1); Trace (2),3,,The presence of premaxillary suture in adults.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+51,Position of zygomatic foramina,Zygomatic,CF,D,UM,,,UBERON:0001683,At or below plane of orbital rim (0); Above plane of orbital rim (1),2,,The position of the zytomatic foramina relative to the plane of the orbital rim.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+50,Supraorbital contour,Orbit,CF,D,UM,,,UBERON:0001697,Less arched (0); Arched (1),2,,The contour of the supraorbital region.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+49,Supraorbital expression,Orbit,CR,D,UM,TAX,D,UBERON:0001697,Absent (0); Present (1),2,,Prominence of brow ridge,Dart 1925
+48,Glabellar prominence relative to sella,,CR,D,,,,UBERON:0001683,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+47,Position of infraorbital foramen relative to orbit,Orbit,CR,D,UM,,,UBERON:0001697,Foramen beneath middle third of orbital breadth (0); Foramen beneath medial third of orbital breadth (1),2,,The position of the infraorbital foramen relative to the zygomaxillary suture.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+46,Presence/absence of frontal sinus,Frontal,CR,D,UM,,,UBERON:0000209,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+45,Area of inner ear,Temporal,CR,C,UM,,,UBERON:0001678,Low (0); Higher (1),2,,The area of inner ear. (Low<50mm sq; Higher>50 mm sq),"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+44,Axis of ear bones,Temporal,CR,D,UM,,,UBERON:0001678,Right angle or more (0); Acute angle (1),2,,The angle of the axis of ear bones.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+43,Distinctiveness of angular process of mandible,Mandible,CR,D,UM,,,UBERON:0001684,Distinct with posterior projection (0); Not distinct (1),2,,The development of the angular process.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+42,Orientation and length of the post-incisive planum,Mandible,CR,D,UM,,,UBERON:0001684,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+41,Depth of subarcuate fossa,Temporal,CR,D,OM,,,UBERON:0001678,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+40,Extensive mesial groove on upper canine,Canine,DEN,D,UM,,,UBERON:0018583,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+39,Height of articular eminence above occlusal plane,,DEN,D,,,,,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+38,Size of Longus capitis insertion,Occipital,CR,D,UM,,,UBERON:0001676,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+37,Configuration of the superior orbital fissure,Orbit,CR,D,UM,,,UBERON:0001697,Widely separated (0); Narrow separation (1),2,,The width of the dental arcade.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+36,Separation of mandibular tooth rows,Mandible,DEN,D,UM,,,UBERON:0001684,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+35,External auditory meatus size,Temporal,CR,D,UM,,,UBERON:0001678,Small (0); Large (1),2,,The size of external auditory meatus.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+34,Parietomastoid angle,Parietal,DEN,D,Unordered,,,UBERON:0000210,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+33,Parietal tuber,Parietal,CR,D,UM,,,UBERON:0000210,,2,,The presence of a parietal tuber or eminence.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+32,Orientation of mandibular premolar row (dental arcade shape),Mandible,DEN,D,OM,,,UBERON:0001684,U shaped (0); Parabolic (1),2,,The orientation of the dental arcade measured as the ratio between the internal bialveolar margin distances at mandibular canine and M2 positions.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+31,Mesiobuccal protrusion of P3 crown base,Premolar,DEN,D,OM,,,UBERON:0007120,Strong (0); Moderate (1); Weak or absent (2),3,,The degree of overall asymmetry of the crown of maxillary and mandibular P3.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+30,Frequency of well developed P3,Premolar,DEN,D,Ordered,,,UBERON:0007120,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+29,Separation of molar and premolar cusp apices,Mandible,DEN,D,,,,UBERON:0001684,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+28,Distal marginal ridge of dM2,Molar,DEN,D,UM,,,UBERON:0003655,Low (0); High (1),2,,The development of the distal marginal ridge of deciduous second molar.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+27,dM1 mesial crown profile,Molar,DEN,D,UM,,,UBERON:0003655,"MMR absent, protoconid anterior, fovea open (0); MMR slight, protoconid anterior, fovea open (1); MMR thick, protoconid even with metaconid, fovea closed (2)",3,,"This character comprises several inter-related traits. These are: the position of the protoconid relative to the metaconid, the disposition of the mesial marginal ridge, and the structure of the fovea anterior.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+26,Molar crown area,Molar,DEN,D,OM,,,UBERON:0003655,,2,,,"Traits from Strait, 1997;2004"
+25,Premolar crown area,Premolar,DEN,D,OM,,,UBERON:0007120,,2,,,"Traits from Strait, 1997;2004"
+24,Incisal reduction,Incisor,DEN,D,OM,BOTH,D,UBERON:0001098,Not reduced (0); Moderate (1); Reduced (2),3,,The summed mediodistal means of the I1 and I2.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+23,Mandibular deciduous canine shape,Mandible,DEN,D,UM,,,UBERON:0001684,"Apex central, mesial convexity low (0); Apex mesial, mesial convexity high (1)",2,,"The mesiodistal disposition of the apex, the height of mesial crown convexity and the height of the mesial end of the lingual cingulum.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+22,Hollowing above and behind mental foramen,Mandible,CR,D,UM,,,UBERON:0001684,Present (0); Absent (1),2,,The presence of a hollowing contour of the lateral face of the mandibular corpus above and behind the mental foramen.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+21,Mandibular cross-sectional area at M1,Mandible,DEN,C,UM,,,UBERON:0001684,Small (0); Large (1),2,,The geometric mean of the area of the corpus at M1. The area is caculated as an ellipse and the square root of area was then used to assess the character. (Small<25.5mm sq; Large>25.5mm sq).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+20,Origin of digastric muscle,,CR,D,,,,,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+19,Petrous orientation,Temporal,CR,C,OM,,,UBERON:0001678,Sagittal (0); Intermediate (1); Coronal (2),3,,The orientation of the petrous. The angle is measured relative to the bitympanic line. (Coronal<50 degrees; Intermediate=50-60; Sagittal>60).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+18,Supraglenoid gutter width,Temporal,CR,C,UM,,,UBERON:0001678,Narrow (0); Wide (1),2,,The maximum distance from the temporal squame at the anterior end of the root of the zygomatic process to the most lateral point at that location. (Wide>25mm; Narrow<25).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+17,Facial hafting,Face,CF,D,UM,,,UBERON:0001456,Low (0); High (1),2,,"The position of the face relative to the neurocranium, assessed by comparing the position of the supraorbital relative to the bregma.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+16,Pneumatization of temporal squama,Temporal,CR,D,UM,,,UBERON:0001678,Extensive (0); Reduced (1),2,,The extent of the pneumatic tracts relative to the squamosal suture. Pneumatization extends beyond squamosal suture leading to a thickening of the squamous temporal (squamous antrum) = extensive. Absence of antrum = not extensive,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+15,Postorbital constriction,Parietal,CR,C,OM,BOTH,D,UBERON:0000210,Marked (0); Moderate (1); Slight (2),2,,The index of minimum frontal breadth to superior facial breadth (bi-frontomalaretemporale). (Marked constriction<0.65; Moderate constriction=0.65-0.77; Slight constriction>0.77).,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+14,Parietal overlap of occipital at asterion,Parietal,CR,D,UM,,,UBERON:0000210,Absent (0); Present (1),2,,"The presence of an overlap of temporal, parietal and occipital bones at asterion.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+13,Asterionic notch,Vault,CR,D,,,,UBERON:0004339,Absent (0); Present (1),2,,The presence of an asterionic notch.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+12,Anteromedial incursion of the superior temporal lines,Temporal,CR,D,OM,BOTH,D,UBERON:0001678,Weak (0); Moderate (1); Strong (2),3,,The course of the superior temporal line bewteen frontomalaretemporale and the point of maximum inflection on the line as it turns from being medially directed to posteriorly directed.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015, Berger et al. 2010"
+11,O-M sinus present in high frequency,Maxilla,CF,D,,,,UBERON:0002397,,2,,,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+10,Cerebellar morphology,Brain,CR,D,UM,,,UBERON:0000955,Lateral flare with posterior protrusion (0); Tucked (1),2,,The position of cerebellum relative to the cerebrum.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+9,Cranial capacity,Brain,CR,C,OM,BOTH,D,UBERON:0000955,Small (0); Intermediate (1); Medium (2); Large (3); Very large (4),4,,Cranial capacity in cubic centimeters. (Small<500; Intermediate=500-680; Medium=750-875; Large=900-1200; Very large>1300),"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Berger 2010"
+8,Masseteric position relative to sellion,Mandible,CR,D,UM,,,UBERON:0001684,Anterior (0); Posterior (1),2,,The distance from the articular eminence to the zygomatic tubercle expressed as a percentage of the horizontal distance between the articular eminence and sellion.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+7,Anterior projection of zygomatic bone relative to piriform aperture (dishing),Zygomatic,CF,D,OM,,,UBERON:0001683,Posterior (0); Intermediate (1); Anterior (2),3,,The position of the infraorbital plate of the zygoma relative to the piriform aperture.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+6,Nasal cavity entrance,Nasal,CF,D,UM,,,UBERON:0001681,Stepped (0); Smooth (1),2,,The contour of the nasal cavity entrance.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+5,Nasoalveolar clivus contour in coronal plane,Maxilla,CF,D,OM,,,UBERON:0002397,Convex (0); Straight (1); Concave (2),3,,The contour of nasoalveolar clivus in coronal plane.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+4,Anterior pillars,Maxilla,CF,D,UM,,,UBERON:0002397,Absent (0); Present (1),2,,The presence of anterior pillars.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015; Asfaw et al. 1999"
+3,Infraorbital foramen location,Orbit,CR,C,UM,,,UBERON:0001697,High (0); Low (1),2,,"The ratio of the distances between orbitale and the foramen, and orbitale and the root of the zygoma.","Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+2,Inferior orbital margin rounded laterally,Orbit,CR,D,UM,,,UBERON:0001697,No (0); Yes (1),2,,The morphology of inferior margin of the orbit as being either rounded laterally or not rounded.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"
+1,Projection of nasal bones above frontomaxillary suture,Frontal,CR,D,UM,,,UBERON:0000209,Tapered (0); Expanded (1); Not projected (2),3,,The projection of nasal bones above frontomaxillary suture.,"Traits from Strait, 1997;2004 & Dembo, 2015. Descriptions from Dembo, 2015"

@@ -28,23 +28,22 @@ import pandas as pd
 from IPython.display import Markdown
 from scipy import stats
 
-# Find the project folder whether this runs from final_project/ (quarto render)
-# or from a parent folder (running cells in an editor such as Positron).
+# Find my project folder
 here = Path.cwd()
 PROJECT = next(
     p
-    for p in [here, here / "final_project", *here.parents]  # parent
+    for p in [here, here / "final_project", *here.parents]  # parent folder
     if (p / "python" / "homchar_analysis.py").exists()
 )
 sys.path.insert(0, str(PROJECT / "python"))
 import homchar_analysis as h
 
-engine = h.get_engine()  # reads DSN from config.py
+engine = h.get_engine()  # read DSN from config.py
 summary = h.character_summary(engine)
 
-# Colors taken from the slide deck (hex codes):
+# Colors hex codes from slide deck for figures:
 #   #323C3C  slide header band        #4D5424  code panels, junction-table header
-#   #9AA749  section labels (eyebrow) #F6C88B  code keywords
+#   #9AA749  section labels           #F6C88B  code keywords
 #   #8C8A85  grey for missing values  #EEF2EE  slide background   #14213D  body text
 REGION_COLORS = {
     "Cranial": "#4D5424",
@@ -54,8 +53,7 @@ REGION_COLORS = {
     "Unassigned": "#8C8A85",
 }
 REGION_ORDER = ["Cranial", "Craniofacial", "Dental", "Postcranial", "Unassigned"]
-# Light fills (amber, olive) are faint on the slide background, so every bar
-# drawn in one of them gets a thin slate outline; other bars get none.
+
 EDGE = {"#F6C88B": "#323C3C", "#9AA749": "#323C3C"}
 
 
@@ -83,8 +81,8 @@ plt.rcParams.update(
     }
 )
 
-# Every figure is also saved as a PNG in "analysis figures/", named
-# after its chunk label (e.g. fig-type.png), so it can go on the slides.
+# Every figure is also saved as a PNG in "analysis figures/" for slides.
+# Attempted to try and make slides with Quarto (did work well lol)
 FIG_DIR = PROJECT / "analysis figures"
 FIG_DIR.mkdir(exist_ok=True)
 
@@ -98,30 +96,12 @@ def md_table(df):
     return Markdown(df.to_markdown(index=False))
 ```
 
-# Project overview
+# Project Overview
 
-**Question.** Phylogenetic and taxonomic studies of Plio-Pleistocene hominins
-reuse a shared pool of morphological characters, but the same feature is often
-defined more than once, under different names and with different state
-codings. This project asks: *how are the characters in my working database
-distributed across the skeleton, which of them are actually used, and where
-are the synonyms and duplicates?* Answering this is the first step toward a
-single, de-duplicated character repository for my dissertation research on
-hominin species delimitation.
+**Questions.** Taxonomic and phylogenetic studies of Plio-Pleistocene hominins reuse a shared pool of morphological characters, but the same feature is often defined more than once, under different names or has different state codes. This project asks: *(1) How are the characters in my working database distributed across the skeleton, (2) Which characters are actually used, and (3) Where are the synonyms and duplicates?* 
 
 **Data.** The data are an export of *hominindex*, my working PostgreSQL
-database of hominin morphological characters (it was called
-*hominincharacters* until I rebuilt it as the database behind the HominIndex
-web app). Cranial,
-craniofacial and dental characters were compiled from published cladistic
-analyses [@strait1997; @straitgrine2004; @dembo2015], with further characters
-from @asfaw1999, @berger2010 and other sources, and a block of postcranial
-characters from Wood & Brummel (2023). For each character the database records
-its skeletal element and anatomical region, character type (discrete or
-continuous), whether multistate characters are ordered, its use designation
-(phylogenetic, taxonomic or both), whether it is diagnostic, its UBERON
-anatomy ID, a definition, its states, and the publications that define,
-describe or use it.
+database of hominin morphological characters. Cranial, craniofacial and dental characters were compiled from published cladistic analyses [@strait1997; @straitgrine2004; @dembo2015], with further characters from @asfaw1999, @berger2010 and other fossil description sources. Postcranial characters were taken from @WoodBrummel2023. For each character, the database records its skeletal element, anatomical region, character type (discrete or continuous), whether multistate characters are ordered, its use designation (phylogenetic, taxonomic or both), whether it is diagnostic, its UBERON ID, a definition, its states, and the publications that define, describe or use it.
 
 ```{python}
 #| label: overview-numbers
@@ -141,8 +121,7 @@ n_links = int(
 n_elements_exported = int(
     pd.read_sql("SELECT COUNT(*) AS n FROM skeletal_elements", engine).n[0]
 )
-# Fossil specimens are in the HominIndex export but not in the project
-# database, so count them straight from the CSV.
+# Fossil specimens are in the HominIndex export but not in the project database, so count them straight from the CSV. Not sure how to use them yet but have somewhere to save them!
 n_fossils = len(pd.read_csv(PROJECT / "data" / "hominindex" / "hominindex_fossil.csv"))
 ```
 
@@ -152,34 +131,10 @@ elements in `{python} n_regions` anatomical regions, linked to
 `{python} n_pubs` publications through `{python} n_links`
 character–publication records.
 
-## The HominIndex web app
 
-The same database also runs *HominIndex*, a web app I built to browse the
-characters. Its home page (@fig-app-home) lets you search by character,
-specimen, skeletal element or author, and shows the totals and the spread of
-characters across anatomical regions. The other pages (@fig-app-pages) list
-every character with filters, show each character's states and sources, and
-group characters by skeletal element.
+# A Shell Script I wrote: Exporting the Database
 
-![The HominIndex home page.](images/hominindex-home.png){#fig-app-home fig-alt="HominIndex home page with a search box, a bar of characters by anatomical region, and totals for characters, character states, skeletal elements, publications and fossil specimens."}
-
-::: {#fig-app-pages layout="[[1], [1, 1]]"}
-
-![Characters: every character, filterable by name, region, type, skeletal element or publication.](images/hominindex-characters.png){#fig-app-list fig-alt="Characters page with filters for name, region, type, skeletal element and publication, above a table of characters."}
-
-![A character page: its states, the publications that define, describe or use it, and its region, element, type and UBERON ID.](images/hominindex-character-page.png){#fig-app-char fig-alt="Page for the character Absence of cusp 5 in mandibular M1 and/or M2, with its two states, three sources and details."}
-
-![A skeletal element page: every character scored on the molar.](images/hominindex-molar.png){#fig-app-molar fig-alt="Page for the skeletal element Molar listing its 37 characters with region, type, states and sources."}
-
-Pages of the HominIndex web app.
-:::
-
-# A shell script: exporting the database {#sec-shell}
-
-The script `scripts/export_db.sh` pulls the data out of my working PostgreSQL
-database and saves each of its tables as a CSV in `data/hominindex/`. It
-only reads the database, so my working copy is never changed. It takes one
-argument, the name of the database to export:
+The script `scripts/export_db.sh` pulls the data out of my working PostgreSQL database and saves each of its tables as a CSV in `data/hominindex/`. It only reads the database, so my working copy stays the same. It takes one argument, the name of the database to export:
 
 ```bash
 # from the project folder
@@ -187,41 +142,69 @@ bash scripts/export_db.sh hominindex
 ```
 
 ```{.bash filename="scripts/export_db.sh"}
-{{< include scripts/export_db.sh >}}
+#!/usr/bin/env bash
+# export_db.sh
+# Save every HominIndex table in my PostgreSQL database as a CSV.
+# The database is only read, never changed.
+# Usage: ./scripts/export_db.sh <database>
+# Run it from the final_project folder.
+
+# Section 1: check the argument and the connection
+if [ $# -ne 1 ]; then
+    echo "Usage: $0 <database>"
+    exit 1
+fi
+if ! psql -d "$1" -q -c "SELECT 1" > /dev/null; then
+    echo "Error: cannot connect to database $1"
+    exit 1
+fi
+
+# Section 2: settings
+DATABASE="$1"
+EXPORT_DIR="data/hominindex"
+LOG_FILE="logs/export.log"
+mkdir -p "$EXPORT_DIR" logs
+
+# Section 3: clear the log and list the app's tables
+> "$LOG_FILE"
+echo "Exporting tables from: $DATABASE" |
+    tee -a "$LOG_FILE"
+TABLES=$(psql -d "$DATABASE" -At -c "SELECT tablename
+    FROM pg_tables WHERE schemaname = 'public'
+    AND tablename LIKE 'hominindex\_%' ORDER BY tablename")
+
+# Section 4: copy each table out to a CSV (via a .tmp file, so a failed copy keeps the old CSV)
+for TABLE in $TABLES; do
+    FILE="$EXPORT_DIR/$TABLE.csv"
+    if psql -d "$DATABASE" -q 2> /dev/null \
+            -c "\copy $TABLE TO '$FILE.tmp' CSV HEADER"; then
+        mv "$FILE.tmp" "$FILE"
+        # Section 5: report the row count
+        ROWS=$(psql -d "$DATABASE" -At \
+               -c "SELECT COUNT(*) FROM $TABLE")
+        echo "  $TABLE: $ROWS rows" | tee -a "$LOG_FILE"
+    else
+        rm -f "$FILE.tmp"
+        echo "  $TABLE: export failed, old CSV kept" |
+            tee -a "$LOG_FILE"
+    fi
+done
+
+echo "Done. CSVs are in $EXPORT_DIR"
 ```
 
 What each section does, and why it is automated:
 
-1. **Check the argument and the connection.** If the script is not given
-   exactly one database name, or cannot connect to that database, it prints
-   a message and stops before anything is written. Because the database name
-   is an argument, the script holds no password or connection string.
-2. **Settings.** The database name, the export folder and the log file are
-   stored in variables at the top, so they are easy to change. `mkdir -p`
-   creates the folders if they are missing.
-3. **Clear the log and list the tables.** `> "$LOG_FILE"` empties the log
-   from the previous run. The script then asks PostgreSQL for every table
-   whose name starts with `hominindex_`. These are the web app's own tables;
-   the tables Django adds for logins and sessions are skipped. Because the
-   list comes from the database, a table added to the app later is exported
-   without changing the script.
-4. **Copy each table out to a CSV.** A `for` loop goes through the list of
-   tables, and `\copy ... TO ... CSV HEADER` writes each one with a header
-   row. It writes to a temporary `.tmp` file first and only renames it to
-   `data/hominindex/<table>.csv` (`mv`) if the copy worked. If a copy fails,
-   the `.tmp` file is removed, the previous CSV is kept, and the failure is
-   logged instead of stopping the script. I added this after an earlier
-   version, run on the wrong database, replaced my CSVs with empty files.
-5. **Report the row count.** For each table the script asks the database
-   for its number of rows (`SELECT COUNT(*)`), and `echo` with `tee -a`
-   prints the count and appends it to the log. The count comes from the
-   database rather than from counting lines in the file, because some
-   character definitions contain line breaks.
+1. **Check the argument and the connection.** If the script is not given exactly one database name, or cannot connect to that database, it prints an error message and stops before anything is written. The script holds no password or connection string, because the database name is an argument.
 
-Running it on my working database prints the following. The same lines are
-saved in `logs/export.log`, and the report reads them from there. Several
-tables are still empty: the app has places for fossil and taxon codings,
-character relations and duplicate decisions that I have not filled in yet.
+2. **Settings.** The database name, the export folder and the log file are stored in variables at the top, so they are easy to change. `mkdir -p` creates the folders if they are missing.
+
+3. **Clear the log and list the tables.** `> "$LOG_FILE"` empties the log
+from the previous run, and its first new line records which database is being exported. The script asks PostgreSQL for every table whose name starts with `hominindex_`.
+
+4. **Copy each table out to a CSV.** A `for` loop goes through the list of tables, and `\copy x TO x CSV HEADER` writes each one with a header row. It writes to a temporary `.tmp` file first and only renames it to `data/hominindex/<table>.csv` (`mv`) if the copy worked. `2> /dev/null` hides psql's own error message so the log stays readable. If a copy fails, the `.tmp` file is removed, the previous CSV is kept, and the failure is logged instead of stopping the script. I added this after an earlier version, run on the wrong database, replaced my CSVs with empty files. I forgot I made a final_project PostreSQL and was calling that at first rather than my dissertation actual database.
+
+5. **Report the row count.** For each table the script asks the database for its number of rows (`SELECT COUNT(*)`), and `echo` with `tee -a` prints the count and appends it to the log. The count comes from the database rather than from counting lines in the file, because some character definitions contain line breaks.
 
 ```{python}
 #| label: export-log
@@ -245,43 +228,15 @@ $ bash scripts/export_db.sh hominindx
 psql: error: connection to server ... FATAL:  database "hominindx" does not exist
 Error: cannot connect to database hominindx
 ```
+**Why Did I Automate This Step?** The project uses six of these tables, which hold `{python} n_chars` characters, `{python} n_states` character states, `{python} n_elements_exported` skeletal elements, `{python} n_pubs` publications and `{python} n_links` character–publication links, the same numbers the project database holds after loading. Exporting by hand in the database Admin took several steps per table and was easy to get out of sync with multiple exports so this script makes the export repeatable.
 
-The first line is psql's own message (the socket path is shortened here);
-the second is the script's.
 
-The project uses six of these tables, which hold `{python} n_chars`
-characters, `{python} n_states` character states, `{python} n_elements_exported`
-skeletal elements, `{python} n_pubs` publications and `{python} n_links`
-character–publication links, the same numbers the project database holds
-after loading. Exporting by hand
-in pgAdmin took several steps per table and was easy to get out of sync;
-the script makes the export repeatable.
+# Database Design
 
-The export is the first step of the pipeline. The second script,
-`scripts/load_data.sh`, loads these CSVs into the project database
-(`homchar_final`): it creates the tables in `sql/schema.sql`, trims stray
-spaces, takes each character's skeletal element from the app's element
-links, builds citations from authors and year, translates the source codes
-(for example `CR` → Cranial) and copies any synonym links. The last step
-is rendering this report, which runs the analysis in Python and writes the
-CSV reports in @sec-reports. The whole pipeline is three commands:
-
-```bash
-bash scripts/export_db.sh hominindex     # 1. export the working database
-bash scripts/load_data.sh homchar_final  # 2. load the project database
-quarto render final_report.qmd           # 3. analyse and write the report
-```
-
-# Database design {#sec-design}
-
-The week 9 version of this database had three tables: `sources`,
+My week09 version of this database had three tables: `sources`,
 `characters` and `character_states`. A whole source cell
 (`"Strait et al. 1997, Strait & Grine 2004, Dembo et al., 2015"`) was stored
-as one "source", and the skeletal element was not stored at all. The project
-database has five tables and keeps the IDs from my working database, so every
-row can be traced back to the original (@fig-erd). It is a focused copy of
-the HominIndex tables that hold characters: the app also has tables for
-fossils, taxa and their codings, which this project does not analyse.
+as one "source". The project database has five tables and keeps the IDs from my working database, so every row can be traced back to the original (@fig-erd). 
 
 ```{mermaid}
 %%| label: fig-erd
@@ -338,39 +293,22 @@ The full `CREATE TABLE` statements are in `sql/schema.sql`:
 {{< include sql/schema.sql >}}
 ```
 
-**Design choices.**
+**Design Choices.**
 
 * **`character_publications` with a `role`.** One character appears in many
-  publications, and one publication covers many characters. That is a
-  many-to-many relationship, so it needs a junction table. The role records
-  *how* the publication relates to the character: `CHAR` (defined or scored
-  in its matrix), `DESC` (supplies the description) or `USE` (uses it, for
-  example in a diagnosis). The primary key is all three columns, because one
-  paper can both define and describe the same character.
-* **`skeletal_elements`.** Elements are a controlled vocabulary with their
-  region and UBERON ID. Each name is stored once, so spelling variants
-  (`Metatarsals` vs `Metatarsal`) are caught at load time and characters can
-  be counted by element.
-* **`character_states`.** States depend on a character, so they live in
-  their own table with `UNIQUE (character_id, state_code)`, and deleting a
-  character deletes its states (`ON DELETE CASCADE`). State codes are stored
-  as text so that unusual codes in the source (such as `5-`) are kept and
-  flagged, not silently changed.
-* **`synonym_of`.** Synonymy is a relationship between two characters, so it
-  is a self-referencing foreign key, not a free-text note. A `CHECK` stops a
-  character being marked as a synonym of itself.
-* **No merging on load.** Each source row stays its own character. Merging
-  on load would hide exactly the duplicates this project is trying to find.
-* **`CHECK` constraints** hold the controlled vocabularies (`character_type`,
-  `anatomical_region`, `designation`, `role`), and enforce that only
-  multistate characters can be ordered.
+publications, and one publication records or describes many characters. That is a many-to-many relationship, so it needs a junction table. The role records
+*how* the publication relates to the character: `CHAR` (defined or scored
+in a matrix), `DESC` (supplies the description) or `USE` (uses it, for example in a diagnosis). The primary key is all three columns, because one paper can both define and describe the same character.
 
-# Importing data into Python
+* **`skeletal_elements`.** Elements are a controlled vocabulary with their region and UBERON ID. Each name is stored once, so spelling variants (`Metatarsals` vs `Metatarsal`) are caught at load time and characters can be counted by element.
 
-The connection strings are kept in `config.py`, which is listed in
-`.gitignore`. `get_engine()` in `python/homchar_analysis.py` reads `DSN` and
-builds a SQLAlchemy engine. The query below joins all five tables to give one
-row per character–publication–role record:
+* **`character_states`.** States depend on a character, so they live in their own table with `UNIQUE (character_id, state_code)`, and deleting a character deletes its states (`ON DELETE CASCADE`). State codes are stored as text so that specific codes in the source are kept and flagged, not changed.
+
+* **`synonym_of`.** Synonymy is a relationship between two characters, so it is a foreign key. A `CHECK` stops a character being marked as a synonym of itself.
+
+* **`CHECK` constraints** hold the controlled vocabularies (`character_type`, `anatomical_region`, `designation`, `role`).
+
+# Importing Data into Python
 
 ```{python}
 #| label: import-data
@@ -411,7 +349,7 @@ to one row per character.
 
 # Analysis
 
-## Character types and anatomical regions
+## Character Types and Anatomical Regions
 
 ```{python}
 #| label: type-region-data
@@ -470,16 +408,7 @@ def pct(n):
     return f"{100 * n / n_chars:.1f}"
 ```
 
-Of the `{python} n_chars` characters, `{python} n_disc`
-(`{python} pct(n_disc)`%) are discrete: `{python} n_disc_qual`
-(`{python} pct(n_disc_qual)`%) are discrete qualitative and
-`{python} n_disc_quant` (`{python} pct(n_disc_quant)`%) are discrete
-quantitative. Another `{python} n_cont`
-(`{python} pct(n_cont)`%) are continuous, and `{python} n_unsc`
-(`{python} pct(n_unsc)`%) have no character type recorded yet
-(@fig-type). By region (@fig-region), cranial and postcranial characters
-make up most of the list; `{python} region_missing_txt` no
-region recorded on the character itself.
+Of the `{python} n_chars` characters, `{python} n_disc` (`{python} pct(n_disc)`%) are discrete: `{python} n_disc_qual` (`{python} pct(n_disc_qual)`%) are discrete qualitative and `{python} n_disc_quant` (`{python} pct(n_disc_quant)`%) are discrete quantitative. Another `{python} n_cont` (`{python} pct(n_cont)`%) are continuous, and `{python} n_unsc` (`{python} pct(n_unsc)`%) have no character type recorded yet (@fig-type). By region (@fig-region), cranial and postcranial characters make up most of the list; `{python} region_missing_txt` no region recorded on the character itself.
 
 ```{python}
 #| label: fig-type
@@ -602,11 +531,11 @@ save_fig("fig-region")
 plt.show()
 ```
 
-## Characters by anatomical region and skeletal element
+## Characters by Anatomical Region and Skeletal Element
 
 ```{python}
 #| label: tbl-region
-#| tbl-cap: "Number of characters in each anatomical region, by character type. *Type not recorded* = no discrete/continuous code in the source; *Without states* = no states defined."
+#| tbl-cap: "Number of characters in each anatomical region, by character type."
 region = h.counts_by_region(engine)
 region_tbl = region.rename(
     columns={
@@ -643,13 +572,7 @@ top3 = ", ".join(f"{name} ({n})" for name, n in el_counts.head(3).items())
 n_unassigned = int((summary.skeletal_element == "Unassigned").sum())
 ```
 
-**`{python} top_region`** characters are the largest group
-(`{python} top_region_n` of `{python} n_chars`, `{python} top_region_pct`%;
-@tbl-region), followed by `{python} n_post` postcranial characters. For
-`{python} n_post_type_missing` postcranial characters the character type
-(discrete or continuous) has not yet been recorded. By element
-(@fig-element), the most character-rich elements are `{python} top3`, and
-`{python} n_unassigned` characters have no element assigned.
+**`{python} top_region`** characters are the largest group (`{python} top_region_n` of `{python} n_chars`, `{python} top_region_pct`%; @tbl-region), followed by `{python} n_post` postcranial characters. For `{python} n_post_type_missing` postcranial characters the character type (discrete or continuous) has not yet been recorded. By element (@fig-element), the most character-rich elements are `{python} top3`, and `{python} n_unassigned` characters have no element assigned.
 
 ```{python}
 #| label: fig-element
@@ -699,20 +622,19 @@ save_fig("fig-element")
 plt.show()
 ```
 
-## Which characters are actually used?
+## Which Characters Are Actually Used?
 
 Each character is given one usage status:
 
 * **Shared:** has states, and two or more publications define or use it.
 * **Single source:** has states, and only one publication defines or uses it.
-* **Not operationalized:** no states are recorded, so the character cannot
-  be scored as written.
+* **Not operationalized:** no states are recorded, so the character cannot be scored as written.
 * **No publication:** not linked to any publication.
 * **Synonym:** confirmed as a junior synonym of another character.
 
 ```{python}
 #| label: tbl-usage-source
-#| tbl-cap: "Characters linked to each publication, by role. CHAR = defined or scored in the publication's matrix; DESC = description taken from it; USE = used in it (for example in a diagnosis)."
+#| tbl-cap: "Characters linked to each publication, by role. CHAR = defined or scored in the publication's matrix; DESC = description taken from it; USE = used in it."
 src = h.usage_by_source(engine)
 src["pub_year"] = src.pub_year.map(lambda y: "–" if pd.isna(y) else str(int(y)))
 md_table(
@@ -760,16 +682,7 @@ chi_txt = f"{chi2:.1f}"
 min_expected = expected.min()
 ```
 
-Of `{python} n_chars` characters, **`{python} n_shared`
-(`{python} pct_shared`%) are shared** across two or more publications,
-`{python} n_single` come from a single source, `{python} n_not_op` are not
-operationalized, `{python} n_nopub` have no publication, and
-`{python} n_syn` are currently marked as synonyms (@tbl-status). Use is
-concentrated in a few large matrices: the largest,
-*`{python} top_pub.citation`*, covers `{python} int(top_pub.n_characters)`
-characters (@tbl-usage-source). Only `{python} n_desig` characters have a use
-designation (phylogenetic, taxonomic or both) recorded so far, and
-`{python} n_diag` are flagged as diagnostic.
+Of `{python} n_chars` characters, **`{python} n_shared` (`{python} pct_shared`%) are shared** across two or more publications, `{python} n_single` come from a single source, `{python} n_nopub` have no publication, and `{python} n_syn` are currently marked as synonyms (@tbl-status). Only `{python} n_desig` characters have a use designation (phylogenetic, taxonomic or both) recorded so far, and `{python} n_diag` are flagged as diagnostic.
 
 ```{python}
 #| label: tbl-status
@@ -795,12 +708,7 @@ st.columns.name = None
 md_table(st.reset_index())
 ```
 
-**Statistical test.** Missing states are not spread evenly across the
-skeleton. `{python} worst_pct`% of `{python} worst_region.lower()` characters
-have no states, compared with `{python} rest_pct`% in the other regions
-combined (@fig-coded). A chi-square test of anatomical region against coding
-status (states recorded vs. not) is significant
-(χ² = `{python} chi_txt`, df = `{python} dof`, p `{python} p_txt`).
+**Statistical test.** Missing states are not spread evenly across the skeleton. `{python} worst_pct`% of `{python} worst_region.lower()` characters have no states, compared with `{python} rest_pct`% in the other regions combined (@fig-coded).
 
 ```{python}
 #| label: fig-coded
@@ -836,18 +744,15 @@ save_fig("fig-coded")
 plt.show()
 ```
 
-## Synonymous characters
+## Synonymous Characters
 
-Synonymy cannot be decided by a computer: it needs someone to check that two
-definitions describe the same feature. The database supports this in two
-steps. First, `synonym_candidates()` scores every pair of characters on how
+Synonymy need to be checked someone to check to see if two definitions describe the same feature. The database supports this in two steps. First, it finds candidates, `synonym_candidates()` scores every pair of characters on how
 similar their names and definitions are, whether they are on the same
 element, and whether they share the same state labels. Pairs that differ only
 in *which* tooth, vertebra or side they describe (P3 vs P4, C6 vs C7,
 maxillary vs mandibular), or in *what* is measured on the same structure
 (depth vs width), are skipped. Second, pairs I confirm by hand are recorded
-in HominIndex (each character's `synonym_of` link), and `load_data.sh`
-copies them to `characters.synonym_of`.
+in HominIndex and copies them to `characters.synonym_of`.
 
 ```{python}
 #| label: syn-numbers
@@ -860,7 +765,7 @@ n_cand_states = int(cand.same_states.sum())
 
 ```{python}
 #| label: tbl-synonyms
-#| tbl-cap: "The 15 highest-scoring candidate synonym pairs (score ≥ 0.50). The full list is in `reports/synonym_candidates.csv`."
+#| tbl-cap: "The 15 highest-scoring candidate synonym pairs."
 md_table(
     cand.head(15)[
         ["score", "character_a", "character_b", "skeletal_element", "same_states"]
@@ -878,11 +783,7 @@ md_table(
 
 The screen flags **`{python} n_cand` candidate pairs**, of which
 `{python} n_cand_states` also share identical state labels
-(@tbl-synonyms). `{python} n_confirmed` synonyms have been confirmed so far.
-The candidates are a review list, not a result. Some are reworded names for
-the same feature ("Depth of subarcuate fossa" / "Subarcuate fossa depth");
-others share words but describe neighbouring structures and need checking
-against the definitions.
+(@tbl-synonyms). `{python} n_confirmed` synonyms have been confirmed so far. Some are reworded names for the same feature ("Depth of subarcuate fossa" / "Subarcuate fossa depth"); others share words but describe neighbouring structures and need checking against the definitions.
 
 ## Duplicates
 
@@ -901,16 +802,9 @@ n_dup_state_groups = len(dup_states)
 
 Four duplicate checks are run:
 
-* **Same name:** `{python} n_dup_name` group(s) of characters share a
-  normalized name.
-* **Same definition:** `{python} n_dup_def` groups
-  (`{python} n_dup_def_chars` characters) have word-for-word identical
-  definitions but different names (@tbl-dup-def). These are the strongest
-  duplicate evidence in the database: the same feature entered twice under
-  two names.
-* **Same element and identical state list:** `{python} n_dup_state_groups`
-  groups. Most are generic codings such as *absent / present*, so this check
-  is a prompt to look, not a finding.
+* **Same name:** `{python} n_dup_name` group(s) of characters share a normalized name.
+* **Same definition:** `{python} n_dup_def` groups (`{python} n_dup_def_chars` characters) have word-for-word identical definitions but different names (@tbl-dup-def). These are the strongest duplicate evidence in the database: the same feature entered twice under two names.
+* **Same element and identical state list:** `{python} n_dup_state_groups` groups. Most are generic codings such as *absent / present*, so this check is a prompt to look, not a finding.
 * **Publications entered twice:** `{python} n_dup_src`.
 
 ```{python}
@@ -924,10 +818,7 @@ dd["Characters"] = dd.character_ids.apply(
 md_table(dd[["Characters", "key"]].rename(columns={"key": "Shared definition"}))
 ```
 
-## Reports {#sec-reports}
-
-The same functions write every result to `reports/` as CSV, so the tables can
-be shared with collaborators or reviewed in Excel:
+## Reports
 
 ```{python}
 #| label: tbl-reports
@@ -955,70 +846,24 @@ md_table(
 )
 ```
 
-```{python}
-#| label: dq-numbers
-#| include: false
-dq = h.data_quality(engine)
-dq_counts = dq.issue.value_counts()
-n_mismatch = int(dq_counts.get("declared vs listed state count", 0))
-n_lost = int(dq_counts.get("text lost in export (????)", 0))
-n_badcode = int(dq_counts.get("non-numeric state code", 0))
-```
-
-The data-quality report lists every row to check against the original
-publication. It includes `{python} n_mismatch` characters whose declared
-number of states does not match the states listed, `{python} n_lost`
-characters whose names lost symbols before export (shown as `????`), and
-`{python} n_badcode` non-numeric state code(s).
-
 ## Limitations
 
-* **Coverage and completeness.** The database is a working list, not all of
-  hominin character space. Use designations, diagnostic flags and postcranial
-  character types are mostly still blank, so they could not be analysed yet.
-* **Usage.** "Used" means linked to a publication in my database. Most
-  characters were entered from a few large matrices, so usage counts reflect
-  which matrices I have entered, not the wider literature.
-* **Synonyms.** The similarity screen only compares words. It misses
-  synonyms that use different terms for the same feature and flags pairs that
-  share words but differ in meaning, so every candidate needs expert review.
-* **A snapshot of a live database.** The report uses the hominindex tables
-  as exported by `export_db.sh`. HominIndex keeps changing, so the numbers
-  hold for that export; rerunning the export and the build updates them.
-  Fossils and taxa are in the export, but none are coded yet, so the
-  analysis covers characters only.
-* **Statistics.** Characters were entered in batches by source, so they are
-  not independent random samples. The chi-square test describes this
-  database and should not be generalized. The smallest expected cell count
-  is `{python} f"{min_expected:.1f}"`, so the test is approximate for the
-  smaller regions.
+* **Coverage and completeness.** Use designations, diagnostic flags and postcranial character types are mostly still blank, so they could not be analysed yet.
+* **Data.** I should also include characters recorded in discovery/description publications and highlight those in the database.
+* **Synonyms.** The similarity screen only compares words. It misses synonyms that use different words for the same feature so every candidate needs expert review.
+
 
 # Conclusion
 
-**Data insights.** The database is dominated by cranial and
+**Data Insights.** The database is dominated by cranial and
 postcranial characters, and most characters come from a small number of
 large matrices. Coding is nearly complete outside the dentition, but
 `{python} worst_pct`% of `{python} worst_region.lower()` characters still
 have no states. Exact duplicate names are rare, but identical definitions
 under different names show that some features were entered twice, and the
-similarity screen gives `{python} n_cand` pairs to check. I am confident in
-the counts and the coding gap, which come straight from the data. I am less
-confident in which candidate pairs are true synonyms until each is checked
-against its publication.
+similarity screen gives `{python} n_cand` pairs to check. 
 
-**Methods insights.** Redesigning the schema changed the analysis
-more than any Python code did. While a whole source cell was one "source",
-"which characters does each paper use?" could not be asked. With a junction
-table and a role it is a short query. Exporting by script, not by hand,
-made the analysis repeatable, and validating the export exposed problems I
-had not seen in pgAdmin: symbols lost as `????`, a misspelled element name,
-and state counts that disagree with the states entered. Rebuilding the
-database as the HominIndex web app has since added a publications table
-with full citations and DOIs and one link per character to its skeletal
-element. Next I would record the confirmed synonyms in HominIndex, separate
-primary from secondary sources, and start coding the
-`{python} f"{n_fossils:,}"` fossil specimens, none of which is coded
-yet.
+**Methods Insights.** Redesigning the schema changed the analysis. While a whole source cell was one "source", "which characters does each paper use?" could not be asked. With a junction table and a role it is a short query. Exporting by script, not by hand, made the analysis repeatable, and validating the export exposed problems I had not seen in the project Admin. I have since added a publications table with full citations and DOIs and one link per character to its skeletal element.
 
 # References {.unnumbered}
 
